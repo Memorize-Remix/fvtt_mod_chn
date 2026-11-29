@@ -384,7 +384,8 @@
 				}
 			},
 			"Label": "标签",
-			"Masteries": "精通"
+			"Masteries": "精通",
+			"ActivityIdentifier": "行动标识符"
 		},
 		"Cover": {
 			"Full": "全身掩护",
@@ -4031,6 +4032,38 @@
 				"Haste": {
 					"Lethargic": "加速术：迟缓",
 					"NoActions": "处于迟缓状态时无法采取动作。"
+				},
+				"Crusher": {
+					"Move": "让 {target} 移动 5 英尺吗？"
+				},
+				"Piercer": {
+					"Reroll": "重投哪颗伤害骰？"
+				},
+				"SavageAttacker": {
+					"Use": "使用 {name}？（武器伤害：{total}；平均伤害：{average}）"
+				},
+				"Fall": {
+					"SelectCreature": "你落在哪个生物身上？"
+				},
+				"InvokeDuplicity": {
+					"Name": "{name} 的幻象",
+					"Prompt": "选择从哪个幻象施放法术。"
+				},
+				"KeeperOfSouls": {
+					"Spell": "此特性可使用该环阶或更高环阶的法术位。",
+					"SpellPrompt": "物品已无剩余使用次数！使用 {document} 需消耗一个法术位。"
+				},
+				"SpellStoringItem": {
+					"NoSpells": "未注册任何已配置的法术列表，且你的角色卡上没有工匠法术。",
+					"SelectSheetSpell": "已配置的法术列表未注册。选择一项你的工匠法术进行储存："
+				},
+				"PreserveLife": {
+					"Limit": "生命值百分比上限",
+					"Prompt": "分配至多 {maxAmount} 点治疗。"
+				},
+				"WardingFlare": {
+					"Immune": "免疫的状态",
+					"ImmuneHint": "若攻击者免疫其中任一状态，则不受此特性影响。"
 				}
 			},
 			"Generic": {
@@ -4095,13 +4128,23 @@
 					"RequireConditionHint": "当生物不具有所列任何状态时，取消使用。",
 					"ReactionConditions": "反应状态",
 					"ReactionConditionsHint": "生物可以使用其反应结束的状态。掷骰后会询问其拥有者。",
-					"ReactionPrompt": "使用你的反应结束 {conditions}？"
+					"ReactionPrompt": "使用你的反应结束 {conditions}？",
+					"MinimumRoll": "最低掷骰值",
+					"MinimumRollHint": "仅当行动的掷骰总值达到此数值时，才从使用者身上移除状态。设为 0 则在任何掷骰下都会移除。"
 				},
 				"DamageBonusToOneRoll": {
 					"ApplyTo": "应用对象",
 					"ApplyToHint": "此加值应用于伤害、治疗或两者。",
 					"FirstCast": "仅限首次施法",
-					"FirstCastHint": "加值仅在法术首次施放时生效。"
+					"FirstCastHint": "加值仅在法术首次施放时生效。",
+					"Contextual": "视情境而定",
+					"ContextualHint": "满足条件时此加值总是生效，但仍会询问伤害类型或目标。",
+					"ExcludeSelf": "排除自身物品",
+					"ExcludeSelfHint": "使用携带此加值的物品进行掷骰时，不提供此加值。",
+					"OncePerTurnPerTarget": "每目标每回合一次",
+					"OncePerTurnPerTargetHint": "每个生物每回合只能获得一次此加值。",
+					"ThrownRanged": "包括投掷的远程攻击",
+					"ThrownRangedHint": "使用投掷武器进行的远程武器攻击也会触发。"
 				},
 				"PackTactics": {
 					"Allies": "盟友",
@@ -4186,6 +4229,51 @@
 				},
 				"MultiSingleTarget": {
 					"CombineAttacksHint": "对每个目标仅进行一次攻击检定。攻击的第一项伤害按分配给该目标的攻击次数投掷相同数量的骰子。"
+				},
+				"AttackRider": {
+					"Automatic": "自动",
+					"AutomaticHint": "直接应用此选项，不弹出选择提示。",
+					"CriticalOnly": "仅限重击",
+					"CriticalOnlyHint": "仅在重击时提供此选项。",
+					"OwnsTag": "拥有标签",
+					"OwnsTagHint": "此加值只提供一次，带有此标签的选项将作为可选项。必须至少选择其中一项。",
+					"SingleTarget": "仅限单一目标",
+					"SingleTargetHint": "仅在攻击恰好命中一个目标时提供此选项。",
+					"WeaponTypesHint": "仅在使用所列类型之一的武器进行攻击时提供此选项。"
+				},
+				"ContestedCheck": {
+					"GrappledOnly": "仅限被擒抱的目标",
+					"GrappledOnlyHint": "移除使用者未擒抱的目标。若无剩余目标，则取消使用。"
+				},
+				"Grapple": {
+					"BonusHint": "未指定 DC 时，进行掷骰并加到擒抱者的运动检定中。"
+				},
+				"PreventDeath": {
+					"HealingTraits": "应用治疗抗性与免疫",
+					"HealingTraitsHint": "治疗免疫会使此特性无法生效；治疗抗性会使剩余生命值减半。",
+					"TargetHP": "剩余生命值",
+					"TargetHPHint": "生物剩余生命值的公式。留空则使其保留 1 点生命值。",
+					"UseActivity": "使用行动",
+					"UseActivityHint": "此特性触发时，以此行动代替物品进行掷骰。"
+				},
+				"ReduceDamageTaken": {
+					"AlliesOnly": "仅限盟友",
+					"Any": "任意",
+					"Attack": "攻击",
+					"Confirm": "使用前询问",
+					"Magical": "法术与魔法效果",
+					"RangeHint": "同时保护此距离内的其他生物。设为 0 则仅保护持有者。",
+					"RollActivity": "减伤行动",
+					"RollActivityHint": "特性触发时进行掷骰。其掷骰总值会从伤害中扣除，并消耗其资源。",
+					"SkipIncapacitated": "失能时不生效",
+					"Source": "伤害来源"
+				},
+				"SkillAbility": {
+					"UseItem": "使用物品",
+					"UseItemHint": "检定切换属性时使用该物品，以便此次切换在聊天中显示。"
+				},
+				"FeatAbility": {
+					"AbilitiesHint": "该专长可供选择的属性。在专长的属性值提升中所选的属性将决定豁免 DC、攻击检定与施法。若没有已记录的选择，豁免 DC 保留原有公式，其余则采用所列属性中最高的那项。"
 				}
 			},
 			"Legacy": {
@@ -4332,6 +4420,37 @@
 				},
 				"ThrumOfTheLand": {
 					"Attack": "+{bonus} 攻击检定"
+				},
+				"AberrantDragonmark": {
+					"SelectHitDie": "消耗一个生命骰以强化你的龙纹吗？"
+				},
+				"ImbueCard": {
+					"NoSpells": "你没有可用于注入卡片的法术位或职业法术列表。"
+				},
+				"ArcaneAbjuration": {
+					"GrantBanish": "给予放逐效果",
+					"BanishCR": "放逐挑战等级上限"
+				},
+				"OrcishFury": {
+					"Attack": "使用你的反应进行一次武器攻击吗？",
+					"ExtraDice": "额外武器骰",
+					"Target": "选择要攻击的生物。",
+					"TriggerIdentifiersHint": "在你免于一死后提供此反应攻击的特性。",
+					"Weapon": "选择用于攻击的武器。"
+				},
+				"SpellBreaker": {
+					"Prompt": "选择一名盟友，以及要在其身上结束的法术效果。",
+					"Warn": "没有具有符合条件的法术效果的目标！"
+				},
+				"Maneuvers": {
+					"BaitSwitchAC": "谁获得 AC 加值直至你的下个回合开始？",
+					"CommanderConfirm": "使用你的反应进行一次武器攻击，并将卓越骰加入其伤害吗？",
+					"CommanderSelect": "选择进行攻击的生物。",
+					"ManeuveringConfirm": "使用你的反应移动至多一半速度，且不引发该目标的借机攻击吗？",
+					"ManeuveringSelect": "选择进行移动的生物。",
+					"Self": "你",
+					"SweepingSelect": "选择此次攻击同时命中的生物。",
+					"Weapon": "选择用于攻击的武器。"
 				}
 			},
 			"Modern": {
@@ -4572,6 +4691,44 @@
 				},
 				"BatteringRoots": {
 					"Select": "也使用碎击根须的一个精通属性？"
+				},
+				"WrathOfTheSea": {
+					"Ally": "一名盟友",
+					"Both": "两者（额外消耗一次荒野变形）",
+					"Choose": "谁显现此光环？",
+					"Self": "你自身",
+					"StormbornDamageTypes": "风暴降生抗性",
+					"Target": "选择光环内的一名生物。"
+				},
+				"IOpenedTheGate": {
+					"Use": "使用邪秽奥术使 {name} 的豁免 DC +2？你的麻痹状态将持续到你的下个回合开始。"
+				},
+				"KnowYourEnemy": {
+					"None": "它没有免疫、抗性或易伤。"
+				},
+				"WardingManeuver": {
+					"Use": "使用守护战技保护 {name} 吗？"
+				},
+				"DispellingRecovery": "移除状态的法术标识符。",
+				"EnhancedNecromancy": "强化死灵系",
+				"ImprovedDuplicity": "选择一名盟友进行治疗。",
+				"PathToTheGrave": "提前结束诅咒",
+				"TrickstersTransposition": "与所选幻象交换位置。",
+				"Alert": {
+					"Invalid": "失能时或未掷先攻时无法交换先攻。",
+					"NoAllies": "没有自愿与你交换先攻的盟友。",
+					"NotStart": "先攻只能在掷出先攻后立即交换。",
+					"Select": "与哪位盟友交换先攻？"
+				},
+				"FateGambler": {
+					"Check": "你是否成功进行了一次针对另一生物的属性检定？",
+					"NoInspiration": "你没有英雄激励。"
+				},
+				"VampiresPlaything": {
+					"Antitoxin": "解毒剂",
+					"Missing": "在任何物品合集中都找不到所选的液体。",
+					"PotionOfHealing": "治疗药水",
+					"Select": "你要倒出哪种液体？"
 				}
 			}
 		},

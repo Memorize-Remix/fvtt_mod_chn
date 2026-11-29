@@ -49,6 +49,12 @@
 					},
 					"GrimSiphon": {
 						"Healing": "阴翳虹吸 - 治疗"
+					},
+					"FesteringFever": {
+						"Saved": "{name} 豁免成功，受到一半伤害，疫热结束。",
+						"Spent": "{name} 豁免失败。疫热造成最后一颗伤害骰并结束。",
+						"Continues": "{name} 豁免失败。疫热可以在其回合开始时传播。",
+						"NoTarget": "疫热在 {name} 身上结束；触及范围内没有新的目标。"
 					}
 				},
 				"ClassFeatures": {
@@ -130,7 +136,8 @@
 						"StrokeOfLuck": {
 							"ChangedAbilityCheck": "你使用幸运一击将你的属性检定结果改为 {newTotal}。",
 							"ChangedSkillCheck": "你使用幸运一击将你的技能检定结果改为 {newTotal}。",
-							"ReactionAvailableSaveTrigger": "{actorName} 因该豁免有机会触发 {itemName} 反应。"
+							"ReactionAvailableSaveTrigger": "{actorName} 因该豁免有机会触发 {itemName} 反应。",
+							"Available": "{actorName} 可以在本次掷骰中使用 {itemName}。"
 						}
 					},
 					"Sorcerer": {
@@ -214,7 +221,7 @@
 						"MovementRollMovesUsingUp": "{targetName} 的随机方向掷骰结果为  {directionResult}： {targetName} 向 {directionContent} 移动多达5尺。这不会引起借机攻击。"
 					},
 					"KineticJaunt": {
-						"EndTurnAnotherCreaturesSpace": "你在其它生物的空间中结束了回合并受到 {damageTotal} 点力场伤害，并被推挤到你最后所经过的未占据空间里。"
+						"EndTurnAnotherCreaturesSpace": "你因在另一个生物的空间结束回合而受到 {damageTotal} 点力场伤害。将你的 Token 移动到其最后占据的未占据空间。"
 					},
 					"SilveryBarbs": {
 						"AttackFailed": "该生物被银光锐语影响，攻击失手。",
@@ -239,7 +246,9 @@
 						"NoMoveOrActions": "你本回合无法移动也无法使用动作。",
 						"RollForIs": "{actorName} 的困惑术掷骰结果为 {result}：",
 						"MustMoveAndMeleeAttack": "你必须向 {targetName} 移动并对其发动一次近战攻击。",
-						"NoAction": "该生物本回合不做任何事情。"
+						"NoAction": "该生物本回合不做任何事情。",
+						"ResolveMelee": "在受影响 Token 所在场景的近战触及范围内随机选择一名生物。若触及范围内没有生物，则该生物不采取行动。",
+						"ResolveMovement": "在 Token 所在场景处理此移动。"
 					},
 					"BlackTentacles": {
 						"EscapeFailed": "你本回合无法逃脱黑触手。",
@@ -312,6 +321,10 @@
 				"OASuppression": {
 					"Description": "令token无法做出借机攻击。",
 					"Name": "压制借机攻击"
+				},
+				"StrokeOfLuck": {
+					"Name": "幸运一击",
+					"Description": "在攻击失手或属性/技能检定失败时，提供使用此特性的选项。"
 				}
 			},
 			"Category": "Gambit's Premades"
@@ -1100,7 +1113,8 @@
 					"CanOnlySelectOne": "你只能选择一个目标和你一起传送。",
 					"MissingDependency": "你必须安装 Jack Kerouac's Animated Spell Effects - Cartoon 模组才能使用该自动化。",
 					"MustBeWithin5Feet": "你必须位于你想传送的生物身边5尺。",
-					"TooLarge": "你的目标太大了无法与你一起传送。"
+					"TooLarge": "你的目标太大了无法与你一起传送。",
+					"TokenUnavailable": "施法者与所选乘客必须位于当前画布上，才能放置目的地。"
 				},
 				"EnemiesAbound": {
 					"TargetImmuneCannotBeFrightened": "{name} 免疫举目皆敌，因为它们免疫恐慌。"
@@ -1604,6 +1618,12 @@
 				"GPS": "GPS 内置视觉效果",
 				"Protection": "JAAMod 或 JB2A Patreon"
 			}
+		},
+		"EffectHelpers": {
+			"RemoveVines": "移除藤蔓：{target}",
+			"RemoveShroom": "移除蘑菇：{target}",
+			"CharmImmune": "目标免疫魅惑。",
+			"ChangeTarget": "更改目标"
 		}
 	}
 }

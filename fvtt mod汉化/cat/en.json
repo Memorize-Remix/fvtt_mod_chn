@@ -57,10 +57,34 @@
                     "Other": "Other"
                 }
             },
+            "DataIssues": {
+                "Name": "Inspect Data Issues",
+                "Button": "Inspect",
+                "Hint": "Find automated items whose data no longer matches their automation.",
+                "None": "No data issues found",
+                "ConfirmTitle": "Repair automated items?",
+                "ConfirmPrompt": "These items no longer match their automation. Re-apply the automation to the ticked items?",
+                "Started": "Repair started.",
+                "Done": "Repair complete.",
+                "Areas": {
+                    "uses": "Uses",
+                    "activities": "Activities",
+                    "consumption": "Consumption",
+                    "effects": "Effects"
+                }
+            },
+            "Scene": {
+                "DisableAuras": {
+                    "Label": "Disable Auras",
+                    "Hint": "Auras do not apply to tokens on this scene."
+                }
+            },
             "Identifier": {
                 "Label": "Document Identifier",
                 "Hint": "Item & Activity identifiers must be modified on the respective document sheet.",
-                "OverrideHint": "Overrides the identifier used to match this document to an automation. Defaults to the slugified name."
+                "Override": {
+                    "Hint": "Overrides the identifier used to match this document to an automation. Defaults to the slugified name."
+                }
             },
             "Source": {
                 "Label": "Automation Source",
@@ -70,6 +94,10 @@
             "SourceType": {
                 "Label": "Granted By",
                 "Hint": "A key that represents the class, feat, race, etc. that granted this document, e.g. 'class:cleric'."
+            },
+            "Aliases": {
+                "Label": "Aliases",
+                "Hint": "Comma-separated alternate identifiers for matching automations to multiple content sources, e.g. 'channel-divinity, channel-divinity-cleric'."
             },
             "Version": {
                 "Label": "Automation Version",
@@ -157,7 +185,6 @@
                     "RollModifier": {
                         "Field": "Modifiers",
                         "Hint": "Comma-separated dice modifiers (e.g. x, min1, kh1).",
-                        "Invalid": "At least one modifier is required.",
                         "Label": "Damage Roll Modifiers"
                     }
                 },
@@ -175,12 +202,23 @@
                     "Ability": {
                         "Label": "Abilities",
                         "Hint": "Match spells that use any selected ability.",
-                        "InvertedHint": "Exclude spells that use selected abilities."
+                        "Inverted": {
+                            "Hint": "Exclude spells that use selected abilities."
+                        }
                     },
                     "Armor": {
                         "Label": "Equipped Armor",
                         "Hint": "Any or all selected must be equipped.",
-                        "InvertedHint": "Any or all selected must not be equipped."
+                        "Inverted": {
+                            "Hint": "Any or all selected must not be equipped."
+                        }
+                    },
+                    "BaseItem": {
+                        "Label": "Base Weapon",
+                        "Hint": "Match any selected base weapon.",
+                        "Inverted": {
+                            "Hint": "Exclude selected base weapons."
+                        }
                     },
                     "DamagePart": {
                         "Label": "Damage Part",
@@ -193,12 +231,16 @@
                     "DamageType": {
                         "Label": "Damage Type",
                         "Hint": "Match any selected damage type.",
-                        "InvertedHint": "Exclude selected damage types."
+                        "Inverted": {
+                            "Hint": "Exclude selected damage types."
+                        }
                     },
                     "HasActivity": {
                         "Label": "Has Activity",
                         "Hint": "Match any selected activity type.",
-                        "InvertedHint": "Exclude selected activity types."
+                        "Inverted": {
+                            "Hint": "Exclude selected activity types."
+                        }
                     },
                     "Identifier": {
                         "Label": "Target Identifiers",
@@ -207,12 +249,16 @@
                     "Level": {
                         "Label": "Spell Level",
                         "Hint": "Match any selected spell level.",
-                        "InvertedHint": "Exclude selected spell levels."
+                        "Inverted": {
+                            "Hint": "Exclude selected spell levels."
+                        }
                     },
                     "Method": {
                         "Label": "Spell Method",
                         "Hint": "Match any selected spellcasting method.",
-                        "InvertedHint": "Exclude selected spellcasting methods."
+                        "Inverted": {
+                            "Hint": "Exclude selected spellcasting methods."
+                        }
                     },
                     "MinimumBaseRange": {
                         "Label": "Minimum Base Range",
@@ -221,17 +267,23 @@
                     "Property": {
                         "Label": "Properties",
                         "Hint": "Match any or all selected item properties.",
-                        "InvertedHint": "Exclude any or all selected item properties."
+                        "Inverted": {
+                            "Hint": "Exclude any or all selected item properties."
+                        }
                     },
                     "RangeUnits": {
                         "Label": "Range Units",
                         "Hint": "Match any selected units.",
-                        "InvertedHint": "Exclude selected units."
+                        "Inverted": {
+                            "Hint": "Exclude selected units."
+                        }
                     },
                     "School": {
                         "Label": "Spell School",
                         "Hint": "Match any selected spell school.",
-                        "InvertedHint": "Exclude selected spell schools"
+                        "Inverted": {
+                            "Hint": "Exclude selected spell schools"
+                        }
                     },
                     "SourceType": {
                         "Label": "Source Type",
@@ -240,17 +292,23 @@
                     "Type": {
                         "Label": "Item Type",
                         "Hint": "Match any selected item type.",
-                        "InvertedHint": "Exclude selected item types."
+                        "Inverted": {
+                            "Hint": "Exclude selected item types."
+                        }
                     },
                     "Weapon": {
                         "Label": "Equipped Weapons",
                         "Hint": "Any or all selected must be equipped.",
-                        "InvertedHint": "Any or all selected must not be equipped."
+                        "Inverted": {
+                            "Hint": "Any or all selected must not be equipped."
+                        }
                     },
                     "WeaponType": {
                         "Label": "Weapon Type",
                         "Hint": "Match any selected weapon type.",
-                        "InvertedHint": "Exclude selected weapon types."
+                        "Inverted": {
+                            "Hint": "Exclude selected weapon types."
+                        }
                     }
                 }
             },
@@ -354,14 +412,14 @@
                     "embeddedMacros": "Embedded",
                     "alternateAttributes": "Doc Props",
                     "placed": "Region",
-                    "animation": "Animation"
+                    "animation": "Animation",
+                    "options": "Options",
+                    "animationOptions": "Animations"
                 },
                 "Kind": {
                     "Item": "Item",
                     "Activity": "Activity",
-                    "ActiveEffect": "Effect",
-                    "Region": "Region",
-                    "Token": "Token"
+                    "ActiveEffect": "Effect"
                 }
             },
             "Configuration": {
@@ -423,11 +481,21 @@
                 },
                 "animations": {
                     "Label": "Animations"
+                },
+                "conditions": {
+                    "Label": "Conditions"
+                },
+                "rolls": {
+                    "Label": "Rolls"
+                },
+                "uses": {
+                    "Label": "Uses"
                 }
             },
             "Documents": {
                 "Placeholder": "Paste UUID or drag a document",
                 "Add": "Add document",
+                "Set": "Set document",
                 "InvalidUuid": "No document found for that UUID.",
                 "WrongType": "Expected a {type} document."
             },
@@ -465,18 +533,35 @@
                 "Description": "Description Override",
                 "ItemCompendiumPick": "Select item from compendium",
                 "AddItem": "Add item",
-                "Profile": "Summon Profile",
-                "ProfileHint": "Native summon profile this entry overrides.",
-                "Count": "Count",
-                "CountHint": "Formula for how many are created. Supports @castLevel.",
+                "Profile": {
+                    "Label": "Summon Profile",
+                    "Hint": "Native summon profile this entry overrides."
+                },
+                "Count": {
+                    "Label": "Count",
+                    "Hint": "Formula for how many are created. Supports @castLevel."
+                },
                 "Disposition": "Disposition",
                 "DispositionOwner": "Same as Summoner",
                 "Size": "Size",
+                "Scale": {
+                    "Label": "Token Scale",
+                    "Hint": "Formula for the token's image scale. Leave blank to keep the source actor's."
+                },
+                "LockRotation": "Lock Rotation",
+                "Ring": "Token Ring",
+                "Inherit": "Same as Source",
+                "On": "On",
+                "Off": "Off",
                 "DismissAtZero": "Dismiss at 0 HP",
-                "FollowUp": "Follow-Up Activity",
-                "FollowUpHint": "Rolled by this summon instead of the behavior Follow-Up Activity.",
-                "Identifier": "Summon Identifier",
-                "IdentifierHint": "Defaults to the source actor's identifier.",
+                "FollowUp": {
+                    "Label": "Follow-Up Activity",
+                    "Hint": "Rolled by this summon instead of the behavior Follow-Up Activity."
+                },
+                "Identifier": {
+                    "Label": "Summon Identifier",
+                    "Hint": "Defaults to the source actor's identifier."
+                },
                 "AddUpdate": "Add actor update",
                 "Update": "Actor Update",
                 "UpdatePath": "Data Path",
@@ -484,12 +569,18 @@
                 "UpdateMode": "Value Type",
                 "UpdateModeFormula": "Formula",
                 "UpdateModeLiteral": "Literal",
-                "ItemName": "Name Override",
-                "ItemNameHint": "Supports {attacks} for the attack count.",
-                "ItemIdentifier": "Identifier Override",
-                "ItemIdentifierHint": "Replaces the summon's own item with this identifier.",
-                "Attacks": "Attack Count",
-                "AttacksHint": "Formula for the Multiattack count, written into the name.",
+                "ItemName": {
+                    "Label": "Name Override",
+                    "Hint": "Supports {attacks} for the attack count."
+                },
+                "ItemIdentifier": {
+                    "Label": "Identifier Override",
+                    "Hint": "Replaces the summon's own item with this identifier."
+                },
+                "Attacks": {
+                    "Label": "Attack Count",
+                    "Hint": "Formula for the Multiattack count, written into the name."
+                },
                 "DamageNumber": "Damage Dice Count",
                 "DamageBonus": "Damage Bonus",
                 "DamageTypes": "Damage Types",
@@ -497,16 +588,23 @@
                 "HealingBonus": "Healing Bonus",
                 "UsesMaxFormula": "Max Uses Formula",
                 "CompendiumTypes": "Compendium Creature Types",
-                "CompendiumHint": "When any compendium field is set, the creatures are chosen from the monster compendiums instead of the summon actor.",
                 "CompendiumSubtypes": "Compendium Subtypes",
                 "CompendiumNames": "Compendium Names",
                 "CompendiumMaxCR": "Compendium Maximum CR",
-                "CompendiumTiers": "Compendium CR Tiers",
+                "CompendiumTiers": {
+                    "Label": "Compendium CR Tiers",
+                    "Hint": "Choices offered before picking, written as CR|count separated by semicolons. Counts accept formulas."
+                },
                 "CompendiumRandomTier": "Roll for the Tier",
-                "CompendiumTiersHint": "Choices offered before picking, written as CR|count separated by semicolons. Counts accept formulas.",
-                "Weight": "Budget Weight",
-                "WeightHint": "How much of the budget one of these costs. Defaults to 1.",
-                "DamageDenomination": "Damage Die Size"
+                "CompendiumOwnerPicks": "Owner Picks the Creatures",
+                "Weight": {
+                    "Label": "Budget Weight",
+                    "Hint": "How much of the budget one of these costs. Defaults to 1."
+                },
+                "DamageDenomination": "Damage Die Size",
+                "Compendium": {
+                    "Hint": "When any compendium field is set, the creatures are chosen from the monster compendiums instead of the summon actor."
+                }
             },
             "PackFolder": {
                 "Folder": "Folder",
@@ -552,6 +650,14 @@
                 "ConditionVulnerability": {
                     "Label": "Condition Vulnerability",
                     "Hint": "Conditions this actor has vulnerability to. Click All for any save, or pick specific abilities to scope it."
+                },
+                "SchoolResistance": {
+                    "Label": "Spell School Resistance",
+                    "Hint": "Spell schools this actor has resistance to. Click All for any save, or pick specific abilities to scope it."
+                },
+                "SchoolVulnerability": {
+                    "Label": "Spell School Vulnerability",
+                    "Hint": "Spell schools this actor has vulnerability to. Click All for any save, or pick specific abilities to scope it."
                 },
                 "FeatureFailure": {
                     "Label": "Feature Failure",
@@ -612,8 +718,10 @@
                     "Field": "Apply effects",
                     "Hint": "Effects from this item applied to tokens inside a region this activity creates.",
                     "None": "This item has no effects to apply.",
-                    "Disposition": "Effect targets",
-                    "DispositionHint": "Which tokens inside the region receive these effects."
+                    "Disposition": {
+                        "Label": "Effect targets",
+                        "Hint": "Which tokens inside the region receive these effects."
+                    }
                 },
                 "Filter": {
                     "Label": "Target Filter",
@@ -631,10 +739,15 @@
                     "Triggers": "Triggers",
                     "Disposition": "Targets",
                     "OncePerTurn": "Once per turn",
-                    "DependentEffects": "Remove on exit",
-                    "DependentEffectsHint": "Effects this activity applies are removed when the creature leaves the region or the region is deleted. The activity does not fire again while the creature still has one.",
-                    "PerDistance": "Per distance",
-                    "PerDistanceHint": "With the Token moves inside trigger, fire once for every this many feet moved inside the region. Leave empty to fire once per move."
+                    "ExcludeCaster": "Exclude Caster",
+                    "DependentEffects": {
+                        "Label": "Remove on exit",
+                        "Hint": "Effects this activity applies are removed when the creature leaves the region or the region is deleted. The activity does not fire again while the creature still has one."
+                    },
+                    "PerDistance": {
+                        "Label": "Per distance",
+                        "Hint": "With the Token moves inside trigger, fire once for every this many feet moved inside the region. Leave empty to fire once per move."
+                    }
                 },
                 "Triggers": {
                     "created": "Region created",
@@ -692,16 +805,21 @@
                     "attackedByAnotherCreature": "Attacked by another creature",
                     "hitBySource": "Hit by effect source",
                     "attackedBySource": "Attacked by effect source",
+                    "missedBySource": "Missed by effect source",
+                    "missedAttack": "Any Attack",
                     "moveFinished": "Movement finished",
                     "zeroSpeed": "Speed reduced to zero",
                     "tempHP": "Temporary HP lost",
                     "tempMaxHP": "Temporary max HP lost",
+                    "grappleEnded": "Grapple ended",
                     "toolCheck": "Any tool",
                     "Groups": {
                         "Workflow": "Workflow",
                         "Turn": "Turn",
                         "Movement": "Movement",
                         "HitPoints": "Hit Points",
+                        "Grapple": "Grapple",
+                        "MissedAttack": "Missed Attack",
                         "ConditionAdded": "Condition Added",
                         "ConditionRemoved": "Condition Removed",
                         "Equipped": "Armor Equipped",
@@ -750,14 +868,21 @@
             "TargetCantSeeAttacker": "Target Can't See Attacker"
         },
         "Devtools": {
-            "Marker": "CAT Devtools On",
-            "MarkerHint": "Debug logging is enabled. Turn it off before a live session."
+            "Marker": {
+                "Label": "CAT Devtools On",
+                "Hint": "Debug logging is enabled. Turn it off before a live session."
+            }
         },
         "Dialog": {
             "Remember": {
                 "Combat": "Don't ask again this combat",
                 "Cast": "Don't ask again this cast",
                 "Permanent": "Don't ask again. Clear the saved choice in this item's CAT configuration tab."
+            },
+            "RerollKeep": {
+                "Choose": "Choose which damage roll to use.",
+                "First": "First Roll: {total}",
+                "Second": "Second Roll: {total}"
             },
             "Request": {
                 "Approved": "Approved",
@@ -767,6 +892,7 @@
                 "Request": "Request",
                 "Self": "Self Request"
             },
+            "RollContext": "Choose the options that apply to this roll.",
             "Combobox": {
                 "Filter": "Type to filter...",
                 "NoMatches": "No matches"
@@ -818,38 +944,46 @@
                 "Bonus": "Bonus",
                 "Situational": "Situational"
             },
-            "Context": {
-                "weapon": {
-                    "attack": "{source} attacks {target} with {item}",
-                    "attackNoTarget": "{source} attacks with {item}",
-                    "damage": "{source} hits {target} with {item}, roll damage!",
-                    "damageNoTarget": "{source} hits with {item}, roll damage!"
-                },
-                "spell": {
-                    "attack": "{source} casts {item} at {target}, roll to hit!",
-                    "attackNoTarget": "{source} casts {item}, roll to hit!",
-                    "damage": "{source} casts {item} on {target}, roll damage!",
-                    "damageNoTarget": "{source} casts {item}, roll damage!"
-                },
-                "feat": {
-                    "attack": "{source} uses {item} on {target}, roll to hit!",
-                    "attackNoTarget": "{source} uses {item}, roll to hit!",
-                    "damage": "{source} uses {item} on {target}, roll damage!",
-                    "damageNoTarget": "{source} uses {item}, roll damage!"
-                }
+            "Action": {
+                "attack": "{source} makes an {roll} against {target} with {item}!",
+                "attackNoTarget": "{source} makes an {roll} with {item}!",
+                "damage": "{source} deals {roll} to {target} with {item}!",
+                "damageNoTarget": "{source} deals {roll} with {item}!",
+                "heal": "{source} {roll} {target} with {item}!",
+                "healNoTarget": "{source} {roll} with {item}!",
+                "healTemp": "{source} grants {roll} to {target} with {item}!",
+                "healTempNoTarget": "{source} grants {roll} with {item}!",
+                "healMax": "{source} raises {target}'s {roll} with {item}!",
+                "healMaxNoTarget": "{source} raises a {roll} with {item}!"
             },
-            "SaveContext": "{source} targets you with a {type}, roll to save!",
-            "SaveLine": "DC {dc} {ability} Saving Throw",
-            "SaveLineNoDC": "{ability} Saving Throw",
-            "UnknownSource": "Someone",
+            "ActorRoll": {
+                "makes": "{source} makes a {roll}!",
+                "rolls": "{source} rolls {roll}!",
+                "concentration": "{source} makes a {roll} to maintain Concentration!",
+                "concentrationOn": "{source} makes a {roll} to maintain Concentration on {spell}!"
+            },
+            "Roll": {
+                "check": "{ability} check",
+                "skill": "{ability} ({skill}) check",
+                "tool": "{tool} check",
+                "save": "{ability} saving throw",
+                "deathSave": "Death Saving Throw",
+                "hitDie": "a Hit Die",
+                "initiative": "Initiative",
+                "attack": "attack roll",
+                "damage": "damage",
+                "heal": "heals",
+                "healTemp": "Temporary Hit Points",
+                "healMax": "Hit Point maximum"
+            },
+            "DCLine": "DC {dc}",
+            "CriticalHit": "Critical Hit",
+            "GMUnavailable": "The Gamemaster didn't fulfil the roll in time, so the missing dice were rolled digitally.",
+            "GMDisconnected": "The Gamemaster disconnected before fulfilling the roll, so the missing dice were rolled digitally.",
+            "SaveContext": "{saver} makes a {roll} against {source}'s {item}!",
+            "UnknownSource": "someone",
             "WithAdvantage": "With Advantage",
             "WithDisadvantage": "With Disadvantage",
-            "ItemType": {
-                "spell": "spell",
-                "weapon": "weapon",
-                "feat": "feature",
-                "consumable": "item"
-            },
             "Unknown": "an unseen target",
             "DiceTotal": "Dice Total",
             "RollTotal": "Roll Total",
@@ -861,8 +995,18 @@
                 "Hit": "Hit",
                 "Critical": "Critical",
                 "Failure": "Failure",
-                "Success": "Success"
-            }
+                "Success": "Success",
+                "Minimum": "Minimum",
+                "Maximum": "Maximum"
+            },
+            "QuickButtons": "Shortcuts to complete the roll with the desired result",
+            "TitleFor": "Roll for {user}!",
+            "GMOnlyTooltip": "Roll for {user}",
+            "WaitRoll": "Roll Digitally",
+            "TimerPause": "Pause",
+            "TimerResume": "Resume",
+            "SharedTooltip": "Waiting for {user} to roll",
+            "Healing": "Healing"
         },
         "Senses": {
             "DevilsSight": "Devil's Sight"
@@ -915,13 +1059,48 @@
                 "diceTotal": "Dice Total - Excludes Modifiers",
                 "perDie": "Per Die - Each Result"
             },
-            "ManualRollsGMFulfill": {
-                "Name": "Gamemaster Fulfils Rolls",
-                "Hint": "When enabled the Gamemaster fulfils all rolls."
+            "DialogPosition": {
+                "Name": "Dialog Position",
+                "Hint": "Where CAT dialogs open on your screen. Dialogs tied to a token or a click still open there.",
+                "topLeft": "Top Left",
+                "top": "Top",
+                "topRight": "Top Right",
+                "left": "Left",
+                "center": "Center",
+                "right": "Right",
+                "bottomLeft": "Bottom Left",
+                "bottom": "Bottom",
+                "bottomRight": "Bottom Right"
+            },
+            "ManualRollsFulfiller": {
+                "Name": "Who Fulfils Rolls",
+                "Hint": "Who answers players' roll prompts. With Both, the prompt opens for the player and the Gamemaster, and the first answer is used.",
+                "player": "Player",
+                "gm": "Gamemaster",
+                "both": "Both - First Answer Wins"
+            },
+            "NpcCardsFollowDisposition": {
+                "Name": "NPC Chat Cards Follow Disposition",
+                "Hint": "Chat cards from NPC automations post to the Gamemaster only when the token is hostile or secret. Friendly and neutral NPCs post publicly."
+            },
+            "DialogAnswerer": {
+                "Name": "Who Answers Dialogs",
+                "Hint": "Who answers CAT dialogs a player would see, including third-party reactions, optional bonuses and macro prompts. With Both, the dialog opens for the player and the Gamemaster, and the first answer is used. midi-qol's own reaction prompts and manual roll prompts are not affected.",
+                "player": "Player",
+                "gm": "Gamemaster",
+                "both": "Both - First Answer Wins"
+            },
+            "ManualRollsTimer": {
+                "Name": "Prompt Timer",
+                "Hint": "Seconds before an unanswered dialog closes. A roll prompt rolls its remaining dice digitally. 0 turns the timer off."
             },
             "ManualRollsRichContext": {
                 "Name": "Manual Rolls Rich Context",
-                "Hint": "Show full roll context (targets, save DCs, damage phrasing) in the prompt instead of a plain heading."
+                "Hint": "Describe each roll in the prompt, including who rolls it, against whom, which check or save it is, and any DC the user may see, instead of a plain heading."
+            },
+            "DdbiIntegration": {
+                "Name": "DDB Importer Integration",
+                "Hint": "Apply automations from your enabled automation sources to everything DDB Importer imports or munches: characters, monsters, vehicles, spells, items and features. These replace any effects created by DDB Importer."
             },
             "AutomationSources": {
                 "Name": "Automation Sources",
@@ -931,12 +1110,18 @@
                 "Enable": "Enable",
                 "SourceTag": "Source",
                 "PackTag": "Compendium",
-                "Rank": "Order",
-                "RankHint": "Lower numbers come first.",
-                "Recommended": "Use Recommended",
-                "RecommendedHint": "Personal custom automations first, then automation modules, and official content or SRD last.",
-                "MassApply": "Mass Apply",
-                "MassApplyHint": "Use this source when mass applying.",
+                "Rank": {
+                    "Label": "Order",
+                    "Hint": "Lower numbers come first."
+                },
+                "Recommended": {
+                    "Label": "Use Recommended",
+                    "Hint": "Personal custom automations first, then automation modules, and official content or SRD last."
+                },
+                "MassApply": {
+                    "Label": "Mass Apply",
+                    "Hint": "Use this source when mass applying."
+                },
                 "ContentMassApplyWarning": "Typically used for character building. Mass Apply not recommended."
             },
             "Backups": {
@@ -995,6 +1180,10 @@
                 "Name": "Dice So Nice",
                 "Hint": "When enabled, Dice So Nice damage roll animations will be delayed until after all damage roll macros are complete."
             },
+            "SoundEffects": {
+                "Name": "Enable Sound FX",
+                "Hint": "Play the sounds set on CAT animations and generics on this client. Animation settings that stop or defer an animation also stop its sound."
+            },
             "AnimationPriority": {
                 "Name": "CAT Animations",
                 "Hint": "Animations that CPR and other CAT modules put on their items. Override plays the CAT animation and stops Automated Animations and BLFX auto-recognition on that item. Add plays the CAT animation alongside them. Defer skips the CAT animation when either of them animates the item. Off never stops Automated Animations or BLFX. Midi-QOL macros always run.",
@@ -1002,6 +1191,11 @@
                 "Both": "On & Add",
                 "Module": "On & Defer",
                 "Off": "Off"
+            },
+            "Animations": {
+                "Name": "Animations",
+                "Label": "Configure Animations",
+                "Hint": "Settings for CAT animations and sound effects."
             },
             "General": {
                 "Name": "General",
@@ -1110,6 +1304,10 @@
             "AdvancedWeaponProficiency": {
                 "Name": "Advanced Weapon Proficiency",
                 "Hint": "Characters need an Advanced Weapon Proficiency feat to use the mastery properties of Grim Hollow Advanced weapons."
+            },
+            "ThirdPartyReactions": {
+                "Name": "Third-Party Reactions",
+                "Hint": "Prompt creatures to use reactions and bonuses on behalf of other creatures, such as Protection and Interception. When off, those prompts are skipped."
             }
         },
         "DAE": {
@@ -1125,6 +1323,16 @@
             },
             "CI": {
                 "Name": "{condition} Condition Immunity"
+            },
+            "SR": {
+                "Category": "CAT Spell School Resistance",
+                "Name": "{school} Spell School Resistance",
+                "Description": "Spell School Resistance to {school}, roll at advantage to save against those spells. Use a value of 1/true for all saves, or a comma-separated list of abilities (e.g. str,dex)."
+            },
+            "SV": {
+                "Category": "CAT Spell School Vulnerability",
+                "Name": "{school} Spell School Vulnerability",
+                "Description": "Spell School Vulnerability to {school}, roll at disadvantage to save against those spells. Use a value of 1/true for all saves, or a comma-separated list of abilities (e.g. str,dex)."
             },
             "FeatureRollModes": "CAT Feature Roll Modes",
             "FF": {
@@ -1146,6 +1354,14 @@
             "IgnoreDifficultTerrainTokens": {
                 "Name": "Ignore Difficult Terrain: Other Tokens",
                 "Description": "This actor does not consider other tokens as difficult terrain."
+            },
+            "GrappleShoveSizeBonus": {
+                "Name": "Grapple/Shove Size Bonus",
+                "Description": "Sizes added to this actor's size when checking which creatures it can grapple or shove."
+            },
+            "GrappleDragFreeSizeOffset": {
+                "Name": "Grapple Drag: Free Size Offset",
+                "Description": "Dragging a grappled creature costs no extra movement if the creature is at most this many sizes larger than this actor."
             },
             "Other": "CAT Other"
         },
@@ -1192,10 +1408,13 @@
                 "activityType": "Activity Type",
                 "damageType": "Damage Type",
                 "critical": "Critical Hit",
+                "failedSave": "Failed Save",
                 "alignment": "Alignment",
                 "ability": "Ability Score",
                 "hasCondition": "Has Condition",
-                "itemType": "Item Type"
+                "itemType": "Item Type",
+                "attackRollMode": "Attack Roll Mode",
+                "hasEffect": "Target Has Effect"
             }
         },
         "Summons": {
@@ -1367,12 +1586,20 @@
             "Export": {
                 "Title": "Export Data",
                 "Strip": "Strip descriptions",
-                "Settings": "Export Settings",
+                "Settings": {
+                    "Label": "Export Settings",
+                    "Hint": "Save the settings of CAT and every module built on it to a JSON file."
+                },
+                "SettingsButton": "Export",
                 "Exported": "CAT settings exported.",
-                "Imported": "Imported {count} CAT settings.",
-                "ImportSettings": "Import Settings",
+                "Imported": "Imported {count} settings.",
+                "ImportSettings": {
+                    "Label": "Import Settings",
+                    "Hint": "Overwrite the settings of CAT and every module built on it with an exported JSON file."
+                },
+                "ImportSettingsButton": "Import",
                 "ImportTitle": "Import CAT Settings",
-                "ImportContent": "Overwrite your CAT settings with the imported file?"
+                "ImportContent": "Overwrite the settings of CAT and every module built on it with the imported file?"
             },
             "Report": {
                 "Inactive": "Inactive",
@@ -1412,6 +1639,7 @@
             "Contextual": "Contextual Bonuses",
             "DamageType": "Damage Type",
             "DamageTypeChoice": "Choose Type",
+            "EndsEffect": "Ends Effect",
             "Failure": "Failure",
             "Hit": "Hit",
             "Invalid": "Bonus disabled: {reason}",
@@ -1426,8 +1654,10 @@
                 "PreRoll": "Before the Roll",
                 "All": "Any Phase"
             },
-            "Rider": "Rider",
-            "RiderHint": "This choice offers additional effects rather than a bonus to the roll.",
+            "Rider": {
+                "Label": "Rider",
+                "Hint": "This choice offers additional effects rather than a bonus to the roll."
+            },
             "Scaleable": "Scalable",
             "Scaling": "Scaling",
             "Success": "Success",
@@ -1453,91 +1683,171 @@
             "Surrendered": "Attacker Surrendered"
         },
         "Macros": {
+            "AC": {
+                "Hit": "Make Hit",
+                "Miss": "Make Miss"
+            },
             "Aura": {
-                "CreatureTypesHint": "Only tokens of these creature types are affected. The source itself is unaffected by this check.",
-                "DispositionsHint": "Which tokens the aura reaches.",
-                "EffectHint": "Effect on this item copied onto every token inside the aura. Write @auraValue in a change value to insert the aura value.",
-                "EnemyEffect": "Enemy Effect",
-                "EnemyEffectHint": "When set, Effect applies to allies and this effect applies to enemies, ignoring Dispositions. All other settings are shared.",
-                "EnterActivity": "Enter Activity",
-                "EnterActivityHint": "Activity rolled on a token when it enters the aura.",
-                "EnterOnCreate": "Enter on Creation",
-                "EnterOnCreateHint": "Tokens already inside the aura when it appears count as entering it.",
-                "ExitActivity": "Exit Activity",
-                "ExitActivityHint": "Activity rolled on a token when it leaves the aura.",
-                "Filter": "Filter",
-                "FilterHint": "Aura filter macro run for every token in range. The aura applies only when it returns true. Embedded filters use the aura event and the filter pass.",
-                "IncludeSelf": "Include Self",
-                "IncludeSelfHint": "The source token is inside its own aura.",
-                "OncePerTurn": "Once Per Turn",
-                "OncePerTurnHint": "Each activity rolls at most once per token per turn.",
-                "Radius": "Radius",
-                "RadiusHint": "Radius in scene distance units. Accepts a formula using the source's roll data.",
-                "SourceDisable": "Source Disabled By",
-                "SourceDisableHint": "The aura is suppressed while the source has any of these statuses.",
-                "SourceStatuses": "Requires Status From Source",
-                "SourceStatusesHint": "Only tokens with one of these statuses applied by the aura source are affected.",
-                "StackHighest": "Highest Value Wins",
-                "StackHighestHint": "When several sources project this aura, the one with the highest value applies. Otherwise the nearest source applies.",
-                "TargetDisable": "Target Disabled By",
-                "TargetDisableHint": "A token with any of these statuses is not affected.",
-                "TurnEndActivity": "Turn End Activity",
-                "TurnEndActivityHint": "Activity rolled on a token that ends its turn inside the aura.",
-                "TurnStartActivity": "Turn Start Activity",
-                "TurnStartActivityHint": "Activity rolled on a token that starts its turn inside the aura.",
-                "Value": "Value Formula",
-                "ValueHint": "Formula evaluated against the source's roll data and inserted as @auraValue.",
-                "Walls": "Blocked by Walls",
-                "WallsHint": "Walls between the source and a token block the aura."
+                "EnemyEffect": {
+                    "Label": "Enemy Effect",
+                    "Hint": "When set, Effect applies to allies and this effect applies to enemies, ignoring Dispositions. All other settings are shared."
+                },
+                "EnterActivity": {
+                    "Label": "Enter Activity",
+                    "Hint": "Activity rolled on a token when it enters the aura."
+                },
+                "EnterOnCreate": {
+                    "Label": "Enter on Creation",
+                    "Hint": "Tokens already inside the aura when it appears count as entering it."
+                },
+                "ExitActivity": {
+                    "Label": "Exit Activity",
+                    "Hint": "Activity rolled on a token when it leaves the aura."
+                },
+                "Filter": {
+                    "Label": "Filter",
+                    "Hint": "Aura filter macro run for every token in range. The aura applies only when it returns true. Embedded filters use the aura event and the filter pass."
+                },
+                "IncludeSelf": {
+                    "Label": "Include Self",
+                    "Hint": "The source token is inside its own aura."
+                },
+                "OncePerTurn": {
+                    "Label": "Once Per Turn",
+                    "Hint": "Each activity rolls at most once per token per turn."
+                },
+                "Radius": {
+                    "Label": "Radius",
+                    "Hint": "Radius in scene distance units. Accepts a formula using the source's roll data."
+                },
+                "SourceDisable": {
+                    "Label": "Source Disabled By",
+                    "Hint": "The aura is suppressed while the source has any of these statuses."
+                },
+                "SourceStatuses": {
+                    "Label": "Requires Status From Source",
+                    "Hint": "Only tokens with one of these statuses applied by the aura source are affected."
+                },
+                "StackHighest": {
+                    "Label": "Highest Value Wins",
+                    "Hint": "When several sources project this aura, the one with the highest value applies. Otherwise the nearest source applies."
+                },
+                "TargetDisable": {
+                    "Label": "Target Disabled By",
+                    "Hint": "A token with any of these statuses is not affected."
+                },
+                "TurnEndActivity": {
+                    "Label": "Turn End Activity",
+                    "Hint": "Activity rolled on a token that ends its turn inside the aura."
+                },
+                "TurnStartActivity": {
+                    "Label": "Turn Start Activity",
+                    "Hint": "Activity rolled on a token that starts its turn inside the aura."
+                },
+                "Value": {
+                    "Label": "Value Formula",
+                    "Hint": "Formula evaluated against the source's roll data and inserted as @auraValue."
+                },
+                "Walls": {
+                    "Label": "Blocked by Walls",
+                    "Hint": "Walls between the source and a token block the aura."
+                },
+                "CreatureTypes": {
+                    "Hint": "Only tokens of these creature types are affected. The source itself is unaffected by this check."
+                },
+                "Effect": {
+                    "Hint": "Effect on this item copied onto every token inside the aura. Write @auraValue in a change value to insert the aura value."
+                },
+                "Dispositions": {
+                    "Hint": "Which tokens the aura reaches."
+                }
             },
             "Summon": {
-                "Activity": "Summon Activity",
-                "ActivityHint": "Activity that creates the summons. When empty, every summon activity on the item does.",
-                "Summons": "Summons",
-                "SummonsHint": "Creatures the activity creates. On a summon activity, link an entry to a profile to override that profile; profiles without an entry use the profile's actor and count.",
-                "Range": "Placement Range",
-                "RangeHint": "Feet from the summoner the summons can be placed. 0 uses the activity's range.",
-                "CommandActivities": "Command Activities",
-                "CommandActivitiesHint": "Activities revealed while this item's summons exist.",
-                "ControlActivity": "Control Activity",
-                "ControlActivityHint": "Activity that opens the character sheet(s) for placed summons.",
+                "Activity": {
+                    "Label": "Summon Activity",
+                    "Hint": "Activity that creates the summons. When empty, every summon activity on the item does."
+                },
+                "Summons": {
+                    "Label": "Summons",
+                    "Hint": "Creatures the activity creates. On a summon activity, link an entry to a profile to override that profile; profiles without an entry use the profile's actor and count."
+                },
+                "Range": {
+                    "Label": "Placement Range",
+                    "Hint": "Feet from the summoner the summons can be placed. 0 uses the activity's range."
+                },
+                "CommandActivities": {
+                    "Label": "Command Activities",
+                    "Hint": "Activities revealed while this item's summons exist."
+                },
+                "ControlActivity": {
+                    "Label": "Control Activity",
+                    "Hint": "Activity that opens the character sheet(s) for placed summons."
+                },
                 "ControlPrompt": "Open character sheets for the selected summons.",
-                "HostileOnParentEnd": "Hostile When Concentration Ends",
-                "HostileOnParentEndHint": "The summons stay when concentration ends and turn hostile instead of being dismissed.",
-                "ReplaceExisting": "Replace Existing",
-                "ReplaceExistingHint": "Dismiss this item's existing summons before creating new ones.",
-                "MaxDistance": "Maximum Distance",
-                "MaxDistanceHint": "Summons farther than this many feet from the summoner are dismissed when either moves. 0 disables it.",
-                "PlaceActivity": "Place Activity",
-                "PlaceActivityHint": "Activity that places this item's summons that are not on the canvas.",
-                "RecallActivity": "Recall Activity",
-                "RecallActivityHint": "Activity that takes this item's summons off the canvas.",
-                "DismissActivity": "Dismiss Activity",
-                "DismissActivityHint": "Activity that dismisses this item's summons.",
-                "MoveActivity": "Move Activity",
-                "MoveActivityHint": "Activity that moves this item's placed summons up to its range.",
-                "Favorite": "Favorite Activities",
-                "FavoriteHint": "Favorite the command activities while the summons exist.",
-                "FollowUpActivity": "Follow-Up Activity",
-                "FollowUpActivityHint": "Activity rolled on a creature picked near each summon, without spending spell slots.",
-                "FollowUpConsume": "Follow-Up Spends Uses",
-                "FollowUpConsumeHint": "The follow-up spends its activity's uses and resources.",
-                "FollowUpTiming": "Follow-Up Timing",
-                "FollowUpTimingHint": "Roll the follow-up after summoning, after moving, or both.",
+                "HostileOnParentEnd": {
+                    "Label": "Hostile When Concentration Ends",
+                    "Hint": "The summons stay when concentration ends and turn hostile instead of being dismissed."
+                },
+                "ReplaceExisting": {
+                    "Label": "Replace Existing",
+                    "Hint": "Dismiss this item's existing summons before creating new ones."
+                },
+                "MaxDistance": {
+                    "Label": "Maximum Distance",
+                    "Hint": "Summons farther than this many feet from the summoner are dismissed when either moves. 0 disables it."
+                },
+                "PlaceActivity": {
+                    "Label": "Place Activity",
+                    "Hint": "Activity that places this item's summons that are not on the canvas."
+                },
+                "RecallActivity": {
+                    "Label": "Recall Activity",
+                    "Hint": "Activity that takes this item's summons off the canvas."
+                },
+                "DismissActivity": {
+                    "Label": "Dismiss Activity",
+                    "Hint": "Activity that dismisses this item's summons."
+                },
+                "MoveActivity": {
+                    "Label": "Move Activity",
+                    "Hint": "Activity that moves this item's placed summons up to its range."
+                },
+                "Favorite": {
+                    "Label": "Favorite Activities",
+                    "Hint": "Favorite the command activities while the summons exist."
+                },
+                "FollowUpActivity": {
+                    "Label": "Follow-Up Activity",
+                    "Hint": "Activity rolled on a creature picked near each summon, without spending spell slots."
+                },
+                "FollowUpConsume": {
+                    "Label": "Follow-Up Spends Uses",
+                    "Hint": "The follow-up spends its activity's uses and resources."
+                },
+                "FollowUpTiming": {
+                    "Label": "Follow-Up Timing",
+                    "Hint": "Roll the follow-up after summoning, after moving, or both."
+                },
                 "FollowUpTimingOptions": {
                     "both": "Both",
                     "create": "After Summoning",
                     "move": "After Moving"
                 },
-                "FollowUpRange": "Follow-Up Range",
-                "FollowUpRangeHint": "Feet from the summon a follow-up target can be picked.",
+                "FollowUpRange": {
+                    "Label": "Follow-Up Range",
+                    "Hint": "Feet from the summon a follow-up target can be picked."
+                },
                 "FollowUpTarget": "Choose a target for the follow-up.",
-                "FollowUpTargets": "Follow-Up Targets",
-                "FollowUpTargetsHint": "Pick one creature near each summon, or roll against every creature in range. All Creatures follows the activity's target type: allies include the summoner, anything else leaves the summoner out.",
+                "FollowUpTargets": {
+                    "Label": "Follow-Up Targets",
+                    "Hint": "Pick one creature near each summon, or roll against every creature in range. All Creatures follows the activity's target type: allies include the summoner, anything else leaves the summoner out."
+                },
                 "FollowUpTargetsOptions": {
                     "one": "One Creature",
-                    "all": "All Creatures"
+                    "all": "All Creatures",
+                    "choose": "Chosen Creatures"
                 },
+                "FollowUpTargetsChoose": "Choose the creatures affected.",
                 "MissingActor": "The summon actor could not be found.",
                 "NoSummons": "No summon creatures are configured.",
                 "AcBonus": "AC Bonus",
@@ -1547,28 +1857,40 @@
                 "AttackDamageBonus": "Attack Damage Bonus",
                 "SaveDamageBonus": "Save Damage Bonus",
                 "HealingBonus": "Healing Bonus",
-                "NativeHint": "Formula. Overrides the summon activity's value when set. Supports @item.level and @summon.",
-                "MatchAttacks": "Match Attacks",
-                "MatchAttacksHint": "The summon's own attacks use the summoner's attack bonus.",
-                "MatchSaves": "Match Saves",
-                "MatchSavesHint": "The summon's own save DCs use the summoner's save DC.",
-                "MatchProficiency": "Match Proficiency",
-                "MatchProficiencyHint": "The summon uses the summoner's proficiency bonus.",
+                "MatchAttacks": {
+                    "Label": "Match Attacks",
+                    "Hint": "The summon's own attacks use the summoner's attack bonus."
+                },
+                "MatchSaves": {
+                    "Label": "Match Saves",
+                    "Hint": "The summon's own save DCs use the summoner's save DC."
+                },
+                "MatchProficiency": {
+                    "Label": "Match Proficiency",
+                    "Hint": "The summon uses the summoner's proficiency bonus."
+                },
                 "Tier": "{count} × CR {cr} or lower",
                 "TierPrompt": "Choose how many creatures appear.",
                 "Pick": "Choose up to {count} creatures.",
                 "PickOne": "Choose a creature.",
                 "PlaceSummonFirst": "You must place summons from {feature} before using {activity}!",
                 "NoMatching": "No creatures in the monster compendiums match this summon.",
-                "PickMode": "Creature Choice",
-                "PickModeHint": "All creates every entry. One lets the user pick a single entry. Budget lets the user split a budget across the entries, each costing its weight.",
+                "PickMode": {
+                    "Label": "Creature Choice",
+                    "Hint": "All creates every entry. One lets the user pick a single entry. Budget lets the user split a budget across the entries, each costing its weight."
+                },
                 "PickOptions": {
                     "all": "All",
                     "one": "One",
                     "budget": "Budget"
                 },
-                "Budget": "Budget",
-                "BudgetHint": "Formula for the total weight the user can pick when Creature Choice is Budget."
+                "Budget": {
+                    "Label": "Budget",
+                    "Hint": "Formula for the total weight the user can pick when Creature Choice is Budget."
+                },
+                "Native": {
+                    "Hint": "Formula. Overrides the summon activity's value when set. Supports @item.level and @summon."
+                }
             }
         },
         "Backups": {
@@ -1737,6 +2059,10 @@
                     "Title": "General",
                     "Content": "General holds module-wide options."
                 },
+                "animations": {
+                    "Title": "Animations",
+                    "Content": "Animations turns CAT animations and their sounds on or off."
+                },
                 "automation": {
                     "Title": "Automation Sources",
                     "Content": "Automation Sources has its own tour."
@@ -1751,7 +2077,7 @@
                 },
                 "integration": {
                     "Title": "Integration",
-                    "Content": "Integration covers Dice So Nice and animation modules."
+                    "Content": "Integration covers DDB Importer and Dice So Nice."
                 },
                 "interface": {
                     "Title": "Interface",
@@ -1783,6 +2109,18 @@
             "NoPush": "Don't push",
             "PushPrompt": "How far to push {target}?",
             "CleavePrompt": "Make a Cleave attack against a second creature?"
+        },
+        "Sound": {
+            "Label": "Sound",
+            "Hint": "Sound played when the animation starts."
+        },
+        "ImpactSound": {
+            "Label": "Impact Sound",
+            "Hint": "Sound played when the animation hits."
+        },
+        "SoundVolume": {
+            "Label": "Sound Volume",
+            "Hint": "Volume of the sound."
         }
     }
 }
