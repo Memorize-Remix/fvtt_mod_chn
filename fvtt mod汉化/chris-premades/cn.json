@@ -208,7 +208,10 @@
 			"DamageScaleIdentifier": "伤害比例标识符：",
 			"DamageType": "伤害类型",
 			"DamageTypes": "伤害类型",
-			"DarknessAnimation": "真实黑暗的光照效果",
+			"DarknessAnimation": {
+				"Label": "真实黑暗的光照效果",
+				"Hint": "启用“使用真实黑暗”时，创建黑暗区域所用的光照效果。下方动画不使用此设置。"
+			},
 			"DashAnimation": "疾走动画：",
 			"DiceSize": "骰子面数",
 			"DisplayFormulaRoll": "显示公式掷骰：",
@@ -260,7 +263,10 @@
 			"SimultaneousUses": "同时使用次数：",
 			"SizeLimit": "体型限制：",
 			"Skills": "技能",
-			"Sound": "声音",
+			"Sound": {
+				"Label": "声音",
+				"Hint": "每枚投射物发射时播放的音频文件。"
+			},
 			"SpecificAnimation": "{option} 动画：",
 			"SpellSchools": "法术学派",
 			"SpellSlot": "{option} 法术位：",
@@ -270,7 +276,10 @@
 			"SummonerOnly": "仅限召唤者：",
 			"Time": "时间",
 			"TimeFormat": "时间格式：",
-			"TintMap": "场景染色",
+			"TintMap": {
+				"Label": "场景染色",
+				"Hint": "变形期间，在场景背景上显示红色脉冲光效。"
+			},
 			"Token": "Token：",
 			"TokenAnimation": "Token动画：",
 			"TokenAnimationScale": "Token动画比例：",
@@ -293,7 +302,9 @@
 			"ArmorTypes": "护甲类型：",
 			"AttackActivity": "攻击行动",
 			"Attacker": "攻击者",
-			"AttackType.Label": "攻击类型",
+			"AttackType": {
+				"Label": "攻击类型"
+			},
 			"BaseMaxSummons": "基础召唤数量上限",
 			"BlockingConditions": "阻止状态",
 			"Bonus": "加值",
@@ -317,7 +328,10 @@
 			"Identifiers": "标识符",
 			"Magical": "魔法",
 			"MaxSpellLevel": "最大法术环阶：",
-			"MoonColor": "红月：",
+			"MoonColor": {
+				"Label": "红月",
+				"Hint": "将月亮、月光和能量环染为红色；关闭后保留白色。"
+			},
 			"MoonColorHint": "将月亮、月光和能量环染为红色；关闭后保留白色。",
 			"None": "无",
 			"PromptTargets": "提示选择目标：",
@@ -385,7 +399,8 @@
 			},
 			"Label": "标签",
 			"Masteries": "精通",
-			"ActivityIdentifier": "行动标识符"
+			"ActivityIdentifier": "行动标识符",
+			"DurationRounds": "持续时间（轮）"
 		},
 		"Cover": {
 			"Full": "全身掩护",
@@ -885,7 +900,8 @@
 			"You": "你",
 			"CreatureNameAndSize": "{size} {name}",
 			"SelectTarget": "选择一个目标：",
-			"SelectTargets": "最多选择 {maxAmount} 个目标。"
+			"SelectTargets": "最多选择 {maxAmount} 个目标。",
+			"CannotSee": "你看不到该生物。"
 		},
 		"GenericEffects": {
 			"ConditionAdvantage": "条件优势",
@@ -3036,840 +3052,365 @@
 			"ZoneOfTruth": {
 				"Save": "诚实之域: 豁免"
 			},
-			"All.Banishment.Native": "哪些被放逐的生物原本来自其他位面？",
-			"All.BestowCurse.Ability": "诅咒哪项属性？",
-			"All.CallLightning.Storming": "施法地点是否已处于暴风雨中？",
-			"All.VampiricTouch.HealingMultiplier": "治疗倍数",
-			"All.WallOfFire.Heat": "受热",
-			"All.WallOfFire.PreviewHeat": "{count} 个目标处于高温中",
-			"All.HungerOfHadar.Upcast": "升环施法时，增加哪一项伤害？",
-			"All.AnimateDead.Controlled": "受控",
-			"All.AnimateDead.NotFound": "怪物合集中找不到 {creature} 角色，请手动配置活化死尸。",
-			"All.AnimateDead.Reassert.Content": "选择要重新控制的召唤物（最多 {max} 个）",
-			"All.AnimateDead.Reassert.Label": "剩余秒数：{time}",
-			"All.AnimateDead.Reassert.Title": "重新控制",
-			"All.AnimateDead.ReassertMax": "重新控制的召唤物数量上限",
-			"All.AnimateDead.Skeleton": "骷髅",
-			"All.AnimateDead.Zombie": "僵尸",
-			"All.ArcaneGrimoire": "奥术回想加值",
-			"All.ArtificerPlans.AllCreated": "你没有尚未制造的已知奇械师设计方案！",
-			"All.ArtificerPlans.AlreadyCreated": "已按 {item} 的设计方案制造过物品！",
-			"All.ArtificerPlans.Choose": "选择要学习的物品设计方案：",
-			"All.ArtificerPlans.ChooseSwapPlan": "选择要替换的魔法物品设计方案",
-			"All.ArtificerPlans.Create": "选择要用于制造的物品设计方案：",
-			"All.ArtificerPlans.CustomCompendium": "定制魔法物品合集",
-			"All.ArtificerPlans.Known": "已知设计方案",
-			"All.ArtificerPlans.LearnNew": "学习新设计方案",
-			"All.ArtificerPlans.Limit": "魔法物品数量上限",
-			"All.ArtificerPlans.MaxCreated": "你已达到可创建物品的最大数量！（{max} 个中的 {count} 个）",
-			"All.ArtificerPlans.MaxKnown": "你已达到奇械师设计方案的已知数量上限！（{count}/{max}）",
-			"All.ArtificerPlans.NoPlans": "你没有已知的奇械师设计方案！",
-			"All.ArtificerPlans.NotPrepared": "（未准备）",
-			"All.ArtificerPlans.NotPreparedPrompt": "以下物品的设计方案尚未配置：{items}。请分别使用各方案物品，将其与合集物品关联。",
-			"All.BeguilingTwist.Select": "选择状态",
-			"All.ChannelDivinity": "选择引导神力效果：",
-			"All.Darkness.SeeThroughIdentifiers": "黑暗穿透特性标识符",
-			"All.Darkness.SeeThroughIdentifiersHint": "通过这些特性之一施放此法术时，施法者能看穿法术产生的黑暗。",
-			"All.Darkness.SpreadAroundCorners": "绕过墙角扩散",
-			"All.Darkness.SpreadAroundCornersHint": "放置的黑暗会绕墙角扩散；以自身为中心施放的黑暗则会被墙壁阻挡。",
-			"All.Dueling": "可豁免此特性使用要求的特性标识符。",
-			"All.Fall.Acr": "是 (特技)",
-			"All.Fall.Ath": "是 (运动)",
-			"All.Fall.Creature": "落到其他生物上",
-			"All.Fall.Ground": "落到地面上",
-			"All.Fall.Reaction": "消耗反应动作以安全的姿势坠落？",
-			"All.Fall.Tiny": "一个或是双方都是微型生物",
-			"All.Fall.Type": "跌落类型：",
-			"All.Fall.Water": "落入水中",
-			"All.FindFamiliar.Ask": "每次询问",
-			"All.FindFamiliar.Choose": "选择一个魔宠。",
-			"All.FindFamiliar.CreatureType": "魔宠生物类型",
-			"All.FindFamiliar.CreatureTypeHint": "始终召唤此生物类型，不再询问。“荒野伙伴”始终召唤妖精。",
-			"All.FindFamiliar.Folder": "魔宠角色文件夹",
-			"All.FindFamiliar.InvalidSpell": "只有具有接触范围的法术才能通过你的魔宠施展。",
-			"All.FindFamiliar.NoActors": "在{folder}文件夹中没有找到角色。",
-			"All.FindFamiliar.ReactionUsed": "你的魔宠已经使用了它的反应。",
-			"All.FindFamiliar.TooFar": "你的魔宠距离过远。",
-			"All.FindFamiliar.TouchRange": "接触法术距离",
-			"All.FindFamiliar.Type": "选择魔宠的生物类型。",
-			"All.Hex.Hexed": "被诅咒",
-			"All.Hex.Multiple": "选择要从哪个生物身上转移脆弱诅咒。",
-			"All.Hex.SelectAbility": "选择一项属性，使目标进行该属性的检定时具有劣势。",
-			"All.Interception.Equipped": "装备物品",
-			"All.Interception.EquippedHint": "必须装备这些物品类型中的一种或多种。",
-			"All.Interception.Prompt": "使用 {item} 来减少对 {name} 造成的伤害吗？",
-			"All.Jump.DifficultTerrain": "是否降落在困难地形？",
-			"All.Jump.LowObstacle": "是否有低矮障碍物？",
-			"All.LayOnHands.NoDisease": "目标没有患病。",
-			"All.LayOnHands.NoPoison": "目标没有中毒。",
-			"All.OneWithShadows.Bright": "您只能在微光光照或黑暗中使用此功能。",
-			"All.Protection": "消耗反应保护 {name} 吗？",
-			"All.ProtectionFromEvilAndGood.ConditionsHint": "目标不会因所列生物类型的能力而陷入这些状态。若已陷入其中一种状态，则为结束该状态而进行的豁免具有优势。",
-			"All.Rage.AllowConcentration": "允许专注：",
-			"All.Rage.AllowHeavyArmor": "允许重甲：",
-			"All.Rage.AllowSpellcasting": "允许施法：",
-			"All.Rage.Concentration": "狂暴期间无法维持专注！",
-			"All.Rage.HeavyArmor": "穿着重甲时无法狂暴！",
-			"All.Rage.Spellcasting": "狂暴时你无法施法！",
-			"All.SneakAttack.Auto": "自动使用：",
-			"All.SneakAttack.CunningStrike": "诡诈打击",
-			"All.SneakAttack.Riders": "额外附带效果",
-			"All.UnarmedFighting": "对哪个被擒抱的生物造成伤害？",
-			"All.WildShape.Choose": "选择荒野形态：",
-			"All.WildShape.ChooseForm": "选择要替换的荒野形态",
-			"All.WildShape.ChooseNewForm": "，或选择“无”以学习新的荒野形态。",
-			"All.WildShape.GrantFlySpeed": "解锁飞行速度所需的职业等级",
-			"All.WildShape.GrantSwimSpeed": "解锁游泳速度所需的职业等级",
-			"All.WildShape.KnownForms": "已知形态",
-			"All.WildShape.MaxCR": "挑战等级上限",
-			"All.WildShape.MaxKnown": "你已知的荒野形态过多！（{count}/{max}）",
-			"All.WildShape.NoForms": "你没有已知的荒野形态！",
-			"All.WildShape.Prompt": "选择荒野形态，以及新形态继续穿戴的装备：",
-			"All.WildShape.Revert": "荒野变形: 恢复",
-			"All.WildShape.FormCompendiums": "荒野形态合集",
-			"All.WildShape.FormCompendiumsHint": "使用这些合集代替设置中配置的怪物合集。",
-			"All.CompelledDuel.EndEffect": "施法者结束回合时，与目标相距超过 {distance} 英尺。是否结束强令对决？",
-			"All.CompelledDuel.TeleportAnimation": "回返动画",
-			"All.FogCloud.SpreadAroundCorners": "绕过墙角扩散",
-			"All.FogCloud.SpreadAroundCornersHint": "云雾会绕墙角扩散。",
-			"All.Sanctuary.Failed": "无法攻击该目标 - 必须选择一个别的目标，否则将失去该次攻击机会！",
-			"All.DragonsBreath.DragonBreath": "龙息",
-			"All.DragonsBreath.BonusDice": "额外骰子",
-			"All.DragonsBreath.BonusDiceHint": "与法术环阶相加，得出伤害骰数量。",
-			"All.GustOfWind.DistanceHint": "豁免失败的生物沿线形区域被推开的距离，以英尺计。",
-			"All.GustOfWind.NoRegion": "未放置或未找到造风术的线形区域。",
-			"All.GustOfWind.SkipCaster": "施法者不受自己的造风术影响。",
-			"All.HeatMetal.Drop": "丢下受热物品吗？",
-			"All.HeatMetal.MustDrop": "豁免失败，必须丢下受热物品！",
-			"All.HeatMetal.Unable": "无法丢下",
-			"All.MirrorImage.Hit": "攻击命中了一个镜像并摧毁了它.",
-			"All.MirrorImage.Miss": "攻击目标是一个镜像，但未命中.",
-			"All.MirrorImage.Duplicates": "幻象",
-			"All.MirrorImage.Thresholds": "攻击转移阈值",
-			"All.MirrorImage.ThresholdsHint": "仅限 2014 规则。分别填写剩余 1 个、2 个、3 个及以上幻象时，将攻击转移给幻象所需的 d20 结果，以逗号分隔。",
-			"All.MirrorImage.DieSizeHint": "仅限 2024 规则。施法者被命中时，为每个剩余幻象投掷的骰子。",
-			"All.MirrorImage.Threshold": "幻象命中阈值",
-			"All.MirrorImage.ThresholdHint": "仅限 2024 规则。任意幻象骰达到此数值时，攻击改为命中幻象。",
-			"All.MirrorImage.DuplicateBaseAC": "幻象基础护甲等级",
-			"All.MirrorImage.DuplicateBaseACHint": "与敏捷调整值相加，得出各幻象的护甲等级。",
-			"All.Moonbeam.LightColor": "光照颜色",
-			"All.Moonbeam.LightColorHint": "光束内微光的十六进制颜色值。留空则不染色。",
-			"All.Moonbeam.LightAnimation": "光照动画",
-			"All.Moonbeam.LightAnimationHint": "光束内光源使用的动画。",
-			"All.Moonbeam.ShapechangerIdentifiers": "变形生物特性标识符",
-			"All.Moonbeam.ShapechangerIdentifiersHint": "具有任一所列特性标识符，或具有变形生物子类型的生物，进行此豁免时具有劣势。仅用于 2014 版法术。",
-			"All.Moonbeam.Shapechanger": "变形生物",
-			"All.Moonbeam.ShapechangerDisadvantage": "月华之光：变形生物",
-			"All.SpellStoringItem.NoItems": "你和盟友都没有携带适合储存法术的物品！",
-			"All.SpellStoringItem.Existing": "已有储法物品",
-			"All.SpellStoringItem.Prompt": "选择一个用来存储法术的物品：",
-			"All.SpellStoringItem.Recharge": "{actor} 为 {target} 携带的储法物品 <b>{item}</b> 充能，将使用次数从 {uses} 恢复至 {max}。",
-			"All.SpiritualWeapon.Style": "选择武器的样式。",
-			"All.SpiritualWeapon.Weapon": "选择武器的形态。",
-			"All.SpiritualWeapon.Color": "选择武器的颜色。",
-			"All.SpiritualWeapon.Styles.Astral": "星界",
-			"All.SpiritualWeapon.Styles.Dark": "黑暗",
-			"All.SpiritualWeapon.Styles.Flaming": "燃烧",
-			"All.SpiritualWeapon.Styles.Liquid": "液体",
-			"All.SpiritualWeapon.Styles.Simple": "简单",
-			"All.SpiritualWeapon.Styles.Spectral": "幽灵",
-			"All.SpiritualWeapon.OutOfReach": "目标不在灵体武器的触及范围内。",
-			"All.SpiritualWeapon.MissingFile": "无法将已保存的灵体武器 Token 图像解析为文件。",
-			"All.SpiritualWeapon.SavedTokenImg": "已保存的武器 Token",
-			"All.SpiritualWeapon.SavedTokenImgHint": "从武器选择器保存的 Token 图像。设置后会跳过选择器；清空后，下次施法时可重新选择。",
-			"All.SpiritualWeapon.Reach": "武器触及范围",
-			"All.SpiritualWeapon.ReachHint": "目标必须位于武器周围此距离内，以英尺计。",
-			"All.SummonBeast.Maul": "撕咬",
-			"All.SummonBeast.Flyby": "飞掠",
-			"All.SummonBeast.PackTactics": "集群战术",
-			"All.SummonBeast.WaterBreathing": "水下呼吸",
-			"All.WardingBond.Distance": "建立联结的生物相距超过距离上限。是否结束守护之链？",
-			"All.WardingBond.MaxDistanceHint": "施法者与目标相距超过此数值时，联结结束，以英尺计。设为 0 可禁用距离检查。",
-			"All.WardingBond.NoToken": "守护之链需要场景中存在施法者的 Token。",
-			"All.EnlargeReduce.SizeSteps": "体型类别",
-			"All.SummonUndead.DeathlyTouch": "致死之触",
-			"All.SummonUndead.FesteringAura": "腐灭灵光",
-			"All.SummonUndead.GraveBolt": "暗澹箭",
-			"All.SummonUndead.IncorporealPassage": "虚体移动",
-			"All.SummonUndead.RottingClaw": "腐烂爪击",
-			"All.SummonUndead.RottingClawParalyze": "腐烂爪击: 麻痹",
-			"All.SummonShadowspawn.ChillingRend": "冻寒撕裂",
-			"All.SummonShadowspawn.DreadfulScream": "恐惧尖叫",
-			"All.SummonShadowspawn.ShadowStealth": "幽影隐匿",
-			"All.SummonShadowspawn.TerrorFrenzy": "惧怖狂怒",
-			"All.SummonShadowspawn.WeightOfSorrow": "哀伤之重",
-			"All.SummonConstruct.BerserkLashing": "狂怒乱击",
-			"All.SummonConstruct.HeatedBody": "灼热之躯",
-			"All.SummonConstruct.StoneLethargy": "石迷昏眠",
-			"All.SummonElemental.AmorphousForm": "不定形态",
-			"All.SummonFey.Select": "要魅惑谁？",
-			"All.SummonCelestial.HealingTouch": "治愈之触",
-			"All.SummonCelestial.RadiantBow": "光耀之弓",
-			"All.SummonCelestial.RadiantMace": "光耀之锤",
-			"All.SummonCelestial.Temp": "选择获得临时生命值的生物。",
-			"All.SummonDraconicSpirit.BreathWeapon": "吐息武器",
-			"All.SummonDraconicSpirit.SharedResistances": "分享抗性",
-			"All.SummonDraconicSpirit.ResistanceType": "选择要共享抗性的伤害类型。",
-			"All.SummonFiend.DeathThroes": "焚身爆",
-			"All.SummonFiend.DevilsSight": "魔鬼视界",
-			"All.SummonFiend.FieryStrike": "狂焰袭",
-			"All.SummonFiend.HurlFlame": "投掷烈焰",
-			"All.SummonFiend.MagicResistance": "魔法抗性",
-			"All.GuardianOfFaith.Damage": "信仰守卫: 伤害",
-			"All.PrismaticWall.LayerDestroyed": "虹光法墙的{layer}层被摧毁。",
-			"All.PrismaticWall.Layers.red": "红色",
-			"All.PrismaticWall.Layers.orange": "橙色",
-			"All.PrismaticWall.Layers.yellow": "黄色",
-			"All.PrismaticWall.Layers.green": "绿色",
-			"All.PrismaticWall.Layers.blue": "蓝色",
-			"All.PrismaticWall.Layers.indigo": "靛蓝",
-			"All.PrismaticWall.Layers.violet": "紫罗兰色",
-			"All.PrismaticWall.Petrified": "虹光法墙：石化",
-			"All.PrismaticWall.OtherPlane": "虹光法墙：其他位面",
-			"All.WallOfWater.Frozen": "冻结的水墙",
-			"All.WallOfDeath.Siphon": "是否使用反应，从死墙术获得 {amount} 点临时生命值？",
-			"All.WallOfStone.Escape": "{name} 被墙壁包围。是否使用其反应移出？",
-			"Generic.AdditionalTargets.HostileTarget": "对目标怀有敌意",
-			"Generic.AdditionalTargets.MatchTarget": "匹配目标",
-			"Generic.AdditionalTargets.NeutralTarget": "中立",
-			"Generic.AdditionalTargets.RangeFromHint": "作为测距起点的 Token。",
-			"Generic.AdditionalTargets.TargetHint": "任何小于 1 的值都将被视为无限制。",
-			"Generic.AuraDesignation.Prompt": "选择不受此法术影响的生物。施法者始终不受影响。",
-			"Generic.AttackRider.BonusDamageTypeHint": "额外伤害的伤害类型。空时使用攻击的伤害类型。",
-			"Generic.AttackRider.BonusHint": "选择此选项时，掷骰会增加额外伤害。",
-			"Generic.AttackRider.CreatureTypeBonus": "生物类型加值",
-			"Generic.AttackRider.CreatureTypeBonusHint": "所有命中目标均属于“目标生物类型”时，额外增加的伤害。",
-			"Generic.AttackRider.Limit": "限制",
-			"Generic.AttackRider.LimitHint": "一次伤害掷骰最多可选择多少个带标签的选项。",
-			"Generic.AttackRider.MaxSizeHint": "仅在所有命中目标的体型均不超过此值时，提供此选项。",
-			"Generic.AttackRider.OwnTurn": "仅限自身回合",
-			"Generic.AttackRider.OwnTurnHint": "在战斗中，仅在攻击者自己的回合中提供此选项。",
-			"Generic.AttackRider.RequiredItems": "所需物品",
-			"Generic.AttackRider.RequiredItemsHint": "仅在角色拥有使用任一所列标识符的物品时，提供此选项。",
-			"Generic.AttackRider.SelfAsTouch": "将自身射程视为接触",
-			"Generic.AttackRider.SelfAsTouchHint": "行动射程为“自身”时，对命中目标执行该行动，而非对攻击者自身执行。",
-			"Generic.AttackRider.SuppressedBy": "阻止使用的物品",
-			"Generic.AttackRider.SuppressedByHint": "角色拥有使用任一所列标识符的物品时，不提供此选项。",
-			"Generic.AttackRider.Tag": "标签",
-			"Generic.AttackRider.TagHint": "带标签的选项会归入拥有该标签的加值之下，作为其可选项，不再单独列为加值。",
-			"Generic.AttackRider.TargetCreatureTypes": "目标生物类型",
-			"Generic.AttackRider.TargetCreatureTypesHint": "会受到“生物类型加值”额外伤害的生物类型。",
-			"Generic.AttackRider.WorkflowProperty": "工作流属性",
-			"Generic.AttackRider.WorkflowPropertyHint": "仅在此前的加值已设置此工作流属性时，提供此选项。",
-			"Generic.BladeSpell.AbilityHint": "武器攻击和伤害掷骰使用的属性。“施法属性”使用此法术的施法属性。",
-			"Generic.BladeSpell.ActivityIdHint": "仅在使用此行动时运行。留空则对任意行动运行。",
-			"Generic.BladeSpell.ActivityNearby": "邻近目标行动",
-			"Generic.BladeSpell.ActivityNearbyHint": "对命中目标附近生物使用的行动。该行动的目标数量限制可选生物数量。",
-			"Generic.BladeSpell.ActivityNearbyRange": "邻近目标行动范围",
-			"Generic.BladeSpell.ActivityNearbyRangeHint": "可选为邻近目标行动目标的生物，与命中目标的最大距离。",
-			"Generic.BladeSpell.ActivityOnHit": "命中时行动",
-			"Generic.BladeSpell.ActivityOnHitHint": "当武器攻击命中时对目标使用的行动。",
-			"Generic.BladeSpell.BonusDamageDieDenominationHint": "武器攻击附加伤害骰的面数。设为 0 则不添加。",
-			"Generic.BladeSpell.BonusDamageDieFormula": "额外骰子公式",
-			"Generic.BladeSpell.BonusDamageDieFormulaHint": "额外伤害骰数量的公式。留空则使用戏法成长规则。",
-			"Generic.BladeSpell.BonusDamageTypes": "额外伤害类型",
-			"Generic.BladeSpell.BonusDamageTypesHint": "额外伤害骰子的伤害类型。",
-			"Generic.BladeSpell.DamageTypesHint": "可以替代武器伤害类型的伤害类型。",
-			"Generic.BladeSpell.EffectNearby": "邻近目标效果",
-			"Generic.BladeSpell.EffectNearbyHint": "效果应用于命中目标附近的生物。",
-			"Generic.BladeSpell.EffectNearbyRange": "邻近目标效果范围",
-			"Generic.BladeSpell.EffectNearbyRangeHint": "可以获得邻近目标效果的生物，与命中目标的最大距离。",
-			"Generic.BladeSpell.EffectNearbyTargets": "邻近效果目标数",
-			"Generic.BladeSpell.EffectNearbyTargetsHint": "接收附近效果的生物的最大数量。",
-			"Generic.BladeSpell.MeleeOnly": "仅限近战武器",
-			"Generic.BladeSpell.MeleeOnlyHint": "仅提供装备好的近战武器。",
-			"Generic.BladeSpell.NoWeapons": "未装备有效武器。",
-			"Generic.BladeSpell.OnHitEffect": "命中时效果",
-			"Generic.BladeSpell.OnHitEffectHint": "武器攻击击中时对目标施加效果。",
-			"Generic.BladeSpell.OptionalDamageReplacement": "允许保留原伤害类型",
-			"Generic.BladeSpell.OptionalDamageReplacementHint": "让施法者保持武器的正常伤害类型。",
-			"Generic.BladeSpell.ProficientOnly": "仅限具有熟练的武器",
-			"Generic.BladeSpell.ProficientOnlyHint": "仅提供施法者具有熟练的武器。",
-			"Generic.BladeSpell.ReplaceDamage": "替换伤害类型吗？",
-			"Generic.BladeSpell.SelectNearbyTarget": "选择目标。",
-			"Generic.BladeSpell.SelectNearbyTargets": "选择目标。",
-			"Generic.BladeSpell.Weapon": "用什么武器攻击？",
-			"Generic.ChoiceRemoveCondition": "选择要移除的状态：",
-			"Generic.Common.AttackTypeHint": "按攻击类型限制此特性。",
-			"Generic.Common.Costs": "使用行动的消耗设置",
-			"Generic.Common.DamageTypeHint": "仅在造成所列类型伤害时使用此特性。",
-			"Generic.Common.HealingTypeHint": "仅在造成所列类型治疗时使用此特性。",
-			"Generic.Common.IdentifierHint": "仅对所列物品启用此特性。",
-			"Generic.Common.ItemTypeHint": "仅对所列物品类型启用此特性。",
-			"Generic.Common.PacksHint": "使用这些合集而不是设置中配置的合集。",
-			"Generic.Common.Phase": "阶段",
-			"Generic.Common.PhaseHint": "在掷骰流程的哪个阶段提供此加值。",
-			"Generic.Common.PropertyHint": "仅对具有任一所列属性的物品启用此特性。",
-			"Generic.Common.RollActivity": "使用此特性时，执行指定行动的掷骰。",
-			"Generic.Common.RollItem": "使用此特性时，执行指定物品的掷骰。",
-			"Generic.Common.SpellLevelHint": "按法术环阶限制此特性。",
-			"Generic.Common.SpellSchoolHint": "按法术学派限制此特性。",
-			"Generic.Common.RiderNearbyRange": "附近范围",
-			"Generic.Common.RiderNearbyRangeHint": "附带行动也会以命中目标周围此距离内的生物为目标。设为 0 则仅以命中目标为目标。",
-			"Generic.Common.RiderAnimationHint": "使用附带效果时，在命中目标身上播放的动画。",
-			"Generic.ConsumeItemToUse": "消耗{item}才能使用该特性吗？",
-			"Generic.ContestedCheck.AdvantageMaxSizeHint": "所有目标体型均不超过此值时，对抗检定具有优势。",
-			"Generic.ContestedCheck.Grapple": "擒抱",
-			"Generic.ContestedCheck.ShoveProne": "推撞（击倒）",
-			"Generic.ContestedCheck.ShovePush": "推撞（推离）",
-			"Generic.ContestedCheck.SizeCheck": "体型检查",
-			"Generic.ContestedCheck.SizeCheckHint": "排除体型过大或免疫本次擒抱、推撞的目标。",
-			"Generic.ContestedCheck.SourceAbilitiesHint": "未指定技能时，使用者进行对抗所用的属性检定。选择调整值最高的一项掷骰。",
-			"Generic.ContestedCheck.SourceSkillsHint": "使用者进行对抗所用的技能。选择总加值最高的一项掷骰。行动本身配置的检定由目标进行。",
-			"Generic.DamageBonusToOneRoll.BonusDamageType": "额外伤害类型",
-			"Generic.DamageBonusToOneRoll.BonusDamageTypeHint": "作为此奖励的选择提供的伤害类型。",
-			"Generic.DamageBonusToOneRoll.Critical": "允许重击",
-			"Generic.DamageBonusToOneRoll.CriticalHint": "此加值可以应用重击规则。",
-			"Generic.DamageBonusToOneRoll.EveryRoll": "适用于每次掷骰",
-			"Generic.DamageBonusToOneRoll.EveryRollHint": "将此加值加入多次攻击中的每次掷骰。",
-			"Generic.DamageBonusToOneRoll.OncePerTurn": "每回合一次",
-			"Generic.DamageBonusToOneRoll.OncePerTurnHint": "此加值每回合限用一次。",
-			"Generic.DamageBonusToOneRoll.TargetCreatureTypes": "目标生物类型",
-			"Generic.DamageBonusToOneRoll.TargetCreatureTypesHint": "仅对所列生物类型的命中目标应用此加值。",
-			"Generic.DamageBonusToOneRoll.TargetEffects": "目标效果",
-			"Generic.DamageBonusToOneRoll.TargetEffectsHint": "仅对带有你所创建的任一所列效果的命中目标应用此加值。",
-			"Generic.DamageBonusToOneRoll.TargetWounded": "目标已经受伤",
-			"Generic.DamageBonusToOneRoll.TargetWoundedHint": "仅在目标的当前生命值未满时应用此加值。",
-			"Generic.DamageBonusToOneRoll.MaxTargets": "最大目标数",
-			"Generic.DamageBonusToOneRoll.MaxTargetsHint": "此加值最多应用于多少个目标。设为 0 则应用于全部目标。",
-			"Generic.DamageBonusToOneRoll.AttackerRange": "与攻击者的距离",
-			"Generic.DamageBonusToOneRoll.AttackerRangeHint": "仅对攻击者此距离内的目标应用加值，以英尺计。设为 0 则忽略距离。",
-			"Generic.DamageBonusToOneRoll.RequireHit": "需要命中",
-			"Generic.DamageBonusToOneRoll.RequireHitHint": "仅对被命中的目标应用此加值。",
-			"Generic.ExtraAttack": "攻击所用物品的标识符。",
-			"Generic.Grapple.ActivityInfo": "使用行动信息",
-			"Generic.Grapple.ActivityInfoHint": "图标、物品名称和检定 DC 均取自触发此行动的豁免行动。",
-			"Generic.Grapple.AutoHint": "直接应用擒抱，无需掷骰。",
-			"Generic.Grapple.ConditionsHint": "附加到擒抱效果上的其他状态。",
-			"Generic.Grapple.FlatDCHint": "若填写此项，则覆盖行动的信息。",
-			"Generic.Grapple.ReplaceActivity": "替换行动",
-			"Generic.Grapple.ReplaceActivityHint": "舍弃原行动的掷骰，改为执行擒抱宏。",
-			"Generic.Grapple.Size": "检查目标体型",
-			"Generic.ItemRecovery.FormulaHint": "恢复使用次数的公式。留空则恢复全部使用次数。",
-			"Generic.ItemRecovery.Period": "恢复周期",
-			"Generic.MovementAnimation.MoveAnimation": "移动动画",
-			"Generic.MovementAnimation.Fastest": "最快速度",
-			"Generic.MovementAnimation.MovementType": "消耗的移动距离",
-			"Generic.MovementAnimation.MovementEffect": "移动特效",
-			"Generic.MovementAnimation.NoMovement": "没有剩余移动距离！",
-			"Generic.MovementAnimation.SelectAnimation": "选择动画",
-			"Generic.MultiSingleTarget.Context": "选择多少个？（最多：{totalTargets}）",
-			"Generic.MultiSingleTarget.Reaction": "使用反应？",
-			"Generic.MultiSingleTarget.CombineAttacks": "合并攻击",
-			"Generic.NextHitRider.BonusDamageTypeHint": "额外伤害的类型。选择“无”则沿用攻击的伤害类型。",
-			"Generic.NextHitRider.BonusHint": "下次命中时附加的伤害。@scaling 为升环施法提高的环阶数。",
-			"Generic.NextHitRider.EndSpell": "结束法术",
-			"Generic.NextHitRider.EndSpellHint": "附带行动掷骰后，满足何种条件时结束法术。",
-			"Generic.NextHitRider.EndSpellOptions.always": "总是",
-			"Generic.NextHitRider.EndSpellOptions.never": "从不",
-			"Generic.NextHitRider.EndSpellOptions.onSave": "目标豁免成功时",
-			"Generic.NextHitRider.RollActivityHint": "结算额外伤害后，对命中目标执行的行动。",
-			"Generic.PreventDeath.DCFromDamage": "将造成的伤害添加至 DC",
-			"Generic.PreventDeath.DeathOnly": "仅直接杀死",
-			"Generic.PreventDeath.ExcludeCritical": "忽略重击",
-			"Generic.PreventDeath.ExcludeDamageTypes": "忽略的伤害类型",
-			"Generic.PreventDeath.InstantDeath": "包括直接被杀",
-			"Generic.PreventDeath.SaveActivity": "免死豁免行动",
-			"Generic.PreventDeath.SaveActivityHint": "使用此特性时执行指定行动；若豁免失败，此特性无法阻止死亡。",
-			"Generic.ProficiencyChoice.EffectHint": "对每个目标应用的效果。效果更改键中的 {key} 占位符会替换为所选技能或工具的数据路径。",
-			"Generic.ProficiencyChoice.Proficiency": "熟练",
-			"Generic.ProficiencyChoice.ProficiencyHint": "根据目标当前的熟练程度限制可选项。",
-			"Generic.ProficiencyChoice.Prompt": "为 {name} 选择一项技能或工具。",
-			"Generic.ProficiencyChoice.Traits": "选择",
-			"Generic.ProficiencyChoice.TraitsHint": "提供技能、工具或两者兼而有之。",
-			"Generic.PushOnFail.AnimationHint": "从使用者连向各目标的动画。移动会在动画过程中执行。",
-			"Generic.PushOnFail.Choose": "选择距离",
-			"Generic.PushOnFail.ChooseHint": "询问要移动的距离，以 5 英尺为步长，不超过上限。关闭后，目标移动完整距离。",
-			"Generic.PushOnFail.DistanceHint": "最大移动距离（以英尺为单位）。接受公式。",
-			"Generic.PushOnFail.MaxSizeHint": "体型超过此值的目标不会被移动。",
-			"Generic.PushOnFail.Prompt": "让 {target} 移动多远？",
-			"Generic.PushOnFail.StopAdjacent": "相邻时停止",
-			"Generic.PushOnFail.StopAdjacentHint": "拉近目标时，最多拉至与使用者相邻的位置。",
-			"Generic.RedirectAttack.ActivityHint": "转移攻击目标时，执行指定行动。留空则使用整个物品。",
-			"Generic.RedirectAttack.DispositionHint": "新目标相对于被攻击生物的敌友关系。",
-			"Generic.RedirectAttack.RangeHint": "被攻击的生物与新目标之间的最大距离。",
-			"Generic.RedirectAttack.RequireCover": "需要掩护",
-			"Generic.RedirectAttack.RequireCoverHint": "仅在被攻击生物相对于攻击者具有掩护时，提供转移攻击的选项。",
-			"Generic.RedirectAttack.Select": "使用 {item} 将 {attack} 重定向到另一个生物？",
-			"Generic.RedirectAttack.SizesHint": "仅可选择所列体型的新目标。",
-			"Generic.RedirectAttack.SwapPlaces": "交换位置",
-			"Generic.RedirectAttack.SwapPlacesHint": "被攻击的生物和新目标交换位置。",
-			"Generic.ReduceMaxHP.LongRestCures": "长休治疗",
-			"Generic.ReduceMaxHP.ReduceByRoll": "通过掷骰减少",
-			"Generic.ReduceMaxHP.ShortRestCures": "短休治疗",
-			"Generic.RerollWithBonus.Consume": "消耗",
-			"Generic.RerollWithBonus.ConsumeSuccess": "成功时消耗",
-			"Generic.RerollWithBonus.ConsumeSuccessHint": "仅在加入加值后检定成功时，消耗资源。",
-			"Generic.RerollWithBonus.Failed": "仅失败",
-			"Generic.RerollWithBonus.FailedHint": "此特性只能在掷骰失败时使用。",
-			"Generic.RerollWithBonus.Once": "每次掷骰限用一次",
-			"Generic.RerollWithBonus.OnceHint": "此特性每次掷骰只能使用一次。",
-			"Generic.RestoreUses.NoneSpent": "{item} 的使用次数已满，无需恢复！",
-			"Generic.RestoreUses.NotEmpty": "{item} 还有剩余使用次数！",
-			"Generic.RestoreUses.OfferRestore": "耗尽时提供恢复选项",
-			"Generic.RestoreUses.OfferRestoreHint": "其他行动需要消耗使用次数但次数已耗尽时，先提供执行恢复行动的选项。",
-			"Generic.RestoreUses.RequireEmpty": "仅在耗尽时恢复",
-			"Generic.RestoreUses.RequireEmptyHint": "还有剩余使用次数时，禁止执行恢复行动。",
-			"Generic.RestoreUses.RestoreActivity": "恢复行动",
-			"Generic.RestoreUses.RestoreActivityHint": "恢复此物品使用次数的行动。留空则使用第一个可恢复此物品使用次数的行动。",
-			"Generic.RollBonus.AbilityHint": "仅在进行所列属性的检定时提供此加值。",
-			"Generic.RollBonus.BonusHint": "采用此加值时，加入掷骰结果的公式。",
-			"Generic.RollBonus.CostsHint": "仅在能够支付资源消耗时提供此加值。",
-			"Generic.RollBonus.Optional": "可选",
-			"Generic.RollBonus.OptionalHint": "加入加值前先询问。",
-			"Generic.RollBonus.ProficientOnly": "仅限熟练者",
-			"Generic.RollBonus.ProficientOnlyHint": "仅在角色具有熟练的技能或工具检定中提供此加值。",
-			"Generic.RollBonus.SkillHint": "仅在进行所列技能检定时提供此加值。",
-			"Generic.RollBonus.Success": "检定成功了吗？（掷骰总值：{total}）",
-			"Generic.RollBonus.ToolHint": "仅在进行所列工具检定时提供此加值。",
-			"Generic.SaveToEndWhenFar.DistanceHint": "仅在生物结束回合时距离效果来源超过此值的情况下，提供豁免。",
-			"Generic.SaveToEndWhenFar.RollActivityHint": "在生物回合结束时，执行来源物品的指定豁免行动。豁免成功则移除此效果。",
-			"Generic.SelectDamageType.DamageTypeHint": "使用此物品掷骰时，询问伤害类型。",
-			"Generic.SelectDamageType.RememberChoice": "记住选择",
-			"Generic.SelectDamageType.RememberChoiceHint": "在伤害类型提示中提供“本场战斗不再询问”选项。",
-			"Generic.SelectDamageType.AtCast": "施法时选择",
-			"Generic.SelectDamageType.AtCastHint": "施放法术时提示一次，并在以后的每次伤害掷骰时使用该伤害类型。",
-			"Generic.SpecialItemUse.ActivationTypes": "激活类型",
-			"Generic.SpecialItemUse.ActivationTypesHint": "仅可使用所列激活类型的行动。留空则不限制。",
-			"Generic.SpecialItemUse.ActivityIdentifier": "行动标识符",
-			"Generic.SpecialItemUse.ActivityIdentifierHint": "仅使用此标识符对应的行动。留空则允许任何符合条件的行动。",
-			"Generic.SpecialItemUse.ConsumeResources": "消耗资源",
-			"Generic.SpecialItemUse.ConsumeResourcesHint": "消耗所执行行动配置的资源。",
-			"Generic.SpecialItemUse.ConsumeUsage": "消耗使用次数",
-			"Generic.SpecialItemUse.ConsumeUsageHint": "消耗所使用物品或行动自身的使用次数。",
-			"Generic.SpecialItemUse.EquippedOnly": "仅装备物品",
-			"Generic.SpecialItemUse.ExcludeActivityTypes": "排除的行动类型",
-			"Generic.SpecialItemUse.ExcludeActivityTypesHint": "不能使用这些类型的行动。",
-			"Generic.SpecialItemUse.IdentifiersHint": "此特性可以使用的物品。填写后忽略物品类型限制。",
-			"Generic.SpecialItemUse.ItemTypesHint": "未指定物品标识符时，此特性可以使用的物品类型。",
-			"Generic.SpecialItemUse.SelectActivity": "哪项行动？",
-			"Generic.SpecialItemUse.SelectItem": "选择物品",
-			"Generic.SummonModifier.Confirm": "将 {document} 应用于 {summon}？",
-			"Generic.SummonModifier.CreatureTypesHint": "仅修改所列生物类型的召唤物。留空则不限制生物类型。",
-			"Generic.SummonModifier.EffectHint": "从此物品中添加给召唤物的效果。",
-			"Generic.SummonModifier.MagicalWeaponsHint": "召唤物造成伤害的物品算作魔法物品。",
-			"Generic.SummonModifier.SourceIdentifiersHint": "仅修改使用所列标识符的物品创建的召唤物。留空则不限制。",
-			"Generic.TargetCreatureTypes.AliveOnly": "仅限存活目标",
-			"Generic.TargetCreatureTypes.AliveOnlyHint": "移除生命值为 0 的目标。",
-			"Generic.TargetCreatureTypes.ChooseTargets": "选择目标",
-			"Generic.TargetCreatureTypes.ChooseTargetsHint": "对于区域行动，筛选后显示剩余目标清单，仅保留用户勾选的目标。始终排除使用者自身。",
-			"Generic.TargetCreatureTypes.ChooseTargetsSelect": "选择要影响的生物。",
-			"Generic.TargetCreatureTypes.CreatureTypesHint": "仅保留这些生物类型的目标。留空以跳过生物类型检查。",
-			"Generic.TargetCreatureTypes.ExcludeSummoner": "排除召唤者",
-			"Generic.TargetCreatureTypes.ExcludeSummonerHint": "召唤物使用此物品时，将召唤者排除出目标。",
-			"Generic.TargetCreatureTypes.MinIntelligence": "最低智力",
-			"Generic.TargetCreatureTypes.MinIntelligenceHint": "排除智力值低于此值的目标。设为 0 可禁用检查。",
-			"Generic.TargetCreatureTypes.Invert": "反转",
-			"Generic.TargetCreatureTypes.InvertHint": "删除而不是保留选定生物类型的目标。",
-			"Generic.TargetCreatureTypes.MaxSizeHint": "排除体型超过此值的目标。",
-			"Generic.TargetCreatureTypes.MaxCR": "挑战等级上限",
-			"Generic.TargetCreatureTypes.MaxCRHint": "排除挑战等级超过此值的目标。设为 -1 可跳过检查。",
-			"Generic.Teleport.CompanionMaxSize": "同行者体型不得大于使用者",
-			"Generic.Teleport.CompanionRange": "同行者范围",
-			"Generic.Teleport.Companions": "同行者",
-			"Generic.Teleport.CompanionsHint": "使用者可携带“同行者范围”内多少名盟友一同传送。同行者保留相对使用者的位置。",
-			"Generic.Teleport.SelectCompanions": "选择与你一起传送的生物。",
-			"Generic.Teleport.RangeFromRoll": "以通用掷骰决定距离",
-			"Generic.Teleport.RangeFromRollHint": "使用行动的通用掷骰总值作为传送距离上限。未掷骰时，先使用“射程”设置，未设置则使用行动自身的射程。",
-			"Generic.Teleport.RangeHint": "传送距离上限。留空则使用行动自身的射程。",
-			"Generic.Teleport.RequireSight": "需要视线",
-			"Generic.Teleport.RequireSightHint": "只允许用户可以看到的空间。",
-			"Generic.Teleport.Targets": "传送对象",
-			"Generic.Teleport.TargetsHint": "可传送使用者自身、各豁免失败目标，或将使用者传送至某个目标附近。距离从使用者测量；选择“目标附近”时，则从所选目标测量。",
-			"Generic.Teleport.Self": "自身",
-			"Generic.Teleport.FailedSaves": "豁免失败者",
-			"Generic.Teleport.NearTarget": "目标附近",
-			"Generic.Teleport.Swap": "与目标交换",
-			"Generic.Teleport.ExcludeUser": "排除使用者",
-			"Generic.Teleport.ExcludeUserHint": "传送自身时，将使用者排除出行动目标。适用于以使用者离开的位置为中心的区域效果。",
-			"Generic.Teleport.SelectNear": "选择要传送至其附近的生物。",
-			"Generic.UseOnEvent.Empty": "全部耗尽",
-			"Generic.UseOnEvent.Events": "事件",
-			"Generic.UseOnEvent.EventsHint": "在所列事件发生后使用此行动。“短休”也会在长休后触发。",
-			"Generic.UseOnEvent.LongRest": "长休",
-			"Generic.UseOnEvent.NotFull": "有次数已消耗",
-			"Generic.UseOnEvent.PoolCondition": "恢复条件",
-			"Generic.UseOnEvent.PoolConditionHint": "仅在将要恢复使用次数的物品符合此条件时，使用此行动。",
-			"Generic.UseOnEvent.ShortRest": "短休",
-			"Generic.UseOnEvent.TurnStart": "回合开始",
-			"Generic.UseOnEvent.TurnEnd": "回合结束",
-			"Generic.ReflectOnHit.NoActivity": "效果的来源物品上找不到反射行动。",
-			"Generic.ReflectOnHit.RangeHint": "仅当攻击者处于此距离内时触发。 0 忽略距离。",
-			"Generic.ReflectOnHit.RequireTempHP": "需要临时生命值",
-			"Generic.ReflectOnHit.RequireTempHPHint": "仅当该效果的持有者具有临时生命值时触发。",
-			"Generic.ReflectOnHit.RollActivityHint": "以应用效果时的施法环阶，对攻击者执行效果来源物品的指定行动。",
-			"Generic.ReflectOnHit.OncePerTurn": "每回合一次",
-			"Generic.ReflectOnHit.OncePerTurnHint": "每个持有者每回合仅触发一次。在战斗之外它总是会触发。",
-			"Generic.ProneOnFail.SkipProne": "跳过倒地目标",
-			"Generic.ProneOnFail.SkipProneHint": "已倒地或免疫倒地的目标不进行豁免。若没有剩余目标，则取消使用。",
-			"Generic.EndIfUnaffected.Condition": "结束条件",
-			"Generic.EndIfUnaffected.ConditionHint": "掷骰结果满足此条件时，结束对此法术的专注。",
-			"Generic.EndIfUnaffected.ConditionOptions.failedSave": "没有豁免失败者",
-			"Generic.EndIfUnaffected.ConditionOptions.noTargets": "没有目标",
-			"Generic.EndIfUnaffected.ConditionOptions.noHits": "没有命中目标",
-			"Generic.EndIfUnaffected.ActivityHint": "仅检查此行动的使用结果。留空则检查全部行动。",
-			"Generic.MoveRegion.SourceActivity": "来源行动",
-			"Generic.MoveRegion.SourceActivityHint": "放置待移动区域的原始行动。",
-			"Generic.MoveRegion.MaxRange": "移动距离上限",
-			"Generic.MoveRegion.MaxRangeHint": "区域中心相对原位置的最大移动距离。设为 0 则忽略距离。",
-			"Generic.MoveRegion.NoSourceActivity": "找不到用于移动区域的来源行动。",
-			"Generic.MoveRegion.NoRegion": "找不到已放置的可移动区域。",
-			"Generic.MoveRegion.TooFar": "该区域最多只能移动 {maxRange} 英尺。",
-			"Generic.Wall.PreviewSaves": "{count} 个目标进行豁免",
-			"Generic.Wall.PreviewInside": "区域内有 {count} 个目标",
-			"Generic.Wall.FreeDraw": "自由绘制墙",
-			"Generic.Wall.FreeDrawHint": "将墙绘制为多段路径而不是一条直线。",
-			"Generic.Wall.MovementCost": "缓慢移动",
-			"Generic.Wall.HarmfulSide": "有害的一面",
-			"Generic.Wall.PreviewSide": "有害一侧有 {count} 个目标",
-			"Generic.Wall.PreviewPushed": "{count} 个目标被推开",
-			"Generic.Wall.Zone": "20 英尺内",
-			"Generic.Wall.FrigidAir": "寒冷的空气",
-			"Generic.Wall.Designate": "选择可以穿过并停留在墙边而不受伤害的生物。施法者始终可以安全通行。",
-			"Legacy.Antagonize.Victim": "选择它攻击的生物。",
-			"Legacy.Antagonize.Weapon": "选择它攻击的武器。",
-			"Legacy.AcidArrow.HalfDamage": "未命中目标的伤害",
-			"Legacy.AmuletOfTheLycanthrope.SaveBonus": "兽化诅咒豁免 DC 加值",
-			"Legacy.AnimateObjects.SummonName": "活化物件",
-			"Legacy.AnimateObjects.ExtraPerLevel": "每环额外物体数",
-			"Legacy.ArcaneWard.Protect": " 使用你的奥术守御保护{tokenName} 吗？",
-			"Legacy.ArcaneWard.TempHP": "优先消耗临时生命值：",
-			"Legacy.AwakenedSpellbook.ExtraDamageTypes": "额外伤害类型",
-			"Legacy.AwakenedSpellbook.OncePerTurn": "每回合一次",
-			"Legacy.AwakenedSpellbook.Select": "改变伤害类型？",
-			"Legacy.Bladesong.ArmorRestriction": "穿着中甲、重甲或持用盾牌时，无法使用剑歌。",
-			"Legacy.Bladesong.EnforceArmorRestriction": "强制执行护甲限制",
-			"Legacy.BoomingBlade.WillingMove": " {actorName} 是自愿移动的吗？",
-			"Legacy.ChaosBolt.AlwaysBounce": "总是弹跳",
-			"Legacy.ChaosBolt.Bounce": "混乱箭应该弹射给谁？",
-			"Legacy.ChaosBolt.DamageTypesHint": "依次填写 d8 结果为 1 至 8 时对应的伤害类型，以逗号分隔。",
-			"Legacy.ChronalShift.UseRollTotal": "使用 {itemName}？ (结果总计: {rollTotal})",
-			"Legacy.ChronalShift.UseRollTotalBy": "将 {itemName} 用于 {name} 吗？ (结果总计: {rollTotal})",
-			"Legacy.ControlUndead.InvalidTarget": "无效目标",
-			"Legacy.CreatePactWeapon.Existing": "绑定现有武器",
-			"Legacy.CreatePactWeapon.RangedWeapons": "精通契约武器选项",
-			"Legacy.CreatePactWeapon.Select": "选择要创建的武器。",
-			"Legacy.CreatePactWeapon.SelectWeapon": "选择与之建立联系的武器。",
-			"Legacy.CreatePactWeapon.Summon": "创建新武器",
-			"Legacy.CreatePactWeapon.Type": "你想如何创建你的契约武器？",
-			"Legacy.CreatePactWeapon.Weapon": "契约武器",
-			"Legacy.DangerSense": "此豁免来自于你可以看到的效果.",
-			"Legacy.DedicatedWeapon.Auto": "休息时自动掷骰",
-			"Legacy.DedicatedWeapon.Choose": "选择武器。",
-			"Legacy.DedicatedWeapon.Current": "当前值",
-			"Legacy.DedicatedWeapon.NoValid": "没有可用的有效武器！",
-			"Legacy.DedicatedWeapon.Proficiency": "需要熟练",
-			"Legacy.DestroyUndead": "挑战等级上限",
-			"Legacy.DivineSmite.Ranged": "允许远程攻击使用至圣斩",
-			"Legacy.DivineSmite.Slot": "法术位",
-			"Legacy.DivineSmite.Unarmed": "允许徒手打击使用至圣斩",
-			"Legacy.DrakeCompanion.Bite": "啃咬",
-			"Legacy.DrakeCompanion.Dodge": "闪避",
-			"Legacy.DrakeCompanion.DraconicEssence": "龙族精粹",
-			"Legacy.DrakeCompanion.InfusedStrikes": "注能打击",
-			"Legacy.DrakeCompanion.ReactionRange": "反应范围",
-			"Legacy.DrakeCompanion.Resistance": "使用反应使龙兽获得对伤害的抗性？",
-			"Legacy.DrakeCompanion.ResistanceSelf": "使用反应使自己获得对伤害的抗性？",
-			"Legacy.DrakeCompanion.Select": "哪种龙兽形态？",
-			"Legacy.DrakeCompanion.Self": "是: 自身",
-			"Legacy.DrakeCompanion.Summon": "是: 龙兽伙伴",
-			"Legacy.EldritchSmite.Prone": "使目标倒地吗？",
-			"Legacy.ExpertDivination.MaxSlotLevel": "法术位环阶上限",
-			"Legacy.ExpertDivination.Select": "你想要恢复哪个环阶的法术位？",
-			"Legacy.ExpertDivination.SlotRegained": "法术位（环阶 {slotLevel}）已恢复！",
-			"Legacy.FeyPresence.Select": "选择要施加的状态。",
-			"Legacy.FindSteed.Ask": "每次询问",
-			"Legacy.FindSteed.Choose": "选择坐骑形态。",
-			"Legacy.FindSteed.CreatureType": "坐骑生物类型",
-			"Legacy.FindSteed.CreatureTypeHint": "始终召唤该生物类型而不是提示。",
-			"Legacy.FindSteed.Folder": "坐骑角色文件夹",
-			"Legacy.FindSteed.FolderHint": "留空以从 SRD 战马中进行选择。",
-			"Legacy.FindSteed.Language": "选择坐骑能理解的语言。",
-			"Legacy.FindSteed.NoActors": "在{folder}文件夹中没有找到角色。",
-			"Legacy.FindSteed.Target": "是否同时以你的坐骑为目标？",
-			"Legacy.FindSteed.Type": "为您的马匹选择一种生物类型。",
-			"Legacy.FocusedAim": "资源物品标识符",
-			"Legacy.FormOfDread.Use": "使目标恐慌吗？",
-			"Legacy.FormOfTheBeast.Keen": "追踪或跟踪猎物",
-			"Legacy.GraspOfHadar.Select": "选择一个生物，用 {item} 将其拉近。",
-			"Legacy.GravityWell.AllowAllTargets": "允许所有目标",
-			"Legacy.GravityWell.Move": "用{item}移动{token}？",
-			"Legacy.GravityWell.Select": "选择一个生物，用 {item} 将其移动 {distance} 英尺。",
-			"Legacy.GrimHarvest.ExcludedCreatureTypes": "排除的生物类型",
-			"Legacy.GrimHarvest.HealingMultiplier": "治疗倍数",
-			"Legacy.GrimHarvest.NecromancyMultiplier": "死灵系法术治疗倍数",
-			"Legacy.HarkonsBite.HybridAvatarImg": "混合形态立绘",
-			"Legacy.HarkonsBite.HybridTokenImg": "混合形态 Token 图像",
-			"Legacy.HarkonsBite.Keen": "敏锐的听觉和嗅觉",
-			"Legacy.HarkonsBite.WolfAvatarImg": "狼形态肖像图像",
-			"Legacy.HarkonsBite.WolfTokenImg": "狼形态Token图：",
-			"Legacy.HarnessDivinePower.NoMissing": "你没有可以恢复的已消耗法术位！",
-			"Legacy.HarnessDivinePower.Prompt": "选择要恢复的 {maxAmount} 个法术位。",
-			"Legacy.HexbladesCurse.CriticalThreshold": "重击阈值",
-			"Legacy.HexbladesCurse.Transfer": "把你的诅咒转移到另一个生物身上？",
-			"Legacy.HexbladesCurse.TransferRange": "诅咒大师距离",
-			"Legacy.HexWarrior.NoWeapons": "您没有符合条件的装备武器。",
-			"Legacy.HexWarrior.SelectWeapon": "选择与之建立联系的武器。",
-			"Legacy.HolyNimbus.Save": "至圣光轮",
-			"Legacy.HoundOfIllOmen.Disadvantage": "凶兆猎犬：劣势",
-			"Legacy.HuntersMark.Marked": "猎人印记: 已标记",
-			"Legacy.HuntersMark.MovePrompt": "将标记移至新目标？",
-			"Legacy.HuntersMark.MoveSelect": "您想标记哪个目标？",
-			"Legacy.HuntersMark.Multiple": "你想要取消标记哪个目标？",
-			"Legacy.HuntersMark.NoTargets": "范围内没有有效目标！",
-			"Legacy.InfuseItem.ArcanePropulsionGauntlet": "奥能动力甲手套",
-			"Legacy.InfuseItem.BootsOfTheWindingPath": "蜿蜒小径之靴",
-			"Legacy.InfuseItem.ChannelMagic": "魔法传导",
-			"Legacy.InfuseItem.ChooseItem": "选择目标物品：",
-			"Legacy.InfuseItem.ExtraBonus": "给予 +2 加值",
-			"Legacy.InfuseItem.ForceStrike": "力场打击",
-			"Legacy.InfuseItem.HelmAwareness": "警觉之盔",
-			"Legacy.InfuseItem.HomunculusNotActive": "使用炼金人造人的特性前，请先放置其 Token。",
-			"Legacy.InfuseItem.HomunculusHeart": "炼金人造人之心",
-			"Legacy.InfuseItem.HomunculusServant": "炼金人造人",
-			"Legacy.InfuseItem.InvalidSpell": "只有射程为接触的法术才能通过炼金人造人施放。",
-			"Legacy.InfuseItem.NoArmor": "目标没有有效的非魔法护甲！",
-			"Legacy.InfuseItem.NoFoci": "目标没有有效的非魔法棒、法杖或魔杖！",
-			"Legacy.InfuseItem.NoShield": "目标没有符合条件的非魔法盾牌！",
-			"Legacy.InfuseItem.NotProne": "你没有需要移除的倒地状态！",
-			"Legacy.InfuseItem.NoWeapon": "目标没有有效的非魔法武器！",
-			"Legacy.InfuseItem.PlanName": "注法",
-			"Legacy.InfuseItem.ReactionUsed": "你的炼金人造人已用过反应。",
-			"Legacy.InfuseItem.Resistance": "抗性类型",
-			"Legacy.InfuseItem.SpellRing": "法力恢复戒指",
-			"Legacy.InfuseItem.TooFar": "你的炼金人造人超出了魔法传导的距离。",
-			"Legacy.InsightfulManipulator.ChaScore": "魅力值",
-			"Legacy.InsightfulManipulator.Equal": "{ability} 与你相等",
-			"Legacy.InsightfulManipulator.EqualLevel": "职业等级相等",
-			"Legacy.InsightfulManipulator.Higher": "{ability} 高于你",
-			"Legacy.InsightfulManipulator.HigherLevel": "等级高于你",
-			"Legacy.InsightfulManipulator.IntScore": "智力值",
-			"Legacy.InsightfulManipulator.Levels": "职业等级",
-			"Legacy.InsightfulManipulator.Lower": "{ability} 低于你",
-			"Legacy.InsightfulManipulator.LowerLevel": "等级低于你",
-			"Legacy.InsightfulManipulator.NoLevel": "无职业等级",
-			"Legacy.InsightfulManipulator.Select": "选择要了解的信息：",
-			"Legacy.InsightfulManipulator.WisScore": "感知值",
-			"Legacy.InspiringSmite.Offer": "使用 {item} 授予临时生命值？",
-			"Legacy.InspiringSmite.Select": "在 30 英尺内的盟友之间分配 {total} 临时生命值。",
-			"Legacy.InvestmentOfTheChainMaster.Movement": "为你的魔宠选择一种移动类型。",
-			"Legacy.InvestmentOfTheChainMaster.Speed": "授予移动速度",
-			"Legacy.ManifestMind.Far": "{actorName} 的神识显现距离过远。是否移除？",
-			"Legacy.ManifestMind.Invalid": "无效的动作类型!",
-			"Legacy.ManifestMind.SummonName": "神识显现",
-			"Legacy.Metamagic.CarefulWhich": "哪些目标自动成功豁免？ (最多 {max})",
-			"Legacy.Metamagic.Empowered": "消耗 {cost} 点术法点重掷伤害骰吗？（最多 {max} 个）",
-			"Legacy.Metamagic.HeightenedWhich": "哪个目标获得劣势？",
-			"Legacy.Metamagic.NoValid": "没有可施放的法术!",
-			"Legacy.Metamagic.Rerolled": "重掷 {dice}",
-			"Legacy.Metamagic.TransmutedFirst": "你想替换为哪种伤害类型？",
-			"Legacy.Metamagic.TransmutedSecond": "你想使用哪种伤害类型？",
-			"Legacy.Metamagic.TwinnedUpcast": "术法点不足以将此法术孪生施法!",
-			"Legacy.Metamagic.TwinnedUpcastTargets": "此法术无法孪生施法!",
-			"Legacy.Metamagic.TwinnedWhich": "消耗等同于法术环阶的术法点（至少 1 点），选择要施放的法术：",
-			"Legacy.Metamagic.Which": "消耗 {cost} 点术法点{plural}，选择要施放的法术：",
-			"Legacy.NaturalAttunement.Arctic": "极地法术",
-			"Legacy.NaturalAttunement.ChosenTerrain": "已选地形",
-			"Legacy.NaturalAttunement.Coast": "海岸法术",
-			"Legacy.NaturalAttunement.Desert": "沙漠法术",
-			"Legacy.NaturalAttunement.Forest": "森林法术",
-			"Legacy.NaturalAttunement.Grassland": "草原法术",
-			"Legacy.NaturalAttunement.Mountain": "山地法术",
-			"Legacy.NaturalAttunement.NoSpells": "未发现 {terrain} 的法术。检查该特性配置中的法术列表以及您已启用的法术合集。",
-			"Legacy.NaturalAttunement.PromptOnLongRest": "长休后提示重新同调",
-			"Legacy.NaturalAttunement.SelectTerrain": "是否与附近地脉同调？同时只能同调一条地脉。",
-			"Legacy.NaturalAttunement.Spells": "法术",
-			"Legacy.NaturalAttunement.Swamp": "沼泽法术",
-			"Legacy.Overchannel.Damage": "使用 {itemName} 并承受 {damageFormula} 的伤害吗？",
-			"Legacy.PsionicSorcery.NoSpells": "没有可用术法点足够施放的灵能法术！",
-			"Legacy.PsionicSorcery.Select": "选择要施放的法术：",
-			"Legacy.PsionicSpells.Chosen": "灵能法术：{spells}",
-			"Legacy.PsionicSpells.NoSpells": "没有法术可供选择！",
-			"Legacy.PsionicSpells.Select": "选择哪些是你的灵能法术：",
-			"Legacy.Rage.EndEarly": "{actorName} 自上次回合以来没有攻击敌人或受到伤害。要移除狂暴吗？",
-			"Legacy.RelentlessHex.Identifiers": "诅咒效果标识符",
-			"Legacy.RelentlessHex.NoTargets": "范围内没有被诅咒的生物！",
-			"Legacy.RelentlessHex.Select": "要传送至哪个被诅咒生物身边？",
-			"Legacy.RevelationInFlesh.NotEnough": "没有足够的术法点!",
-			"Legacy.RevelationInFlesh.Select": "选择要获得哪些增益：",
-			"Legacy.RightToolForTheJob": "选择一个工具来创建：",
-			"Legacy.SacredWeapon.Select": "选择要注入魔法的武器。",
-			"Legacy.SculptSpells.Select": "哪些目标可以自动豁免成功且不受伤害？ (最大: {max})",
-			"Legacy.ShockingGrasp.MetalArmor": "金属铠甲",
-			"Legacy.ShockingGrasp.MetalArmorHint": "视为金属护甲的基础护甲类型。对穿着其中任一护甲的目标进行此攻击时具有优势。",
-			"Legacy.SongOfDefense.ReductionPerLevel": "每法术位环阶的伤害减免",
-			"Legacy.SongOfDefense.Select": "用自己的反应来消耗一个法术位，以使你受到的伤害减少？",
-			"Legacy.SoulOfArtifice": "选择要销毁的物品：",
-			"Legacy.SummonFey.FeyStep": "妖精步",
-			"Legacy.SummonFey.Fuming": "愤怒",
-			"Legacy.SummonFey.Mirthful": "欢欣",
-			"Legacy.SummonFey.Shortsword": "短剑",
-			"Legacy.SummonFey.Tricksy": "诡诈",
-			"Legacy.ThrumOfTheLand.AttackBonus": "攻击检定加值",
-			"Legacy.ThrumOfTheLand.Concentration": "专注豁免具有优势，持续时间加倍",
-			"Legacy.ThrumOfTheLand.DC": "法术豁免 DC +{bonus}",
-			"Legacy.ThrumOfTheLand.DCBonus": "法术豁免 DC 加值",
-			"Legacy.ThrumOfTheLand.Select": "是否将 {itemName} 的增益应用于 {spellName}？（已同调地脉：{terrain}）",
-			"Legacy.ThrumOfTheLand.SelectASpell": "选择一个法术：",
-			"Legacy.ThrumOfTheLand.Unattuned": "未同调",
-			"Legacy.WailsFromTheGrave.MustSpend": "{feature} 的使用次数已耗尽。你必须消耗 {name} 来激活它。",
-			"Legacy.WailsFromTheGrave.Select": "为 {item} 选择目标 30 英尺内的第二个生物。",
-			"Legacy.WailsFromTheGrave.Spend": "是否消耗 {name} 来使用 {feature} 而不消耗使用次数？",
-			"Legacy.FlockOfFamiliars.Type": "为你的魔宠选择一种生物类型。",
-			"Legacy.FlockOfFamiliars.CreatureTypeHint": "始终召唤此生物类型，不再询问。未指定时，若已有由获得魔宠召唤的魔宠，则沿用其生物类型。",
-			"Legacy.FlockOfFamiliars.BaseSummons": "基础魔宠数量",
-			"Legacy.FlockOfFamiliars.BaseSummonsHint": "使用 2 环法术位召唤的魔宠数量。每比 2 环高一环增加一个；若已拥有通过获得魔宠召唤的魔宠，则减少一个。",
-			"Legacy.HealingSpirit.Apply": "使用治愈之魂治疗 {name} 吗？（剩余 {uses} 次）",
-			"Legacy.MaximiliansEarthenGrasp.Grasping": "大地之握：抓握中",
-			"Legacy.MaximiliansEarthenGrasp.OutOfReach": "土手只能抓住其所能触及的生物。",
-			"Legacy.MaximiliansEarthenGrasp.NoTarget": "土手当前未束缚任何生物。",
-			"Legacy.ShadowBlade.Sword": "幽影剑",
-			"Legacy.WitherAndBloom.SelectTarget": "谁可以掷骰未使用的生命骰？",
-			"Legacy.WitherAndBloom.SelectHitDie": "选择掷骰多少个生命骰。",
-			"Legacy.WitherAndBloom.HitDiceOffset": "生命骰数量修正",
-			"Legacy.WitherAndBloom.HitDiceOffsetHint": "与法术环阶相加，得出可消耗的生命骰数量上限。",
-			"Legacy.DancingSword.TooFar": "该武器在攻击前只能飞行 30 英尺。",
-			"Legacy.ManifestEcho.Echo": "{name} 的回音",
-			"Legacy.ManifestEcho.Far": "{actorName} 的回音距离超过 30 英尺。是否将其摧毁？",
-			"Legacy.ManifestEcho.NoWeapons": "没有可供攻击的装备武器。",
-			"Legacy.ManifestEcho.RangeOverride": "从回音处攻击",
-			"Legacy.ManifestEcho.Weapon": "选择武器。",
-			"Legacy.ManifestEcho.Which": "选择一个回音。",
-			"Legacy.SpiritTotem.Detect": "{name}：用于发现生物的属性检定",
-			"Legacy.SpiritTotem.HawkAttack": "使用反应，使 {name} 的本次攻击具有优势吗？",
-			"Legacy.WildSurge.BoltOfLight": "光箭",
-			"Legacy.WildSurge.FlowersAndVines": "花朵与藤蔓",
-			"Legacy.WildSurge.IntangibleSpirit": "不定形精魂",
-			"Legacy.WildSurge.MagicInfusion": "魔力注入",
-			"Legacy.WildSurge.ProtectiveLights": "防护光芒",
-			"Legacy.WildSurge.Retribution": "反击",
-			"Legacy.WildSurge.Select": "选择狂野魔法浪涌效果。",
-			"Legacy.WildSurge.SelectWeapon": "选择要注入的武器。",
-			"Legacy.WildSurge.ShadowyTendrils": "阴暗卷须",
-			"Legacy.WildSurge.Target": "选择能量弹的目标。",
-			"Legacy.WildSurge.Teleport": "传送",
-			"Legacy.SummonWildfireSpirit.FieryTeleportation": "烈焰传送",
-			"Legacy.SummonWildfireSpirit.FlameSeed": "火种",
-			"Legacy.SpiritOfDeath.HauntCreature": "作祟生物",
-			"Legacy.SpiritOfDeath.ReapingScythe": "收割之镰",
-			"Legacy.SpiritOfDeath.IncorporealMovement": "虚体移动",
-			"Legacy.SpiritOfDeath.InvalidTarget": "灵魄只能攻击其作祟的生物。",
-			"Legacy.BigbysHand.ClenchedFist": "金刚拳",
-			"Legacy.BigbysHand.ForcefulHand": "飞击掌",
-			"Legacy.BigbysHand.GraspingHand": "擒拿掌",
-			"Legacy.BigbysHand.InterposingHand": "护身掌",
-			"Legacy.BigbysHand.Big": "目标体型过大，无法抓住。",
-			"Legacy.BigbysHand.NoGrapple": "巨手当前未擒抱任何生物。",
-			"Legacy.BigbysHand.HalfCover": "半身掩护（毕格比之手）",
-			"Modern.AuraOfVitality.Select": "选择光环中的生物进行治疗。",
-			"Modern.AgonizingBlast.Select": "选择此魔能祈唤适用的戏法。",
-			"Modern.ArcaneRecovery.Context": "你总共可以恢复 {totalSlots} 环的法术位。",
-			"Modern.ArcaneRecovery.Slot": "第 {slot} 环法术位",
-			"Modern.Archdruid.NoSpellSlots": "你没有消耗的法术位可以恢复！",
-			"Modern.BrutalStrike.Choice": "可选数量",
-			"Modern.BrutalStrike.Use": "牺牲优势来使用{item}？",
-			"Modern.ChromaticOrb.BaseMaxJumps": "基础跳跃次数上限",
-			"Modern.ChromaticOrb.Bounce": "法术应该弹向谁？",
-			"Modern.ChromaticOrb.TargetDamageSelection": "为每个目标选择伤害类型",
-			"Modern.DeflectAttacks": "拨挡攻击？",
-			"Modern.ExtremeResilience.Select": "选择要恢复一次使用次数的特性。",
-			"Modern.FelineForm.Actor": "猫科动物角色名称",
-			"Modern.FelineForm.Equipment": "选择要以新形态继续穿着的装备。",
-			"Modern.FelineForm.NoActor": "世界上或SRD中均未发现名为{name}的角色。",
-			"Modern.FontOfInspiration.NoSlots": "你没有剩余法术位！",
-			"Modern.FontOfInspiration.Prompt": "选择要消耗的法术位。",
-			"Modern.GreaterDivineIntervention.RestFormula": "休息恢复公式",
-			"Modern.Guidance.Modes.auto": "自动",
-			"Modern.Guidance.Modes.never": "从不",
-			"Modern.Guidance.Modes.prompt": "提示",
-			"Modern.HeightenedFocus.Prompt": "携带一名盟友？",
-			"Modern.HeightenedFocus.PromptNoAnimation": "携带一名盟友同行吗？<br>请选择目标，移动你的 Token，然后提交此提示。",
-			"Modern.HuntersMark.Marked": "猎人印记: 已标记",
-			"Modern.HuntersMark.MovePrompt": "将标记移至新目标？",
-			"Modern.HuntersMark.MoveSelect": "您想标记哪个目标？",
-			"Modern.HuntersMark.Multiple": "你想要取消标记哪个目标？",
-			"Modern.HuntersMark.NoTargets": "范围内没有有效目标！",
-			"Modern.ImprovedPotentSpellcasting": "选择一个盟友以给予临时生命值：",
-			"Modern.MagicItemTinker.ChargePrompt": "选择要消耗的法术位，以及要充能的物品：",
-			"Modern.MagicItemTinker.DeletePrompt": "删除{item}以授予{spellslot}？",
-			"Modern.MagicItemTinker.DrainCommon": "汲取普通物品",
-			"Modern.MagicItemTinker.DrainPrompt": "选择要汲取能量的物品以获取一个法术位：",
-			"Modern.MagicItemTinker.DrainRare": "汲取稀有物品",
-			"Modern.MagicItemTinker.DrainUncommon": "汲取非普通物品",
-			"Modern.MagicItemTinker.DrainVeryRare": "汲取极稀有物品",
-			"Modern.MagicItemTinker.NoItems": "没有可用的有效物品！",
-			"Modern.MagicItemTinker.NoSpell": "无增益",
-			"Modern.MagicItemTinker.TransmutePrompt": "选择要转化为其他魔法物品的物品：",
-			"Modern.MemorizeSpell.Prepare": "选择要准备的法术：",
-			"Modern.MemorizeSpell.Unprepare": "选择要取消准备的法术：",
-			"Modern.MistyWanderer.TeleportAlly": "传送一位自愿盟友？",
-			"Modern.PactOfTheBlade.Conjure": "选择要创建的武器。",
-			"Modern.PactOfTheBlade.Name": "契约武器",
-			"Modern.PactOfTheBlade.ReplaceDamage": "改变这次攻击的伤害类型？",
-			"Modern.PactOfTheBlade.SelectBond": "选择与之建立联系的武器。",
-			"Modern.PactOfTheChain.Attack": "选择你的魔宠要进行的攻击。",
-			"Modern.PowerNap.Select": "选择要恢复的生命骰。",
-			"Modern.PsychicSpells.ChangeDamage": "将伤害类型从 {from} 更改为 {to}？",
-			"Modern.PsychicSpells.ChangeDamageMode": "更改伤害类型",
-			"Modern.PsychicSpells.Modes.always": "总是",
-			"Modern.PsychicSpells.Modes.never": "从不",
-			"Modern.PsychicSpells.Modes.prompt": "提示",
-			"Modern.Rage.EndEarly": "{actorName} 自上一回合以来既未攻击敌人，也未迫使敌人进行豁免，亦未延续狂暴。是否移除狂暴？",
-			"Modern.ReplicateMagicItem.NotFound": "找不到所选设计方案对应的魔法物品！（{plan}）",
-			"Modern.ReplicateMagicItem.PlanName": "魔法物品设计方案",
-			"Modern.ShadowyDodge.Use": "使用{item}？",
-			"Modern.ShareSpells.Confirm": "与 {name} 共享 {spell}？",
-			"Modern.SoulOfArtifice.HPPerItem": "每件物品恢复的生命值",
-			"Modern.SoulOfArtifice.Prompt": "选择要摧毁的物品，每件恢复 {amount} 点生命值：",
-			"Modern.SoulOfArtifice.Rarity": "允许的稀有度",
-			"Modern.SpellThief.Disabled": "禁用",
-			"Modern.StalkersFlurry.MassFear": "群慌",
-			"Modern.StalkersFlurry.NoTargets": "范围内没有生物。",
-			"Modern.StalkersFlurry.Select": "效果",
-			"Modern.StalkersFlurry.SuddenStrike": "瞬杀",
-			"Modern.StalkersFlurry.SuddenStrikeRange": "突然打击范围",
-			"Modern.StalkersFlurry.Use": "使用{item}？",
-			"Modern.StalkersFlurry.IncludeSelf": "包括自身",
-			"Modern.StealBlood.Validate": "在使用偷血之前必须先激活偷袭！",
-			"Modern.StepsOfTheFey.Select": "选择一种生物来治疗。",
-			"Modern.SummonAberration.EyeRay": "眼波射线",
-			"Modern.SummonAberration.PsychicSlam": "灵能猛击",
-			"Modern.SummonAberration.Regeneration": "再生",
-			"Modern.SummonAberration.WhisperingAura": "低语灵光",
-			"Modern.SummonFey.FeyBlade": "妖精之剑",
-			"Modern.SummonFey.FeyStep": "妖精步伐",
-			"Modern.SummonFey.Fuming": "愤怒",
-			"Modern.SummonFey.Mirthful": "欢欣",
-			"Modern.SummonFey.Tricksy": "诡诈",
-			"Modern.TinkersMagic.CustomCompendium": "自定义凡俗物品合集：",
-			"Modern.TinkersMagic.CustomCompendiumHint": "使用指定合集中的物品，替代标准列表。",
-			"Modern.TinkersMagic.NeedTools": "您必须至少配备其中一种工具才能使用 {feature}！ [{tools}]",
-			"Modern.TinkersMagic.Prompt": "选择要制造的物品：",
-			"Modern.TinkersMagic.RequireTools": "需要工具",
-			"Modern.TinkersMagic.RequireToolsHint": "必须至少配备其中一个工具才能使用此特性。",
-			"Modern.UnarguableWizardry.Prompt": "无可争议的魔法",
-			"Modern.VersatileTrickster.Select": "选择幽灵之手 5 英尺内的另一个生物，使其倒地：",
-			"Modern.WildResurgence.NoSpellSlots": "你没有消耗的法术位可以恢复！",
-			"Modern.WildResurgence.WildShapeUses": "你的荒野变形还有剩余使用次数！",
-			"Modern.Command.Approach": "你必须以最短、最直接的路线向施法者移动，如果你移动到距离施法者5英尺之内，则结束你的回合。",
-			"Modern.Command.Drop": "你必须放下手中持有的任何东西，然后结束你的回合。",
-			"Modern.Command.Flee": "你必须在轮到你时以最快的方式远离施法者。",
-			"Modern.Command.Grovel": "你陷入倒地状态，并且必须结束回合。",
-			"Modern.Command.Halt": "本回合你不能移动，也不能执行动作或附赠动作。",
-			"Modern.ForestGuard.NoShrub": "你的灌木丛都不在目标的 {distance} 英尺范围内！",
-			"Modern.AlterSelf.SelectGrowth": "选择你的天生武器。",
-			"Modern.AlterSelf.Claws": "爪击",
-			"Modern.AlterSelf.Fangs": "獠牙",
-			"Modern.AlterSelf.Horns": "犄角",
-			"Modern.AlterSelf.Hooves": "蹄子",
-			"Modern.AlterSelf.NoUnarmedStrike": "变身术要求角色拥有徒手打击物品，其标识符为 unarmed-strike。",
-			"Modern.AlterSelf.Denomination": "天生武器伤害骰面数",
-			"Modern.ArcaneVigor.Choose": "选择使用的生命骰：",
-			"Modern.FindSteed.LifeBondRange": "生命联结范围",
-			"Modern.SummerWinds.MissingActivity": "夏日之风缺少对亡灵使用的豁免行动。",
 			"All": {
+				"Banishment": {
+					"Native": "哪些被放逐的生物原本来自其他位面？"
+				},
+				"BestowCurse": {
+					"Ability": "诅咒哪项属性？"
+				},
+				"CallLightning": {
+					"Storming": "施法地点是否已处于暴风雨中？"
+				},
+				"VampiricTouch": {
+					"HealingMultiplier": "治疗倍数"
+				},
+				"WallOfFire": {
+					"Heat": "受热",
+					"PreviewHeat": "{count} 个目标处于高温中"
+				},
+				"HungerOfHadar": {
+					"Upcast": "升环施法时，增加哪一项伤害？"
+				},
+				"AnimateDead": {
+					"Controlled": "受控",
+					"NotFound": "怪物合集中找不到 {creature} 角色，请手动配置活化死尸。",
+					"Reassert": {
+						"Content": "选择要重新控制的召唤物（最多 {max} 个）",
+						"Label": "剩余秒数：{time}",
+						"Title": "重新控制"
+					},
+					"ReassertMax": "重新控制的召唤物数量上限",
+					"Skeleton": "骷髅",
+					"Zombie": "僵尸"
+				},
+				"ArcaneGrimoire": "奥术回想加值",
+				"ArtificerPlans": {
+					"AllCreated": "你没有尚未制造的已知奇械师设计方案！",
+					"AlreadyCreated": "已按 {item} 的设计方案制造过物品！",
+					"Choose": "选择要学习的物品设计方案：",
+					"ChooseSwapPlan": "选择要替换的魔法物品设计方案",
+					"Create": "选择要用于制造的物品设计方案：",
+					"CustomCompendium": "定制魔法物品合集",
+					"Known": "已知设计方案",
+					"LearnNew": "学习新设计方案",
+					"Limit": "魔法物品数量上限",
+					"MaxCreated": "你已达到可创建物品的最大数量！（{max} 个中的 {count} 个）",
+					"MaxKnown": "你已达到奇械师设计方案的已知数量上限！（{count}/{max}）",
+					"NoPlans": "你没有已知的奇械师设计方案！",
+					"NotPrepared": "（未准备）",
+					"NotPreparedPrompt": "以下物品的设计方案尚未配置：{items}。请分别使用各方案物品，将其与合集物品关联。"
+				},
+				"BeguilingTwist": {
+					"Select": "选择状态"
+				},
+				"ChannelDivinity": "选择引导神力效果：",
+				"Darkness": {
+					"SeeThroughIdentifiers": {
+						"Label": "黑暗穿透特性标识符",
+						"Hint": "通过这些特性之一施放此法术时，施法者能看穿法术产生的黑暗。"
+					},
+					"SeeThroughIdentifiersHint": "通过这些特性之一施放此法术时，施法者能看穿法术产生的黑暗。",
+					"SpreadAroundCorners": {
+						"Label": "绕过墙角扩散",
+						"Hint": "放置的黑暗会绕墙角扩散，而非止于第一堵墙；以自身为目标施放的黑暗则会被墙壁阻挡。"
+					},
+					"SpreadAroundCornersHint": "放置的黑暗会绕墙角扩散；以自身为中心施放的黑暗则会被墙壁阻挡。"
+				},
+				"Dueling": "可豁免此特性使用要求的特性标识符。",
+				"Fall": {
+					"Acr": "是 (特技)",
+					"Ath": "是 (运动)",
+					"Creature": "落到其他生物上",
+					"Ground": "落到地面上",
+					"Reaction": "消耗反应动作以安全的姿势坠落？",
+					"Tiny": "一个或是双方都是微型生物",
+					"Type": "跌落类型：",
+					"Water": "落入水中",
+					"SelectCreature": "你落在哪个生物身上？"
+				},
+				"FindFamiliar": {
+					"Ask": "每次询问",
+					"Choose": "选择一个魔宠。",
+					"CreatureType": {
+						"Label": "魔宠生物类型",
+						"Hint": "始终召唤此生物类型，不再询问。“荒野伙伴”始终召唤妖精。"
+					},
+					"CreatureTypeHint": "始终召唤此生物类型，不再询问。“荒野伙伴”始终召唤妖精。",
+					"Folder": "魔宠角色文件夹",
+					"InvalidSpell": "只有具有接触范围的法术才能通过你的魔宠施展。",
+					"NoActors": "在{folder}文件夹中没有找到角色。",
+					"ReactionUsed": "你的魔宠已经使用了它的反应。",
+					"TooFar": "你的魔宠距离过远。",
+					"TouchRange": "接触法术距离",
+					"Type": "选择魔宠的生物类型。"
+				},
+				"Hex": {
+					"Hexed": "被诅咒",
+					"Multiple": "选择要从哪个生物身上转移脆弱诅咒。",
+					"SelectAbility": "选择一项属性，使目标进行该属性的检定时具有劣势。"
+				},
+				"Interception": {
+					"Equipped": {
+						"Label": "装备物品",
+						"Hint": "必须装备这些物品类型中的一种或多种。"
+					},
+					"EquippedHint": "必须装备这些物品类型中的一种或多种。",
+					"Prompt": "使用 {item} 来减少对 {name} 造成的伤害吗？"
+				},
+				"Jump": {
+					"DifficultTerrain": "是否降落在困难地形？",
+					"LowObstacle": "是否有低矮障碍物？"
+				},
+				"LayOnHands": {
+					"NoDisease": "目标没有患病。",
+					"NoPoison": "目标没有中毒。"
+				},
+				"OneWithShadows": {
+					"Bright": "您只能在微光光照或黑暗中使用此功能。"
+				},
+				"Protection": "消耗反应保护 {name} 吗？",
+				"ProtectionFromEvilAndGood": {
+					"ConditionsHint": "目标不会因所列生物类型的能力而陷入这些状态。若已陷入其中一种状态，则为结束该状态而进行的豁免具有优势。",
+					"Conditions": {
+						"Hint": "目标不会因所列生物类型而陷入这些状态。若已陷入其中一种状态，则为结束该状态而进行的豁免具有优势。"
+					}
+				},
+				"Rage": {
+					"AllowConcentration": "允许专注：",
+					"AllowHeavyArmor": "允许重甲：",
+					"AllowSpellcasting": "允许施法：",
+					"Concentration": "狂暴期间无法维持专注！",
+					"HeavyArmor": "穿着重甲时无法狂暴！",
+					"Spellcasting": "狂暴时你无法施法！"
+				},
+				"SneakAttack": {
+					"Auto": "自动使用：",
+					"CunningStrike": "诡诈打击",
+					"Riders": "额外附带效果"
+				},
+				"UnarmedFighting": "对哪个被擒抱的生物造成伤害？",
+				"WildShape": {
+					"Choose": "选择荒野形态：",
+					"ChooseForm": "选择要替换的荒野形态",
+					"ChooseNewForm": "，或选择“无”以学习新的荒野形态。",
+					"GrantFlySpeed": "解锁飞行速度所需的职业等级",
+					"GrantSwimSpeed": "解锁游泳速度所需的职业等级",
+					"KnownForms": "已知形态",
+					"MaxCR": "挑战等级上限",
+					"MaxKnown": "你已知的荒野形态过多！（{count}/{max}）",
+					"NoForms": "你没有已知的荒野形态！",
+					"Prompt": "选择荒野形态，以及新形态继续穿戴的装备：",
+					"Revert": "荒野变形: 恢复",
+					"FormCompendiums": {
+						"Label": "荒野形态合集",
+						"Hint": "使用这些合集代替设置中配置的怪物合集。"
+					},
+					"FormCompendiumsHint": "使用这些合集代替设置中配置的怪物合集。"
+				},
+				"CompelledDuel": {
+					"EndEffect": "施法者结束回合时，与目标相距超过 {distance} 英尺。是否结束强令对决？",
+					"TeleportAnimation": "回返动画"
+				},
+				"FogCloud": {
+					"SpreadAroundCorners": {
+						"Label": "绕过墙角扩散",
+						"Hint": "云雾会绕墙角扩散，而非止于第一堵墙。"
+					},
+					"SpreadAroundCornersHint": "云雾会绕墙角扩散。"
+				},
+				"Sanctuary": {
+					"Failed": "无法攻击该目标 - 必须选择一个别的目标，否则将失去该次攻击机会！"
+				},
+				"DragonsBreath": {
+					"DragonBreath": "龙息",
+					"BonusDice": {
+						"Label": "额外骰子",
+						"Hint": "与法术环阶相加，得出伤害骰数量。"
+					},
+					"BonusDiceHint": "与法术环阶相加，得出伤害骰数量。"
+				},
+				"GustOfWind": {
+					"DistanceHint": "豁免失败的生物沿线形区域被推开的距离，以英尺计。",
+					"NoRegion": "未放置或未找到造风术的线形区域。",
+					"SkipCaster": "施法者不受自己的造风术影响。",
+					"Distance": {
+						"Hint": "豁免失败的生物沿线形区域被推开的距离，以英尺计。"
+					}
+				},
+				"HeatMetal": {
+					"Drop": "丢下受热物品吗？",
+					"MustDrop": "豁免失败，必须丢下受热物品！",
+					"Unable": "无法丢下"
+				},
+				"MirrorImage": {
+					"Hit": "攻击命中了一个镜像并摧毁了它.",
+					"Miss": "攻击目标是一个镜像，但未命中.",
+					"Duplicates": "幻象",
+					"Thresholds": {
+						"Label": "攻击转移阈值",
+						"Hint": "仅限 2014 规则。分别填写剩余 1 个、2 个、3 个及以上幻象时，将攻击转移给幻象所需的 d20 结果，以逗号分隔。"
+					},
+					"ThresholdsHint": "仅限 2014 规则。分别填写剩余 1 个、2 个、3 个及以上幻象时，将攻击转移给幻象所需的 d20 结果，以逗号分隔。",
+					"DieSizeHint": "仅限 2024 规则。施法者被命中时，为每个剩余幻象投掷的骰子。",
+					"Threshold": {
+						"Label": "幻象命中阈值",
+						"Hint": "仅限 2024 规则。任意幻象骰达到此数值时，攻击改为命中幻象。"
+					},
+					"ThresholdHint": "仅限 2024 规则。任意幻象骰达到此数值时，攻击改为命中幻象。",
+					"DuplicateBaseAC": {
+						"Label": "幻象基础护甲等级",
+						"Hint": "与敏捷调整值相加，得出各幻象的护甲等级。"
+					},
+					"DuplicateBaseACHint": "与敏捷调整值相加，得出各幻象的护甲等级。",
+					"DieSize": {
+						"Hint": "仅限 2024 规则。施法者被命中时，为每个剩余幻象投掷的骰子。"
+					}
+				},
+				"Moonbeam": {
+					"LightColor": {
+						"Label": "光照颜色",
+						"Hint": "光束内微光的十六进制颜色值。留空则不染色。"
+					},
+					"LightColorHint": "光束内微光的十六进制颜色值。留空则不染色。",
+					"LightAnimation": {
+						"Label": "光照动画",
+						"Hint": "光束内光源使用的动画。"
+					},
+					"LightAnimationHint": "光束内光源使用的动画。",
+					"ShapechangerIdentifiers": {
+						"Label": "变形生物特性标识符",
+						"Hint": "具有任一所列特性标识符，或具有变形生物子类型的生物，进行此豁免时具有劣势。仅用于 2014 版法术。"
+					},
+					"ShapechangerIdentifiersHint": "具有任一所列特性标识符，或具有变形生物子类型的生物，进行此豁免时具有劣势。仅用于 2014 版法术。",
+					"Shapechanger": "变形生物",
+					"ShapechangerDisadvantage": "月华之光：变形生物"
+				},
+				"SpellStoringItem": {
+					"NoItems": "你和盟友都没有携带适合储存法术的物品！",
+					"Existing": "已有储法物品",
+					"Prompt": "选择一个用来存储法术的物品：",
+					"Recharge": "{actor} 为 {target} 携带的储法物品 <b>{item}</b> 充能，将使用次数从 {uses} 恢复至 {max}。",
+					"NoSpells": "未注册任何已配置的法术列表，且你的角色卡上没有工匠法术。",
+					"SelectSheetSpell": "已配置的法术列表未注册。选择一项你的工匠法术进行储存："
+				},
+				"SpiritualWeapon": {
+					"Style": "选择武器的样式。",
+					"Weapon": "选择武器的形态。",
+					"Color": "选择武器的颜色。",
+					"Styles": {
+						"Astral": "星界",
+						"Dark": "黑暗",
+						"Flaming": "燃烧",
+						"Liquid": "液体",
+						"Simple": "简单",
+						"Spectral": "幽灵"
+					},
+					"OutOfReach": "目标不在灵体武器的触及范围内。",
+					"MissingFile": "无法将已保存的灵体武器 Token 图像解析为文件。",
+					"SavedTokenImg": {
+						"Label": "已保存的武器 Token",
+						"Hint": "从武器选择器保存的 Token 图像。设置后会跳过选择器；清空后，下次施法时可重新选择。"
+					},
+					"SavedTokenImgHint": "从武器选择器保存的 Token 图像。设置后会跳过选择器；清空后，下次施法时可重新选择。",
+					"Reach": {
+						"Label": "武器触及范围",
+						"Hint": "目标必须位于武器周围此距离内，以英尺计。"
+					},
+					"ReachHint": "目标必须位于武器周围此距离内，以英尺计。"
+				},
+				"SummonBeast": {
+					"Maul": "撕咬",
+					"Flyby": "飞掠",
+					"PackTactics": "集群战术",
+					"WaterBreathing": "水下呼吸"
+				},
+				"WardingBond": {
+					"Distance": "建立联结的生物相距超过距离上限。是否结束守护之链？",
+					"MaxDistanceHint": "施法者与目标相距超过此数值时，联结结束，以英尺计。设为 0 可禁用距离检查。",
+					"NoToken": "守护之链需要场景中存在施法者的 Token。",
+					"MaxDistance": {
+						"Hint": "施法者与目标相距超过此数值时，联结结束，以英尺计。设为 0 可禁用距离检查。"
+					}
+				},
+				"EnlargeReduce": {
+					"SizeSteps": "体型类别"
+				},
+				"SummonUndead": {
+					"DeathlyTouch": "致死之触",
+					"FesteringAura": "腐灭灵光",
+					"GraveBolt": "暗澹箭",
+					"IncorporealPassage": "虚体移动",
+					"RottingClaw": "腐烂爪击",
+					"RottingClawParalyze": "腐烂爪击: 麻痹"
+				},
+				"SummonShadowspawn": {
+					"ChillingRend": "冻寒撕裂",
+					"DreadfulScream": "恐惧尖叫",
+					"ShadowStealth": "幽影隐匿",
+					"TerrorFrenzy": "惧怖狂怒",
+					"WeightOfSorrow": "哀伤之重"
+				},
+				"SummonConstruct": {
+					"BerserkLashing": "狂怒乱击",
+					"HeatedBody": "灼热之躯",
+					"StoneLethargy": "石迷昏眠"
+				},
+				"SummonElemental": {
+					"AmorphousForm": "不定形态"
+				},
+				"SummonFey": {
+					"Select": "要魅惑谁？"
+				},
+				"SummonCelestial": {
+					"HealingTouch": "治愈之触",
+					"RadiantBow": "光耀之弓",
+					"RadiantMace": "光耀之锤",
+					"Temp": "选择获得临时生命值的生物。"
+				},
+				"SummonDraconicSpirit": {
+					"BreathWeapon": "吐息武器",
+					"SharedResistances": "分享抗性",
+					"ResistanceType": "选择要共享抗性的伤害类型。"
+				},
+				"SummonFiend": {
+					"DeathThroes": "焚身爆",
+					"DevilsSight": "魔鬼视界",
+					"FieryStrike": "狂焰袭",
+					"HurlFlame": "投掷烈焰",
+					"MagicResistance": "魔法抗性"
+				},
+				"GuardianOfFaith": {
+					"Damage": "信仰守卫: 伤害"
+				},
+				"PrismaticWall": {
+					"LayerDestroyed": "虹光法墙的{layer}层被摧毁。",
+					"Layers": {
+						"red": "红色",
+						"orange": "橙色",
+						"yellow": "黄色",
+						"green": "绿色",
+						"blue": "蓝色",
+						"indigo": "靛蓝",
+						"violet": "紫罗兰色"
+					},
+					"Petrified": "虹光法墙：石化",
+					"OtherPlane": "虹光法墙：其他位面"
+				},
+				"WallOfWater": {
+					"Frozen": "冻结的水墙"
+				},
+				"WallOfDeath": {
+					"Siphon": "是否使用反应，从死墙术获得 {amount} 点临时生命值？"
+				},
+				"WallOfStone": {
+					"Escape": "{name} 被墙壁包围。是否使用其反应移出？"
+				},
 				"GenericActions": {
-					"Actions": "提供的动作",
+					"Actions": {
+						"Label": "提供的动作",
+						"Hint": "选择器提供的动作。留空则提供所有动作。"
+					},
 					"HideDC": "隐藏：DC",
 					"InfluenceMinimumDC": "影响：最低 DC",
 					"KnockOutAttackTypes": "击晕：攻击类型",
@@ -3891,14 +3432,20 @@
 					"Jinx": "罪人的厄运"
 				},
 				"ReadySpell": {
-					"ActivationTypes": "激活类型",
+					"ActivationTypes": {
+						"Label": "激活类型",
+						"Hint": "施法时间为所列类型之一的法术可以被准备。"
+					},
 					"ActivationTypesHint": "施法时间为所列类型之一的法术可以被准备。",
 					"Lost": "{actor} 准备的 {spell} 已失去。",
 					"NoSpells": "没有可准备的法术。",
 					"NotReadied": "没有已准备的法术。",
 					"ReleaseNow": "现在释放已准备的 {spell}？否则将失去它。",
 					"SelectSlot": "选择哪个法术位？",
-					"TurnStart": "回合开始",
+					"TurnStart": {
+						"Label": "回合开始",
+						"Hint": "未释放的法术在生物下一回合开始时会发生什么。"
+					},
 					"TurnStartHint": "未释放的法术在生物下一回合开始时会发生什么。",
 					"TurnStartLose": "失去该法术",
 					"TurnStartPrompt": "询问是否释放",
@@ -3913,16 +3460,28 @@
 					"YourCover": "你对各生物的掩护："
 				},
 				"Underwater": {
-					"MeleeDamageTypes": "近战伤害类型",
+					"MeleeDamageTypes": {
+						"Label": "近战伤害类型",
+						"Hint": "造成这些伤害类型之一的近战武器，其攻击不具劣势。"
+					},
 					"MeleeDamageTypesHint": "造成所列伤害类型之一的近战武器攻击不具劣势。",
-					"MeleeWeapons": "近战武器",
+					"MeleeWeapons": {
+						"Label": "近战武器",
+						"Hint": "使用这些武器的近战攻击不具劣势。"
+					},
 					"MeleeWeaponsHint": "使用这些武器的近战攻击不具劣势。",
-					"RangedWeapons": "远程武器",
+					"RangedWeapons": {
+						"Label": "远程武器",
+						"Hint": "使用这些武器的远程攻击在常规射程内不具劣势。"
+					},
 					"RangedWeaponsHint": "使用这些武器的远程攻击在常规射程内不具劣势。",
 					"TooFar": "在水下，超出常规射程的远程武器攻击自动失手。"
 				},
 				"DeckOfIllusions": {
-					"Cards": "卡牌",
+					"Cards": {
+						"Label": "卡牌",
+						"Hint": "名称相同的条目视为同一张卡牌。"
+					},
 					"CardsHint": "名称相同的条目视为同一张卡牌。",
 					"DrawerCards": "抽卡器卡牌",
 					"Empty": "卡组中已没有剩余卡牌。",
@@ -3952,25 +3511,40 @@
 					"PromptLegacy": "使用 {item} 降低 {name} 的掷骰吗？"
 				},
 				"DivineFury": {
-					"FormulaHint": "额外的加值。会求值并化简为一个数值项。"
+					"FormulaHint": "额外的加值。会求值并化简为一个数值项。",
+					"Formula": {
+						"Hint": "额外的加值。会求值并化简为一个数值项。"
+					}
 				},
 				"KnockOut": {
-					"AttackTypes": "攻击类型",
+					"AttackTypes": {
+						"Label": "攻击类型",
+						"Hint": "这些类型的攻击可以击晕生物。击晕动作只会提供具有这些攻击类型的武器。"
+					},
 					"AttackTypesHint": "这些类型的攻击可以击晕生物。击晕动作只会提供具有这些攻击类型的武器。",
 					"Prompt": "改为击晕 {name}？",
-					"PromptOnZero": "每次攻击时询问",
+					"PromptOnZero": {
+						"Label": "每次攻击时询问",
+						"Hint": "当所选类型的攻击将生物的生命值降至 0 时，询问是否将其击晕。"
+					},
 					"PromptOnZeroHint": "当所选类型的攻击将生物的生命值降至 0 时，询问是否将其击晕。"
 				},
 				"MantleOfInspiration": "使用反应移动至多等于你速度的距离？",
 				"Retaliation": "花费一个反应进行反击？",
 				"FireStorm": {
 					"Place": "放置至多十个 10 尺立方体。每个都必须与先前的一个共享一个面。右键点击完成。",
-					"SparePlants": "保护植物",
+					"SparePlants": {
+						"Label": "保护植物",
+						"Hint": "风暴中的植物生物不受影响。"
+					},
 					"SparePlantsHint": "风暴中的植物生物不受影响。"
 				},
 				"ChainLightning": {
 					"Select": "选择至多 {maxTargets} 个生物作为闪电跳跃的目标。",
-					"AnyCreature": "跳跃至任意生物",
+					"AnyCreature": {
+						"Label": "跳跃至任意生物",
+						"Hint": "跳跃可以首个目标附近的任意生物为目标。关闭时，仅限与首个目标立场相同的生物。"
+					},
 					"AnyCreatureHint": "跳跃可以首个目标附近的任意生物为目标。关闭时，仅限与首个目标立场相同的生物。"
 				},
 				"Disintegrate": {
@@ -4020,7 +3594,10 @@
 					"Uses": "吐息次数"
 				},
 				"PotionOfPoison": {
-					"Dice": "毒素伤害骰（d6）",
+					"Dice": {
+						"Label": "毒素伤害骰（d6）",
+						"Hint": "0 表示使用药水自身的骰子。"
+					},
 					"DiceHint": "0 表示使用药水自身的骰子。"
 				},
 				"OilOfSharpness": {
@@ -4042,9 +3619,6 @@
 				"SavageAttacker": {
 					"Use": "使用 {name}？（武器伤害：{total}；平均伤害：{average}）"
 				},
-				"Fall": {
-					"SelectCreature": "你落在哪个生物身上？"
-				},
 				"InvokeDuplicity": {
 					"Name": "{name} 的幻象",
 					"Prompt": "选择从哪个幻象施放法术。"
@@ -4053,156 +3627,1604 @@
 					"Spell": "此特性可使用该环阶或更高环阶的法术位。",
 					"SpellPrompt": "物品已无剩余使用次数！使用 {document} 需消耗一个法术位。"
 				},
-				"SpellStoringItem": {
-					"NoSpells": "未注册任何已配置的法术列表，且你的角色卡上没有工匠法术。",
-					"SelectSheetSpell": "已配置的法术列表未注册。选择一项你的工匠法术进行储存："
-				},
 				"PreserveLife": {
 					"Limit": "生命值百分比上限",
 					"Prompt": "分配至多 {maxAmount} 点治疗。"
 				},
 				"WardingFlare": {
-					"Immune": "免疫的状态",
+					"Immune": {
+						"Hint": "若攻击者免疫其中任一状态，则不受此特性影响。"
+					},
 					"ImmuneHint": "若攻击者免疫其中任一状态，则不受此特性影响。"
+				},
+				"ArcaneArmor": {
+					"Select": "选择要转化为奥术盔甲的护甲。"
+				},
+				"ArmorModel": {
+					"NotBloodied": "防御力场只能在浴血时使用。",
+					"NotRested": "你只能在完成短休或长休后更换护甲模型。",
+					"NotWearing": "你必须穿着你的奥术盔甲。",
+					"PullAttack": "对被拉近的生物进行一次近战武器攻击？"
+				},
+				"StarryForm": {
+					"Chalice": "选择一名生物，使其通过予命圣杯恢复生命值。",
+					"Keep": "保留当前形态",
+					"Swap": "要更换你的星耀形态吗？",
+					"Arrow": "选择一名生物作为光箭的目标。",
+					"ChaliceAnyCreature": "圣杯可治疗任意生物",
+					"ChaliceRange": "予命圣杯射程",
+					"ArcherRange": "光箭射程",
+					"SwapLevel": "形态更换等级"
+				},
+				"SteelDefender": {
+					"RepairTarget": "修复只能以守卫自身、构装体或它可见的物件为目标。"
+				},
+				"CosmicOmen": {
+					"Initiative": "在 {name} 的先攻检定上使用 {omen}？"
+				},
+				"CircleForms": {
+					"CR": "挑战等级上限公式",
+					"AC": "护甲等级公式",
+					"TempHP": "临时生命值公式"
 				}
 			},
 			"Generic": {
-				"Breathing": {
-					"Mode": "呼吸方式",
-					"ModeHint": "在可以呼吸的地方，环境区域不会迫使生物屏息。",
-					"None": "无需呼吸",
-					"Water": "水与空气"
-				},
-				"Environment": {
-					"Always": "始终",
-					"BreathableAir": "可呼吸的空气",
-					"ColdDC": "极寒：DC",
-					"ColdDCHint": "极寒豁免的 DC。",
-					"ColdIdentifiers": "极寒豁免免除项",
-					"ColdIdentifiersHint": "使生物在极寒豁免中自动成功的已装备物品或效果的标识符。",
-					"Combat": "战斗",
-					"Environments": "环境",
-					"Exhaustion": "豁免失败时力竭",
-					"ExhaustionHint": "极寒或极热豁免失败时给予的力竭等级。",
-					"ExtremeCold": "极寒",
-					"ExtremeHeat": "极热",
-					"HeatArmorTypes": "极热：劣势护甲",
-					"HeatArmorTypesHint": "穿着这些类型护甲的生物在极热豁免中具有劣势。",
-					"HeatDC": "极热：首个 DC",
-					"HeatDCHint": "首次极热豁免的 DC。",
-					"HeatDCIncrease": "极热：DC 增加",
-					"HeatDCIncreaseHint": "首次之后的每次豁免都会将此值加到极热 DC 上。",
-					"HeatDisadvantageIdentifiers": "极热豁免劣势",
-					"HeatDisadvantageIdentifiersHint": "使生物在极热豁免中具有劣势的已装备物品或效果的标识符，例如厚重衣物。",
-					"HeatIdentifiers": "极热豁免免除项",
-					"HeatIdentifiersHint": "使生物在极热豁免中自动成功的已装备物品或效果的标识符。",
-					"HighAltitude": "高海拔",
-					"NoAir": "无空气",
-					"SaveInterval": "豁免间隔",
-					"SaveIntervalHint": "极寒或极热豁免之间间隔的世界时间秒数。一个战斗轮为 6 秒。",
-					"Timing": "触发时机",
-					"TimingHint": "该区域内的 Token 在何时受到影响。",
-					"Underwater": "水下"
-				},
-				"StoredItem": {
-					"Missing": "未找到所储存的物品。"
+				"AdditionalTargets": {
+					"HostileTarget": "对目标怀有敌意",
+					"MatchTarget": "匹配目标",
+					"NeutralTarget": "中立",
+					"RangeFromHint": "作为测距起点的 Token。",
+					"TargetHint": "任何小于 1 的值都将被视为无限制。",
+					"AdditionalTargets": "额外目标",
+					"Attacker": "攻击者",
+					"Disposition": {
+						"Hint": "可以添加哪些 Token，以测距起点 Token 的敌友关系为准判断。"
+					},
+					"Name": "额外目标",
+					"Original": {
+						"Hint": "正常目标数量必须等于或小于此值。任何小于 1 的值均为无限制。",
+						"Label": "原始目标上限"
+					},
+					"Range": {
+						"Hint": "可以添加 Token 的距离（以英尺计）。"
+					},
+					"RangeFrom": {
+						"Hint": "从每个目标测量距离，还是从攻击者测量。",
+						"Label": "测距起点"
+					},
+					"Target": {
+						"Hint": "可以选择多少个额外目标。任何小于 1 的值均为无限制。",
+						"Label": "目标"
+					}
 				},
 				"AuraDesignation": {
-					"Choose": "施放时选择",
-					"ChooseHint": "施放时询问不受影响的生物。关闭时，仅影响敌人。"
+					"Prompt": "选择不受此法术影响的生物。施法者始终不受影响。",
+					"Choose": {
+						"Hint": "施放时询问不受影响的生物。关闭时，仅影响敌人。",
+						"Label": "施放时选择"
+					},
+					"ChooseHint": "施放时询问不受影响的生物。关闭时，仅影响敌人。",
+					"Name": "光环指定"
+				},
+				"AttackRider": {
+					"BonusDamageTypeHint": "额外伤害的伤害类型。空时使用攻击的伤害类型。",
+					"BonusHint": "选择此选项时，掷骰会增加额外伤害。",
+					"CreatureTypeBonus": {
+						"Hint": "所有命中目标均属于“目标生物类型”时，额外增加的伤害。",
+						"Label": "生物类型加值"
+					},
+					"CreatureTypeBonusHint": "所有命中目标均属于“目标生物类型”时，额外增加的伤害。",
+					"Limit": {
+						"Hint": "一次伤害掷骰最多可选择多少个带标签的选项。",
+						"Label": "限制"
+					},
+					"LimitHint": "一次伤害掷骰最多可选择多少个带标签的选项。",
+					"MaxSizeHint": "仅在所有命中目标的体型均不超过此值时，提供此选项。",
+					"OwnTurn": {
+						"Hint": "在战斗中，仅在攻击者自己的回合中提供此选项。",
+						"Label": "仅限自身回合"
+					},
+					"OwnTurnHint": "在战斗中，仅在攻击者自己的回合中提供此选项。",
+					"RequiredItems": {
+						"Hint": "仅在角色拥有使用任一所列标识符的物品时，提供此选项。",
+						"Label": "所需物品"
+					},
+					"RequiredItemsHint": "仅在角色拥有使用任一所列标识符的物品时，提供此选项。",
+					"SelfAsTouch": {
+						"Hint": "行动射程为“自身”时，对命中目标执行该行动，而非对攻击者自身执行。",
+						"Label": "将自身射程视为触及"
+					},
+					"SelfAsTouchHint": "行动射程为“自身”时，对命中目标执行该行动，而非对攻击者自身执行。",
+					"SuppressedBy": {
+						"Hint": "角色拥有使用任一所列标识符的物品时，不提供此选项。",
+						"Label": "阻止使用的物品"
+					},
+					"SuppressedByHint": "角色拥有使用任一所列标识符的物品时，不提供此选项。",
+					"Tag": {
+						"Hint": "带标签的选项会归入拥有该标签的加值之下，作为其可选项，不再单独列为加值。",
+						"Label": "标签"
+					},
+					"TagHint": "带标签的选项会归入拥有该标签的加值之下，作为其可选项，不再单独列为加值。",
+					"TargetCreatureTypes": {
+						"Hint": "会受到“生物类型加值”额外伤害的生物类型。",
+						"Label": "目标生物类型"
+					},
+					"TargetCreatureTypesHint": "会受到“生物类型加值”额外伤害的生物类型。",
+					"WorkflowProperty": {
+						"Hint": "仅在此前的加值已设置此工作流属性时，提供此选项。",
+						"Label": "工作流属性"
+					},
+					"WorkflowPropertyHint": "仅在此前的加值已设置此工作流属性时，提供此选项。",
+					"Automatic": {
+						"Hint": "直接应用此选项，不弹出选择提示。",
+						"Label": "自动"
+					},
+					"AutomaticHint": "直接应用此选项，不弹出选择提示。",
+					"CriticalOnly": {
+						"Hint": "仅在重击时提供此选项。",
+						"Label": "仅限重击"
+					},
+					"CriticalOnlyHint": "仅在重击时提供此选项。",
+					"OwnsTag": {
+						"Hint": "此加值只提供一次，带有此标签的选项将作为可选项。必须至少选择其中一项。",
+						"Label": "拥有标签"
+					},
+					"OwnsTagHint": "此加值只提供一次，带有此标签的选项将作为可选项。必须至少选择其中一项。",
+					"SingleTarget": {
+						"Hint": "仅在攻击恰好命中一个目标时提供此选项。",
+						"Label": "仅限单一目标"
+					},
+					"SingleTargetHint": "仅在攻击恰好命中一个目标时提供此选项。",
+					"WeaponTypesHint": "仅在使用所列类型之一的武器进行攻击时提供此选项。",
+					"AttackModes": {
+						"Hint": "仅对以所列攻击模式之一进行的攻击提供此选项。",
+						"Label": "攻击模式"
+					},
+					"Bonus": {
+						"Hint": "选择此选项时，掷骰会增加额外伤害。"
+					},
+					"BonusDamageType": {
+						"Hint": "额外伤害的伤害类型。为空时使用攻击的伤害类型。"
+					},
+					"Costs": {
+						"Hint": "应用行动的消耗与缩放。无法支付时不提供此选项。"
+					},
+					"ExcludeIdentifiers": {
+						"Hint": "对带有任一所列标识符的物品进行攻击时，绝不提供此选项。",
+						"Label": "排除的标识符"
+					},
+					"ItemFlag": {
+						"Hint": "仅对已设置此标志路径的物品所进行的攻击提供此选项。未设置伤害类型时，使用存储在该处的伤害类型。",
+						"Label": "物品标志"
+					},
+					"MatchDamageType": {
+						"Hint": "加值伤害与附带行动的伤害均使用攻击所造成的伤害类型。",
+						"Label": "匹配伤害类型"
+					},
+					"MaxSize": {
+						"Hint": "仅在所有命中目标的体型均不超过此值时，提供此选项。"
+					},
+					"Name": "攻击附带效果",
+					"OncePerTurn": {
+						"Hint": "每回合提供一次，由该物品上的所有行动共享。"
+					},
+					"RiderPick": {
+						"Hint": "从命中目标及其附近范围内的生物中选择一名，对其执行该行动。",
+						"Label": "选择一名接受者"
+					},
+					"RiderPickPrompt": "选择获得该效果的对象。",
+					"SizeAboveUser": {
+						"Hint": "仅在每个命中目标的体型至多比攻击者大此级数时提供此选项。留空则忽略体型。",
+						"Label": "高于攻击者的体型级数"
+					},
+					"SummonAttacks": {
+						"Hint": "由带有任一所列标识符的物品创造的召唤物命中时，也提供此选项。",
+						"Label": "召唤物攻击"
+					},
+					"TargetEffects": {
+						"Hint": "仅在每个命中目标都带有拥有者施加的、具有任一所列标识符的效果时提供。",
+						"Label": "目标效果"
+					},
+					"TurnLimit": {
+						"Hint": "配合“每回合一次”，此物品的附带效果每回合可使用多少次。接受公式。",
+						"Label": "每回合使用次数"
+					},
+					"WeaponTypes": {
+						"Hint": "仅在使用所列类型之一的武器进行攻击时提供此选项。"
+					}
+				},
+				"BladeSpell": {
+					"AbilityHint": "武器攻击和伤害掷骰使用的属性。“施法属性”使用此法术的施法属性。",
+					"ActivityIdHint": "仅在使用此行动时运行。留空则对任意行动运行。",
+					"ActivityNearby": {
+						"Hint": "对命中目标附近生物使用的行动。该行动的目标数量限制可选生物数量。",
+						"Label": "邻近目标行动"
+					},
+					"ActivityNearbyHint": "对命中目标附近生物使用的行动。该行动的目标数量限制可选生物数量。",
+					"ActivityNearbyRange": {
+						"Hint": "可选为邻近目标行动目标的生物，与命中目标的最大距离。",
+						"Label": "邻近目标行动范围"
+					},
+					"ActivityNearbyRangeHint": "可选为邻近目标行动目标的生物，与命中目标的最大距离。",
+					"ActivityOnHit": {
+						"Hint": "当武器攻击命中时对目标使用的行动。",
+						"Label": "命中时行动"
+					},
+					"ActivityOnHitHint": "当武器攻击命中时对目标使用的行动。",
+					"BonusDamageDieDenominationHint": "武器攻击附加伤害骰的面数。设为 0 则不添加。",
+					"BonusDamageDieFormula": {
+						"Hint": "额外伤害骰数量的公式。留空则使用戏法成长规则。",
+						"Label": "额外骰子公式"
+					},
+					"BonusDamageDieFormulaHint": "额外伤害骰数量的公式。留空则使用戏法成长规则。",
+					"BonusDamageTypes": {
+						"Hint": "额外伤害骰的伤害类型。",
+						"Label": "额外伤害类型"
+					},
+					"BonusDamageTypesHint": "额外伤害骰子的伤害类型。",
+					"DamageTypesHint": "可以替代武器伤害类型的伤害类型。",
+					"EffectNearby": {
+						"Hint": "应用于命中目标附近生物的效果。",
+						"Label": "邻近目标效果"
+					},
+					"EffectNearbyHint": "效果应用于命中目标附近的生物。",
+					"EffectNearbyRange": {
+						"Hint": "可以获得邻近目标效果的生物，与命中目标的最大距离。",
+						"Label": "邻近目标效果范围"
+					},
+					"EffectNearbyRangeHint": "可以获得邻近目标效果的生物，与命中目标的最大距离。",
+					"EffectNearbyTargets": {
+						"Hint": "获得邻近效果的生物的最大数量。",
+						"Label": "邻近效果目标数"
+					},
+					"EffectNearbyTargetsHint": "接收附近效果的生物的最大数量。",
+					"MeleeOnly": {
+						"Hint": "仅提供装备好的近战武器。",
+						"Label": "仅限近战武器"
+					},
+					"MeleeOnlyHint": "仅提供装备好的近战武器。",
+					"NoWeapons": "未装备有效武器。",
+					"OnHitEffect": {
+						"Hint": "武器攻击命中时对目标施加的效果。",
+						"Label": "命中时效果"
+					},
+					"OnHitEffectHint": "武器攻击击中时对目标施加效果。",
+					"OptionalDamageReplacement": {
+						"Hint": "让施法者保留武器的正常伤害类型。",
+						"Label": "允许保留原伤害类型"
+					},
+					"OptionalDamageReplacementHint": "让施法者保持武器的正常伤害类型。",
+					"ProficientOnly": {
+						"Hint": "仅提供施法者具有熟练的武器。",
+						"Label": "仅限具有熟练的武器"
+					},
+					"ProficientOnlyHint": "仅提供施法者具有熟练的武器。",
+					"ReplaceDamage": "替换伤害类型吗？",
+					"SelectNearbyTarget": "选择目标。",
+					"SelectNearbyTargets": "选择目标。",
+					"Weapon": "用什么武器攻击？",
+					"Ability": {
+						"Hint": "用于武器攻击与伤害掷骰的属性。选择“施法属性”时使用此法术的施法属性。"
+					},
+					"ActivityId": {
+						"Hint": "仅在使用此行动时运行。留空则对任意行动运行。"
+					},
+					"Animation": {
+						"Hint": "由施法者向目标播放。它可在命中瞬间播放武器自身的动画，并从命中目标跃向邻近行动的每个附近目标。"
+					},
+					"BonusDamageDieDenomination": {
+						"Hint": "武器攻击附加伤害骰的面数。设为 0 则不添加。"
+					},
+					"DamageTypes": {
+						"Hint": "可以替代武器伤害类型的伤害类型。"
+					},
+					"Name": "剑刃法术"
 				},
 				"ChoiceRemoveCondition": {
-					"Affects": "移除来源",
+					"Affects": {
+						"Hint": "从行动的使用者或目标身上移除状态。",
+						"Label": "移除来源"
+					},
 					"AffectsHint": "从行动的使用者或目标身上移除状态。",
-					"AutoSingle": "无提示移除",
+					"AutoSingle": {
+						"Hint": "当符合条件的可移除状态不多于可移除数量时，跳过提示。",
+						"Label": "无提示移除"
+					},
 					"AutoSingleHint": "当符合条件的可移除状态不多于可移除数量时，跳过提示。",
-					"Count": "状态数量",
+					"Count": {
+						"Hint": "每次使用可移除多少个状态的公式。@scaling 读取行动的消耗缩放。",
+						"Label": "状态数量"
+					},
 					"CountHint": "每次使用可移除多少个状态的公式。@scaling 读取行动的消耗缩放。",
 					"Select": "选择要移除的状态：",
 					"SelectMany": "选择要移除的状态：",
 					"Self": "自身",
 					"Target": "目标",
-					"TargetChooses": "由目标选择",
+					"TargetChooses": {
+						"Hint": "从目标移除时，由目标的拥有者选择状态。",
+						"Label": "由目标选择"
+					},
 					"TargetChoosesHint": "从目标移除时，由目标的拥有者选择状态。",
-					"RequireCondition": "需要特定状态",
+					"RequireCondition": {
+						"Hint": "当生物不具有所列任何状态时，取消使用。",
+						"Label": "需要特定状态"
+					},
 					"RequireConditionHint": "当生物不具有所列任何状态时，取消使用。",
-					"ReactionConditions": "反应状态",
+					"ReactionConditions": {
+						"Hint": "生物可以使用其反应结束的状态。掷骰后会询问其拥有者。",
+						"Label": "反应状态"
+					},
 					"ReactionConditionsHint": "生物可以使用其反应结束的状态。掷骰后会询问其拥有者。",
 					"ReactionPrompt": "使用你的反应结束 {conditions}？",
-					"MinimumRoll": "最低掷骰值",
-					"MinimumRollHint": "仅当行动的掷骰总值达到此数值时，才从使用者身上移除状态。设为 0 则在任何掷骰下都会移除。"
+					"MinimumRoll": {
+						"Hint": "行动的掷骰总值须达到此值才能从使用者身上移除状态。“获得状态”变体也需达到此值才能阻止该状态。0 表示任何掷骰都成功。",
+						"Label": "最低掷骰值"
+					},
+					"MinimumRollHint": "仅当行动的掷骰总值达到此数值时，才从使用者身上移除状态。设为 0 则在任何掷骰下都会移除。",
+					"Conditions": {
+						"Hint": "可以移除的状态。选择力竭会使其降低一级。"
+					},
+					"Name": "移除状态选择",
+					"NoConditions": "你没有可移除的状态。",
+					"NoTargetConditions": "目标没有可移除的状态。"
+				},
+				"Common": {
+					"AttackTypeHint": "按攻击类型限制此特性。",
+					"Costs": "使用行动的消耗设置",
+					"DamageTypeHint": "仅在造成所列类型伤害时使用此特性。",
+					"HealingTypeHint": "仅在造成所列类型治疗时使用此特性。",
+					"IdentifierHint": "仅对所列物品启用此特性。",
+					"ItemTypeHint": "仅对所列物品类型启用此特性。",
+					"PacksHint": "使用这些合集而不是设置中配置的合集。",
+					"Phase": {
+						"Hint": "在掷骰流程的哪个阶段提供此加值。",
+						"Label": "阶段"
+					},
+					"PhaseHint": "在掷骰流程的哪个阶段提供此加值。",
+					"PropertyHint": "仅对具有任一所列属性的物品启用此特性。",
+					"RollActivity": {
+						"Hint": "使用此特性时，执行指定行动的掷骰。",
+						"Label": "掷骰行动"
+					},
+					"RollItem": {
+						"Hint": "使用此特性时，执行指定物品的掷骰。",
+						"Label": "掷骰物品"
+					},
+					"SpellLevelHint": "按法术环阶限制此特性。",
+					"SpellSchoolHint": "按法术学派限制此特性。",
+					"RiderNearbyRange": {
+						"Hint": "附带行动也会以命中目标周围此距离内的生物为目标。设为 0 则仅以命中目标为目标。",
+						"Label": "附近范围"
+					},
+					"RiderNearbyRangeHint": "附带行动也会以命中目标周围此距离内的生物为目标。设为 0 则仅以命中目标为目标。",
+					"RiderAnimationHint": "使用附带效果时，在命中目标身上播放的动画。",
+					"Abilities": "属性",
+					"All": "全部",
+					"AttackType": {
+						"Hint": "仅影响此类型的攻击。"
+					},
+					"DamageType": {
+						"Hint": "仅在造成所列类型伤害时使用此特性。"
+					},
+					"Display": "显示",
+					"Disposition": "敌友关系",
+					"Effect": "效果",
+					"HealingType": {
+						"Hint": "仅在造成所列类型治疗时使用此特性。",
+						"Label": "治疗类型"
+					},
+					"Identifier": {
+						"Hint": "仅对所列物品启用此特性。"
+					},
+					"ItemType": {
+						"Hint": "仅对所列物品类型启用此特性。"
+					},
+					"Magical": "魔法",
+					"NoTargets": "射程内没有有效目标！",
+					"NotEnoughUses": "使用次数不足，无法触发。",
+					"Properties": "物品属性",
+					"Property": {
+						"Hint": "仅对具有任一所列属性的物品启用此特性。"
+					},
+					"RequiredSummons": {
+						"Hint": "仅在拥有者具有由带有任一所列标识符的物品创造的召唤物时触发。",
+						"Label": "所需召唤物"
+					},
+					"RiderAnimation": {
+						"Hint": "使用附带效果时，在命中目标身上播放的动画。"
+					},
+					"SkipDeadAndUnconscious": "跳过死亡与昏迷者",
+					"SpellLevel": {
+						"Hint": "按法术环阶限制此特性。"
+					},
+					"SpellSchool": {
+						"Hint": "按法术学派限制此特性。"
+					}
+				},
+				"ConsumeItemToUse": "消耗{item}才能使用该特性吗？",
+				"ContestedCheck": {
+					"AdvantageMaxSizeHint": "所有目标体型均不超过此值时，对抗检定具有优势。",
+					"Grapple": "擒抱",
+					"ShoveProne": "推撞（击倒）",
+					"ShovePush": "推撞（推离）",
+					"SizeCheck": {
+						"Hint": "排除体型过大或免疫本次擒抱、推撞的目标。",
+						"Label": "体型检查"
+					},
+					"SizeCheckHint": "排除体型过大或免疫本次擒抱、推撞的目标。",
+					"SourceAbilitiesHint": "未指定技能时，使用者进行对抗所用的属性检定。选择调整值最高的一项掷骰。",
+					"SourceSkillsHint": "使用者进行对抗所用的技能。选择总加值最高的一项掷骰。行动本身配置的检定由目标进行。",
+					"GrappledOnly": {
+						"Hint": "移除使用者未擒抱的目标。若无剩余目标，则取消使用。",
+						"Label": "仅限被擒抱的目标"
+					},
+					"GrappledOnlyHint": "移除使用者未擒抱的目标。若无剩余目标，则取消使用。",
+					"AdvantageMaxSize": {
+						"Hint": "所有目标体型均不超过此值时，对抗检定具有优势。"
+					},
+					"Name": "对抗检定",
+					"SourceAbilities": {
+						"Hint": "未指定技能时，使用者进行对抗所用的属性检定。选择调整值最高的一项掷骰。"
+					},
+					"SourceSkills": {
+						"Hint": "使用者进行对抗所用的技能。选择总加值最高的一项掷骰。行动本身配置的检定由目标进行。"
+					}
 				},
 				"DamageBonusToOneRoll": {
-					"ApplyTo": "应用对象",
+					"BonusDamageType": {
+						"Hint": "作为此加值的选择提供的伤害类型。",
+						"Label": "额外伤害类型"
+					},
+					"BonusDamageTypeHint": "作为此奖励的选择提供的伤害类型。",
+					"Critical": {
+						"Hint": "此加值可以应用重击规则。",
+						"Label": "允许重击"
+					},
+					"CriticalHint": "此加值可以应用重击规则。",
+					"EveryRoll": {
+						"Hint": "将此加值加入多次攻击中的每次掷骰，而不是其中一次。",
+						"Label": "适用于每次掷骰"
+					},
+					"EveryRollHint": "将此加值加入多次攻击中的每次掷骰。",
+					"OncePerTurn": {
+						"Hint": "此加值每回合限用一次。战斗之外则总是提供。",
+						"Label": "每回合一次"
+					},
+					"OncePerTurnHint": "此加值每回合限用一次。",
+					"TargetCreatureTypes": {
+						"Hint": "仅对所列生物类型的目标应用此加值。",
+						"Label": "目标生物类型"
+					},
+					"TargetCreatureTypesHint": "仅对所列生物类型的命中目标应用此加值。",
+					"TargetEffects": {
+						"Hint": "仅对带有攻击者所创建的、所列任一效果的目标应用此加值。",
+						"Label": "目标效果"
+					},
+					"TargetEffectsHint": "仅对带有你所创建的任一所列效果的命中目标应用此加值。",
+					"TargetWounded": {
+						"Hint": "仅在目标的当前生命值未满时应用此加值。",
+						"Label": "目标已经受伤"
+					},
+					"TargetWoundedHint": "仅在目标的当前生命值未满时应用此加值。",
+					"MaxTargets": {
+						"Hint": "此加值最多应用于多少个目标。设为 0 则应用于全部目标。",
+						"Label": "最大目标数"
+					},
+					"MaxTargetsHint": "此加值最多应用于多少个目标。设为 0 则应用于全部目标。",
+					"AttackerRange": {
+						"Hint": "仅对攻击者此距离内的目标应用加值，以英尺计。设为 0 则忽略距离。",
+						"Label": "与攻击者的距离"
+					},
+					"AttackerRangeHint": "仅对攻击者此距离内的目标应用加值，以英尺计。设为 0 则忽略距离。",
+					"RequireHit": {
+						"Hint": "仅对被命中的目标应用此加值。",
+						"Label": "需要命中"
+					},
+					"RequireHitHint": "仅对被命中的目标应用此加值。",
+					"ApplyTo": {
+						"Hint": "此加值应用于伤害、治疗或两者。",
+						"Label": "应用对象"
+					},
 					"ApplyToHint": "此加值应用于伤害、治疗或两者。",
-					"FirstCast": "仅限首次施法",
+					"FirstCast": {
+						"Hint": "跳过法术的持续掷骰，例如持续伤害或不消耗法术位的使用。只有首次施放可获得此加值。",
+						"Label": "仅限首次施法"
+					},
 					"FirstCastHint": "加值仅在法术首次施放时生效。",
-					"Contextual": "视情境而定",
+					"Contextual": {
+						"Hint": "满足条件时此加值总是生效，但仍会询问伤害类型或目标。",
+						"Label": "视情境而定"
+					},
 					"ContextualHint": "满足条件时此加值总是生效，但仍会询问伤害类型或目标。",
-					"ExcludeSelf": "排除自身物品",
+					"ExcludeSelf": {
+						"Hint": "使用携带此加值的物品进行掷骰时，不提供此加值。",
+						"Label": "排除自身物品"
+					},
 					"ExcludeSelfHint": "使用携带此加值的物品进行掷骰时，不提供此加值。",
-					"OncePerTurnPerTarget": "每目标每回合一次",
+					"OncePerTurnPerTarget": {
+						"Hint": "每个生物每回合只能获得一次此加值。战斗之外则总是提供。",
+						"Label": "每目标每回合一次"
+					},
 					"OncePerTurnPerTargetHint": "每个生物每回合只能获得一次此加值。",
-					"ThrownRanged": "包括投掷的远程攻击",
-					"ThrownRangedHint": "使用投掷武器进行的远程武器攻击也会触发。"
+					"ThrownRanged": {
+						"Hint": "使用投掷武器进行的远程武器攻击也会触发。",
+						"Label": "包括投掷的远程攻击"
+					},
+					"ThrownRangedHint": "使用投掷武器进行的远程武器攻击也会触发。",
+					"Bonus": {
+						"Hint": "掷骰后加到对应伤害或治疗掷骰上的公式。"
+					},
+					"Name": "单次掷骰伤害加值",
+					"SourceClasses": {
+						"Hint": "仅对来自这些以逗号分隔的职业标识符的法术触发。",
+						"Label": "法术职业"
+					},
+					"UseActivityCosts": {
+						"Hint": "使用此加值时支付物品的默认消耗。此加值需要命中，无法支付消耗时不提供。"
+					},
+					"WeaponTypes": {
+						"Hint": "仅对这些类型的武器触发。"
+					}
+				},
+				"ExtraAttack": {
+					"Animation": {
+						"Hint": "每次攻击时由攻击者向目标播放。"
+					},
+					"Attacks": {
+						"Hint": "进行的攻击次数。"
+					},
+					"Identifier": {
+						"Hint": "角色上进行每次攻击的物品标识符。"
+					},
+					"Name": "额外攻击",
+					"Prompt": {
+						"Hint": "提示选择目标并自动进行攻击。关闭时，攻击需手动掷骰。"
+					},
+					"PromptTargets": "提示选择目标",
+					"Skip": {
+						"Hint": "死亡与昏迷的生物不能被选择；目标倒下后，剩余攻击会转向其他目标。"
+					}
+				},
+				"Grapple": {
+					"ActivityInfo": {
+						"Hint": "擒抱效果从此行动获取图标、规则与触及。其豁免 DC 决定逃脱 DC。",
+						"Label": "使用行动信息"
+					},
+					"ActivityInfoHint": "图标、物品名称和检定 DC 均取自触发此行动的豁免行动。",
+					"AutoHint": "直接应用擒抱，无需掷骰。",
+					"ConditionsHint": "附加到擒抱效果上的其他状态。",
+					"FlatDCHint": "若填写此项，则覆盖行动的信息。",
+					"ReplaceActivity": {
+						"Hint": "取消行动自身的掷骰，改为执行擒抱。其消耗仍会生效。",
+						"Label": "替换行动"
+					},
+					"ReplaceActivityHint": "舍弃原行动的掷骰，改为执行擒抱宏。",
+					"Size": "检查目标体型",
+					"BonusHint": "未指定 DC 时，进行掷骰并加到擒抱者的运动检定中。",
+					"Auto": {
+						"Hint": "直接应用擒抱，目标无需豁免或检定。"
+					},
+					"Bonus": {
+						"Hint": "由擒抱者的运动检定决定逃脱 DC 时，掷骰并加到该检定中。",
+						"Label": "加值"
+					},
+					"CheckSize": {
+						"Hint": "对体型比擒抱者大一级以上的目标，擒抱失败。"
+					},
+					"Conditions": {
+						"Hint": "随擒抱一同施加到目标上的其他状态。"
+					},
+					"FlatDC": {
+						"Hint": "擒抱的逃脱 DC。会覆盖行动的豁免 DC。",
+						"Label": "固定 DC"
+					},
+					"Name": "擒抱"
+				},
+				"ItemRecovery": {
+					"FormulaHint": "恢复使用次数的公式。留空则恢复全部使用次数。",
+					"Period": {
+						"Hint": "额外恢复发生的时机。",
+						"Label": "恢复周期"
+					},
+					"Formula": {
+						"Hint": "恢复使用次数的公式。留空则恢复全部使用次数。"
+					},
+					"Identifier": {
+						"Hint": "角色上获得恢复的物品标识符。"
+					},
+					"Name": "物品恢复"
+				},
+				"MovementAnimation": {
+					"MoveAnimation": {
+						"Hint": "让 Token 沿所选位置移动的动画。",
+						"Label": "移动动画"
+					},
+					"Fastest": "最快速度",
+					"MovementType": "消耗的移动距离",
+					"MovementEffect": {
+						"Hint": "移动期间应用于使用者的、来自此物品的效果。移动结束后即被删除。",
+						"Label": "移动特效"
+					},
+					"NoMovement": "没有剩余移动距离！",
+					"SelectAnimation": "选择动画",
+					"Name": "移动动画",
+					"SelectLocationsAnimation": {
+						"Hint": "用于选择位置的动画。"
+					}
+				},
+				"MultiSingleTarget": {
+					"Context": "选择多少个？（最多：{totalTargets}）",
+					"Reaction": "使用反应？",
+					"CombineAttacks": {
+						"Hint": "对每个目标仅进行一次攻击检定。攻击的第一项伤害按分配给该目标的攻击次数投掷相同数量的骰子。",
+						"Label": "合并攻击"
+					},
+					"CombineAttacksHint": "对每个目标仅进行一次攻击检定。攻击的第一项伤害按分配给该目标的攻击次数投掷相同数量的骰子。",
+					"ActivityId": {
+						"Hint": "仅在使用此行动时才进行攻击。"
+					},
+					"Animation": {
+						"Hint": "每次攻击时由使用者向目标播放。"
+					},
+					"AttackActivity": "攻击行动",
+					"AttackActivityId": {
+						"Hint": "每次攻击掷骰一次的行动。"
+					},
+					"Formula": {
+						"Hint": "攻击次数。@item.level 使用施法环阶，@scaling 使用法术的缩放值。"
+					},
+					"Name": "多重单目标",
+					"ReactionEffectIdentifiers": {
+						"Hint": "标记目标已作出反应的效果。对此类目标的攻击会将动画播放为未命中。",
+						"Label": "反应效果标识符"
+					},
+					"ReactionItemIdentifiers": {
+						"Hint": "在每个目标进行攻击前，向其提供的反应法术。",
+						"Label": "反应物品标识符"
+					},
+					"SkipDeadAndUnconscious": {
+						"Hint": "生命值为 0 的目标不会再受到后续攻击。"
+					},
+					"UtilityRollAsDamage": {
+						"Hint": "行动的通用掷骰总值会替代攻击行动的伤害。",
+						"Label": "通用掷骰作为伤害"
+					}
+				},
+				"NextHitRider": {
+					"BonusDamageTypeHint": "额外伤害的类型。选择“无”则沿用攻击的伤害类型。",
+					"BonusHint": "下次命中时附加的伤害。@scaling 为升环施法提高的环阶数。",
+					"EndSpell": {
+						"Hint": "当起源法术在附加行动掷骰后结束时。若为专注，则移除专注效果。",
+						"Label": "结束法术"
+					},
+					"EndSpellHint": "附带行动掷骰后，满足何种条件时结束法术。",
+					"EndSpellOptions": {
+						"always": "总是",
+						"never": "从不",
+						"onSave": "目标豁免成功时"
+					},
+					"RollActivityHint": "结算额外伤害后，对命中目标执行的行动。",
+					"Bonus": {
+						"Hint": "下次命中时附加的伤害。@scaling 为升环施法提高的环阶数。"
+					},
+					"BonusDamageType": {
+						"Hint": "额外伤害的类型。选择“无”则沿用攻击的伤害类型。"
+					},
+					"ConsumeOnMiss": {
+						"Hint": "符合条件的攻击未命中任何目标时结束效果。",
+						"Label": "未命中时结束"
+					},
+					"Incoming": {
+						"Hint": "此加值适用于任何攻击者针对带有此效果的生物进行的下一次攻击。该效果在此次攻击后结束。",
+						"Label": "针对其的下次攻击"
+					},
+					"Name": "下次命中附加",
+					"RollActivity": {
+						"Hint": "在附加伤害之后对命中目标掷骰的行动。"
+					},
+					"WeaponTypes": {
+						"Hint": "仅在使用这些类型的武器进行攻击时触发。"
+					}
+				},
+				"PreventDeath": {
+					"DCFromDamage": "将造成的伤害添加至 DC",
+					"DeathOnly": {
+						"Hint": "仅在伤害会直接杀死该生物时触发。",
+						"Label": "仅限直接致死"
+					},
+					"ExcludeCritical": {
+						"Hint": "重击不会触发此特性。",
+						"Label": "忽略重击"
+					},
+					"ExcludeDamageTypes": {
+						"Hint": "包含这些类型之一的伤害不会触发此特性。",
+						"Label": "忽略的伤害类型"
+					},
+					"InstantDeath": "包括直接被杀",
+					"SaveActivity": {
+						"Hint": "使用此特性时掷骰此行动；豁免失败则无法防止死亡。",
+						"Label": "生存豁免行动"
+					},
+					"SaveActivityHint": "使用此特性时执行指定行动；若豁免失败，此特性无法阻止死亡。",
+					"HealingTraits": {
+						"Hint": "治疗免疫会使此特性无法生效；治疗抗性会使剩余生命值减半。",
+						"Label": "应用治疗抗性与免疫"
+					},
+					"HealingTraitsHint": "治疗免疫会使此特性无法生效；治疗抗性会使剩余生命值减半。",
+					"TargetHP": {
+						"Hint": "生物剩余生命值的公式。留空则使其保留 1 点生命值。",
+						"Label": "剩余生命值"
+					},
+					"TargetHPHint": "生物剩余生命值的公式。留空则使其保留 1 点生命值。",
+					"UseActivity": {
+						"Hint": "此特性触发时，以此行动代替物品进行掷骰。",
+						"Label": "使用行动"
+					},
+					"UseActivityHint": "此特性触发时，以此行动代替物品进行掷骰。",
+					"AlliesOnly": {
+						"Hint": "设置射程后，仅保护持有者的盟友。"
+					},
+					"DcFromDamage": {
+						"Hint": "将所受伤害加入生存豁免的 DC。"
+					},
+					"Display": {
+						"Hint": "当特性触发且未设置使用行动或生存豁免行动时，掷骰此物品。"
+					},
+					"KilledOutright": {
+						"Hint": "伤害会直接杀死该生物时也会触发。"
+					},
+					"Name": "防止死亡",
+					"OthersOnly": {
+						"Hint": "永不保护持有者。",
+						"Label": "仅保护他人"
+					},
+					"Range": {
+						"Hint": "同时保护此距离内的其他生物。设为 0 则仅保护持有者。"
+					},
+					"RequiredEffects": {
+						"Hint": "仅当角色或其某个物品具有带有这些标识符之一的效果时触发。",
+						"Label": "必需效果"
+					}
+				},
+				"ProficiencyChoice": {
+					"EffectHint": "对每个目标应用的效果。效果更改键中的 {key} 占位符会替换为所选技能或工具的数据路径。",
+					"Proficiency": {
+						"Hint": "按目标当前的熟练情况限制选项。熟练仅提供普通熟练的选项，不含专精。",
+						"Label": "熟练"
+					},
+					"ProficiencyHint": "根据目标当前的熟练程度限制可选项。",
+					"Prompt": "为 {name} 选择一项熟练。",
+					"Traits": {
+						"Hint": "提供技能、工具、豁免检定或任意组合。",
+						"Label": "可选项"
+					},
+					"TraitsHint": "提供技能、工具或两者兼而有之。",
+					"Effect": {
+						"Hint": "应用于每个目标的效果。其变更键中的 {key} 占位符会替换为所选的技能、工具或属性路径。"
+					},
+					"Limit": {
+						"Hint": "仅提供这些豁免检定、技能或工具。留空则提供所选类型的全部选项。",
+						"Label": "限制选项"
+					},
+					"Name": "熟练选择"
+				},
+				"PushOnFail": {
+					"AnimationHint": "从使用者连向各目标的动画。移动会在动画过程中执行。",
+					"Choose": {
+						"Hint": "以 5 尺为单位提示选择不超过上限的距离。关闭时，目标移动完整距离。",
+						"Label": "选择距离"
+					},
+					"ChooseHint": "询问要移动的距离，以 5 英尺为步长，不超过上限。关闭后，目标移动完整距离。",
+					"DistanceHint": "最大移动距离（以英尺为单位）。接受公式。",
+					"MaxSizeHint": "体型超过此值的目标不会被移动。",
+					"Prompt": "让 {target} 移动多远？",
+					"StopAdjacent": {
+						"Hint": "拉近不会使目标移动至比与使用者相邻更近的位置。",
+						"Label": "止于相邻"
+					},
+					"StopAdjacentHint": "拉近目标时，最多拉至与使用者相邻的位置。",
+					"Animation": {
+						"Hint": "由使用者向每个目标播放的动画。移动会在其中进行。"
+					},
+					"Distance": {
+						"Hint": "最大移动距离（尺）。可接受公式，每次使用掷骰一次。"
+					},
+					"MaxSize": {
+						"Hint": "体型超过此值的目标不会被移动。"
+					},
+					"Name": "失败推开"
+				},
+				"RedirectAttack": {
+					"ActivityHint": "转移攻击目标时，执行指定行动。留空则使用整个物品。",
+					"DispositionHint": "新目标相对于被攻击生物的敌友关系。",
+					"RangeHint": "被攻击的生物与新目标之间的最大距离。",
+					"RequireCover": {
+						"Hint": "仅当被攻击生物对攻击者具有掩护时才提供重定向。",
+						"Label": "需要掩护"
+					},
+					"RequireCoverHint": "仅在被攻击生物相对于攻击者具有掩护时，提供转移攻击的选项。",
+					"Select": "使用 {item} 将 {attack} 重定向到另一个生物？",
+					"SizesHint": "仅可选择所列体型的新目标。",
+					"SwapPlaces": {
+						"Hint": "被攻击生物与新目标交换位置。",
+						"Label": "交换位置"
+					},
+					"SwapPlacesHint": "被攻击的生物和新目标交换位置。",
+					"Activity": {
+						"Hint": "攻击被重定向时掷骰的行动。留空则使用物品。"
+					},
+					"Disposition": {
+						"Hint": "仅对被攻击生物持此态度的生物可成为新目标。"
+					},
+					"Name": "重定向攻击",
+					"Range": {
+						"Hint": "被攻击生物与新目标之间的最大距离。"
+					},
+					"Sizes": {
+						"Hint": "将新目标限制为这些体型。"
+					}
+				},
+				"ReduceMaxHP": {
+					"LongRestCures": {
+						"Hint": "减少效果在长休时结束。开启短休治愈时忽略此项。",
+						"Label": "长休治愈"
+					},
+					"ReduceByRoll": {
+						"Hint": "每次使用掷骰一次的公式。以其总值代替实际造成的伤害。",
+						"Label": "按掷骰减少"
+					},
+					"ShortRestCures": {
+						"Hint": "减少效果在短休时结束。",
+						"Label": "短休治愈"
+					},
+					"CheckSaves": {
+						"Hint": "仅对豁免失败的目标生效。",
+						"Label": "检查豁免"
+					},
+					"DamageTypes": {
+						"Hint": "仅统计这些类型的伤害。设置按掷骰减少时忽略此项。"
+					},
+					"HalfDamage": {
+						"Hint": "将减少量减半，向下取整。",
+						"Label": "伤害减半"
+					},
+					"Name": "减少生命值上限",
+					"RemoveOnSave": {
+						"Hint": "开启检查豁免时，豁免成功会移除此行动已施加的减少效果。",
+						"Label": "豁免成功时移除"
+					}
+				},
+				"RerollWithBonus": {
+					"Consume": {
+						"Hint": "在每次重掷时消耗代价，或仅在重掷成功时消耗。设置了掷骰行动时，重掷需能支付该行动的代价。",
+						"Label": "消耗"
+					},
+					"ConsumeSuccess": {
+						"Hint": "仅当带加值的掷骰成功时才消耗代价。",
+						"Label": "成功时消耗"
+					},
+					"ConsumeSuccessHint": "仅在加入加值后检定成功时，消耗资源。",
+					"Failed": {
+						"Hint": "仅重掷失败的掷骰。没有 DC 的掷骰视为失败。",
+						"Label": "仅限失败"
+					},
+					"FailedHint": "此特性只能在掷骰失败时使用。",
+					"Once": {
+						"Hint": "每次掷骰仅重掷一次。",
+						"Label": "每次掷骰一次"
+					},
+					"OnceHint": "此特性每次掷骰只能使用一次。",
+					"Ability": {
+						"Hint": "仅重掷使用这些属性的掷骰。留空则允许所有属性。"
+					},
+					"Bonus": {
+						"Hint": "加入重掷的公式。"
+					},
+					"Distance": {
+						"Hint": "改为向此距离内的盟友提供重掷，而非持有者。由持有者确认并使用该行动。",
+						"Label": "盟友射程"
+					},
+					"Skill": {
+						"Hint": "仅重掷使用这些技能的检定。留空则允许所有技能。"
+					},
+					"Tool": {
+						"Hint": "仅重掷使用这些工具的检定。留空则允许所有工具。"
+					}
+				},
+				"RestoreUses": {
+					"NoneSpent": "{item} 的使用次数已满，无需恢复！",
+					"NotEmpty": "{item} 还有剩余使用次数！",
+					"OfferRestore": {
+						"Hint": "当另一行动需要使用次数而剩余为零时，先提议运行恢复行动。",
+						"Label": "耗尽时提议恢复"
+					},
+					"OfferRestoreHint": "其他行动需要消耗使用次数但次数已耗尽时，先提供执行恢复行动的选项。",
+					"RequireEmpty": {
+						"Hint": "在仍有剩余使用次数时阻止恢复行动。",
+						"Label": "仅在耗尽时恢复"
+					},
+					"RequireEmptyHint": "还有剩余使用次数时，禁止执行恢复行动。",
+					"RestoreActivity": {
+						"Hint": "恢复此物品使用次数的行动。留空则使用第一个能恢复此物品使用次数的行动。",
+						"Label": "恢复行动"
+					},
+					"RestoreActivityHint": "恢复此物品使用次数的行动。留空则使用第一个可恢复此物品使用次数的行动。",
+					"Name": "恢复使用次数"
+				},
+				"RollBonus": {
+					"AbilityHint": "仅在进行所列属性的检定时提供此加值。",
+					"BonusHint": "采用此加值时，加入掷骰结果的公式。",
+					"CostsHint": "仅在能够支付资源消耗时提供此加值。",
+					"Optional": {
+						"Hint": "在加入加值前询问，而非总是直接加入。",
+						"Label": "可选"
+					},
+					"OptionalHint": "加入加值前先询问。",
+					"ProficientOnly": {
+						"Hint": "仅对角色已熟练的技能或工具提供此加值。",
+						"Label": "仅限熟练"
+					},
+					"ProficientOnlyHint": "仅在角色具有熟练的技能或工具检定中提供此加值。",
+					"SkillHint": "仅在进行所列技能检定时提供此加值。",
+					"Success": "检定成功了吗？（掷骰总值：{total}）",
+					"ToolHint": "仅在进行所列工具检定时提供此加值。",
+					"Ability": {
+						"Hint": "将此加值限制为指定的属性。"
+					},
+					"AutoEffect": {
+						"Hint": "当攻击者持有来自持有者且带有此标识符的效果时，此加值会直接生效，不弹出提示。",
+						"Label": "自动效果"
+					},
+					"Bonus": {
+						"Hint": "选择此加值时加入掷骰的公式。"
+					},
+					"Costs": {
+						"Hint": "仅当能支付其代价时才提供此加值。"
+					},
+					"Disposition": {
+						"Ally": "盟友",
+						"Any": "任意生物",
+						"Enemy": "敌人",
+						"Hint": "设置其他生物射程时，此加值提供给哪些生物的掷骰。",
+						"Label": "其他生物"
+					},
+					"EnemyRange": {
+						"Hint": "当持有者能看到的此距离（尺）内的敌人进行攻击时，改为向持有者提供此加值，而非用于其自身的攻击。",
+						"Label": "敌人射程"
+					},
+					"FailActivity": {
+						"Hint": "开启成功时消耗时，掷骰失败则以此行动及其代价进行掷骰。",
+						"Label": "失败时行动"
+					},
+					"ImmuneCondition": {
+						"Hint": "免疫此状态的攻击者永不受影响。",
+						"Label": "免疫状态"
+					},
+					"IncludeOwner": {
+						"Hint": "在持有者自身的掷骰上也提供此加值。",
+						"Label": "包含持有者"
+					},
+					"Range": {
+						"Hint": "当持有者能看到的此距离（尺）内的另一生物进行掷骰时，以反应向持有者提供此加值。设为 0 则在持有者自身的掷骰上提供。",
+						"Label": "其他生物射程"
+					},
+					"Skill": {
+						"Hint": "将此加值限制为指定的技能。"
+					},
+					"Tool": {
+						"Hint": "将此加值限制为指定的工具。"
+					}
+				},
+				"SaveToEndWhenFar": {
+					"DistanceHint": "仅在生物结束回合时距离效果来源超过此值的情况下，提供豁免。",
+					"RollActivityHint": "在生物回合结束时，执行来源物品的指定豁免行动。豁免成功则移除此效果。",
+					"Distance": {
+						"Hint": "仅当该生物在距效果来源超过此距离处结束其回合时，才提供豁免。"
+					},
+					"Name": "远离时豁免结束",
+					"RollActivity": {
+						"Hint": "在该生物回合结束时掷骰来源物品上的豁免行动。成功则移除此效果。"
+					}
+				},
+				"SelectDamageType": {
+					"DamageTypeHint": "使用此物品掷骰时，询问伤害类型。",
+					"RememberChoice": {
+						"Hint": "在伤害类型提示中提供“本次战斗不再询问”。",
+						"Label": "记住选择"
+					},
+					"RememberChoiceHint": "在伤害类型提示中提供“本场战斗不再询问”选项。",
+					"AtCast": {
+						"Hint": "法术施放时询问一次，并在之后的所有伤害掷骰中使用该伤害类型。",
+						"Label": "施放时选择"
+					},
+					"AtCastHint": "施放法术时提示一次，并在以后的每次伤害掷骰时使用该伤害类型。",
+					"DamageType": {
+						"Hint": "掷骰此物品时提示选择一种伤害类型。"
+					},
+					"Name": "选择伤害类型"
+				},
+				"SpecialItemUse": {
+					"ActivationTypes": {
+						"Hint": "仅可使用具有这些激活类型之一的行动。留空则允许任意类型。",
+						"Label": "激活类型"
+					},
+					"ActivationTypesHint": "仅可使用所列激活类型的行动。留空则不限制。",
+					"ActivityIdentifier": {
+						"Hint": "仅使用带有此标识符的行动。留空则允许任意符合条件的行动。",
+						"Label": "行动标识符"
+					},
+					"ActivityIdentifierHint": "仅使用此标识符对应的行动。留空则允许任何符合条件的行动。",
+					"ConsumeResources": {
+						"Hint": "消耗所用行动会消耗的资源。",
+						"Label": "消耗资源"
+					},
+					"ConsumeResourcesHint": "消耗所执行行动配置的资源。",
+					"ConsumeUsage": "消耗使用次数",
+					"ConsumeUsageHint": "消耗所使用物品或行动自身的使用次数。",
+					"EquippedOnly": {
+						"Hint": "仅可使用已装备的物品。",
+						"Label": "仅限已装备物品"
+					},
+					"ExcludeActivityTypes": {
+						"Hint": "无法使用这些类型的行动。",
+						"Label": "排除的行动类型"
+					},
+					"ExcludeActivityTypesHint": "不能使用这些类型的行动。",
+					"IdentifiersHint": "此特性可以使用的物品。填写后忽略物品类型限制。",
+					"ItemTypesHint": "未指定物品标识符时，此特性可以使用的物品类型。",
+					"SelectActivity": "哪项行动？",
+					"SelectItem": "选择物品",
+					"Identifiers": {
+						"Hint": "此特性可使用的物品。设置后，物品类型将被忽略。"
+					},
+					"ItemTypes": {
+						"Hint": "未设置标识符时，此特性可使用的物品类型。"
+					},
+					"Name": "特殊物品使用",
+					"SpellSlot": {
+						"Hint": "当所用物品为有环阶的法术时，消耗一个法术位。",
+						"Label": "消耗法术位"
+					}
+				},
+				"SummonModifier": {
+					"Confirm": {
+						"Hint": "在修改召唤物前询问持有者。",
+						"Prompt": "要将 {document} 应用于 {summon} 吗？"
+					},
+					"CreatureTypesHint": "仅修改所列生物类型的召唤物。留空则不限制生物类型。",
+					"EffectHint": "从此物品中添加给召唤物的效果。",
+					"MagicalWeaponsHint": "召唤物造成伤害的物品算作魔法物品。",
+					"SourceIdentifiersHint": "仅修改使用所列标识符的物品创建的召唤物。留空则不限制。",
+					"CreatureTypes": {
+						"Hint": "仅修改这些生物类型的召唤物。留空则适用于任意生物类型。"
+					},
+					"Effect": {
+						"Hint": "从此物品添加至召唤物的效果。"
+					},
+					"HpPerHitDie": {
+						"Hint": "召唤物每有一个生命骰，便加入其生命值上限的生命值。",
+						"Label": "每生命骰生命值"
+					},
+					"Items": {
+						"Hint": "添加至召唤物的物品。",
+						"Label": "物品"
+					},
+					"MagicalWeapons": {
+						"Hint": "召唤物的天生武器获得魔法属性。"
+					},
+					"Name": "召唤物调整",
+					"OwnerFormulas": {
+						"Hint": "以该物品持有者为基准，结算所添加物品的治疗与伤害公式。",
+						"Label": "使用持有者公式"
+					},
+					"SourceIdentifiers": {
+						"Hint": "仅修改由带有这些标识符的物品创建的召唤物。留空则适用于任意召唤物。"
+					},
+					"SourceItemTypes": {
+						"Hint": "仅修改由这些类型的物品创建的召唤物。留空则适用于任意物品类型。",
+						"Label": "来源物品类型"
+					}
+				},
+				"TargetCreatureTypes": {
+					"AliveOnly": {
+						"Hint": "移除生命值为 0 的目标。",
+						"Label": "仅限活物目标"
+					},
+					"AliveOnlyHint": "移除生命值为 0 的目标。",
+					"ChooseTargets": {
+						"Hint": "对于区域行动，筛选后显示剩余目标的清单，并仅保留所选的目标。",
+						"Label": "选择目标"
+					},
+					"ChooseTargetsHint": "对于区域行动，筛选后显示剩余目标清单，仅保留用户勾选的目标。始终排除使用者自身。",
+					"ChooseTargetsSelect": "选择要影响的生物。",
+					"CreatureTypesHint": "仅保留这些生物类型的目标。留空以跳过生物类型检查。",
+					"ExcludeSummoner": {
+						"Hint": "当召唤生物使用此物品时，移除召唤者。",
+						"Label": "排除召唤者"
+					},
+					"ExcludeSummonerHint": "召唤物使用此物品时，将召唤者排除出目标。",
+					"MinIntelligence": {
+						"Hint": "移除智力值低于此值的目标。设为 0 则关闭检查。",
+						"Label": "最低智力"
+					},
+					"MinIntelligenceHint": "排除智力值低于此值的目标。设为 0 可禁用检查。",
+					"Invert": {
+						"Hint": "移除所选生物类型的目标，而非保留它们。",
+						"Label": "反转"
+					},
+					"InvertHint": "删除而不是保留选定生物类型的目标。",
+					"MaxSizeHint": "排除体型超过此值的目标。",
+					"MaxCR": {
+						"Hint": "移除挑战等级高于此值的目标。-1 则跳过检查。",
+						"Label": "最大 CR"
+					},
+					"MaxCRHint": "排除挑战等级超过此值的目标。设为 -1 可跳过检查。",
+					"CanSee": {
+						"Hint": "移除使用者看不见的目标。",
+						"Label": "可看见"
+					},
+					"CanSeeHint": "仅保留攻击者可见的目标。",
+					"ExcludeSelf": {
+						"Hint": "使用者会从目标中移除。",
+						"Label": "排除自身"
+					},
+					"ExcludeSelfHint": "使用者会从目标中移除。",
+					"LimitHint": "若筛选后的目标数量超过此上限，将显示剩余目标的清单。",
+					"CreatureTypes": {
+						"Hint": "仅保留这些生物类型的目标。留空则跳过生物类型检查。"
+					},
+					"Limit": {
+						"Hint": "保留的最大目标数量。可接受公式。筛选后若剩余目标更多，由使用者选择要保留的目标。",
+						"Label": "最大目标数"
+					},
+					"MaxSize": {
+						"Hint": "移除体型超过此值的目标。"
+					},
+					"Name": "目标生物类型",
+					"SelectTargets": "最多选择 {maxAmount} 个目标。",
+					"Unaffected": "未受影响的目标"
+				},
+				"Teleport": {
+					"CompanionMaxSize": {
+						"Hint": "仅体型不大于使用者的盟友可被选为同伴。",
+						"Label": "同伴不得大于使用者"
+					},
+					"CompanionRange": {
+						"Hint": "可被选为同伴的盟友与使用者之间的最大距离。",
+						"Label": "同伴射程"
+					},
+					"Companions": {
+						"Hint": "自身传送时，使用者可携带的同伴射程内的盟友数量。它们会保持相对使用者的位置，并从该行动的目标中移除。",
+						"Label": "同伴"
+					},
+					"CompanionsHint": "使用者可携带“同行者范围”内多少名盟友一同传送。同行者保留相对使用者的位置。",
+					"SelectCompanions": "选择与你一起传送的生物。",
+					"RangeFromRoll": {
+						"Hint": "以行动的实用掷骰总值作为最大传送距离。未进行掷骰时，则依次回退到射程、行动自身的射程。",
+						"Label": "射程取自实用掷骰"
+					},
+					"RangeFromRollHint": "使用行动的通用掷骰总值作为传送距离上限。未掷骰时，先使用“射程”设置，未设置则使用行动自身的射程。",
+					"RangeHint": "传送距离上限。留空则使用行动自身的射程。",
+					"RequireSight": {
+						"Hint": "仅允许使用者能看见的位置。无需视线的传送可关闭此项。",
+						"Label": "需要视线"
+					},
+					"RequireSightHint": "只允许用户可以看到的空间。",
+					"Targets": {
+						"Hint": "传送使用者、每个目标、每个豁免失败的目标，或将使用者传送至某个目标附近的位置。与目标交换会与第一个豁免失败的目标交换位置。",
+						"Label": "传送的生物"
+					},
+					"TargetsHint": "可传送使用者自身、各豁免失败目标，或将使用者传送至某个目标附近。距离从使用者测量；选择“目标附近”时，则从所选目标测量。",
+					"Self": "自身",
+					"FailedSaves": "豁免失败者",
+					"NearTarget": "目标附近",
+					"Swap": "与目标交换",
+					"ExcludeUser": {
+						"Hint": "自身传送时，将使用者从行动的目标中移除。用于以使用者离开的位置为中心的区域。",
+						"Label": "排除使用者"
+					},
+					"ExcludeUserHint": "传送自身时，将使用者排除出行动目标。适用于以使用者离开的位置为中心的区域效果。",
+					"SelectNear": "选择要传送至其附近的生物。",
+					"VisitedThisTurn": {
+						"Hint": "自身传送时，仅允许使用者本回合先前占据过的位置。",
+						"Label": "仅限本回合到过的位置"
+					},
+					"VisitedThisTurnHint": "自身传送时，仅允许使用者本回合先前占据过的位置。",
+					"NoVisited": "你本回合尚未占据其他任何位置。",
+					"Animation": {
+						"Hint": "传送期间播放。"
+					},
+					"CompanionPlacement": {
+						"Hint": "每名同伴在使用者新位置此距离内各有自己的目的地。设为 0 则保持其相对使用者的位置。",
+						"Label": "同伴安置射程"
+					},
+					"EachTarget": "每个目标",
+					"Name": "传送",
+					"Range": {
+						"Hint": "最大传送距离。@item.level 使用施放环阶，@scaling 使用法术的缩放值。留空则使用行动自身的射程。"
+					}
+				},
+				"UseOnEvent": {
+					"Empty": "全部耗尽",
+					"Events": {
+						"Hint": "在这些事件之后使用此行动。短休也会在长休之后触发。",
+						"Label": "事件"
+					},
+					"EventsHint": "在所列事件发生后使用此行动。“短休”也会在长休后触发。",
+					"LongRest": "长休",
+					"NotFull": "有次数已消耗",
+					"PoolCondition": {
+						"Hint": "仅当此行动所恢复使用次数的物品处于此状态时使用此行动。",
+						"Label": "恢复条件"
+					},
+					"PoolConditionHint": "仅在将要恢复使用次数的物品符合此条件时，使用此行动。",
+					"ShortRest": "短休",
+					"TurnStart": "回合开始",
+					"TurnEnd": "回合结束",
+					"ActivationTypes": {
+						"Hint": "仅限使用物品时。所用行动具有这些激活类型之一。",
+						"Label": "激活类型"
+					},
+					"ActivityIdentifiers": {
+						"Hint": "仅限使用物品时。所用行动具有这些标识符之一。",
+						"Label": "行动标识符"
+					},
+					"Bloodied": "浴血",
+					"CanSee": {
+						"Hint": "仅限附近生物回合结束时。持有者必须能看见该生物。",
+						"Label": "必须看见生物"
+					},
+					"Confirm": {
+						"Hint": "在使用行动前询问持有者。"
+					},
+					"ConsumedItems": {
+						"Hint": "仅限使用物品时。所用行动会消耗带有这些标识符之一的物品的使用次数。",
+						"Label": "消耗的物品"
+					},
+					"Damaged": "持有者受到伤害",
+					"Disposition": {
+						"Hint": "仅限附近生物回合结束时。哪些生物的回合结束会触发。"
+					},
+					"HpCondition": {
+						"Hint": "仅当持有者至少有 1 点生命值且处于浴血状态时使用此行动。",
+						"Label": "生命值条件"
+					},
+					"Identifiers": {
+						"Hint": "仅限使用物品时。持有者使用了带有这些标识符之一的物品。"
+					},
+					"Initiative": "先攻",
+					"ItemUsed": "使用物品",
+					"Name": "事件触发时使用",
+					"NearbyTurnEnd": "附近生物回合结束",
+					"OwnTurn": {
+						"Hint": "仅限使用物品时。战斗中仅在持有者自己的回合触发。",
+						"Label": "仅限自身回合"
+					},
+					"Range": {
+						"Hint": "仅限附近生物回合结束时。仅距持有者此距离（尺）内的生物会触发。"
+					},
+					"RequireReaction": {
+						"Hint": "仅限附近生物回合结束时。持有者的反应用尽后跳过。",
+						"Label": "需要反应"
+					},
+					"RequiredEffects": {
+						"Hint": "仅当持有者具有带有这些标识符之一的效果时触发。",
+						"Label": "必需效果"
+					},
+					"SameTargets": {
+						"Hint": "仅限使用物品时。对所用行动的目标使用此行动。",
+						"Label": "对相同目标使用"
+					},
+					"TargetGrappled": {
+						"Hint": "仅限回合事件。对持有者正在擒抱的生物使用此行动。没有此类生物时跳过。",
+						"Label": "以被擒抱生物为目标"
+					},
+					"WhileIncapacitated": {
+						"Hint": "持有者失能时，回合事件仍会触发。",
+						"Label": "失能时仍触发"
+					}
+				},
+				"ReflectOnHit": {
+					"NoActivity": "效果的来源物品上找不到反射行动。",
+					"RangeHint": "仅当攻击者处于此距离内时触发。 0 忽略距离。",
+					"RequireTempHP": {
+						"Hint": "仅当此效果的承受者具有临时生命值时触发。",
+						"Label": "需要临时生命值"
+					},
+					"RequireTempHPHint": "仅当该效果的持有者具有临时生命值时触发。",
+					"RollActivityHint": "以应用效果时的施法环阶，对攻击者执行效果来源物品的指定行动。",
+					"OncePerTurn": {
+						"Hint": "每个承受者每回合仅触发一次。战斗外则总是触发。",
+						"Label": "每回合一次"
+					},
+					"OncePerTurnHint": "每个持有者每回合仅触发一次。在战斗之外它总是会触发。",
+					"Animation": {
+						"Hint": "由承受者向攻击者播放。"
+					},
+					"Name": "命中反弹",
+					"Range": {
+						"Hint": "仅当攻击者处于此距离内时触发。设为 0 则忽略距离。"
+					},
+					"RollActivity": {
+						"Hint": "以效果施放时的环阶，对攻击者掷骰效果来源物品上的行动。"
+					}
+				},
+				"ProneOnFail": {
+					"SkipProne": {
+						"Hint": "已倒地或免疫倒地的目标会在豁免前被移除。若没有剩余目标，则取消使用。",
+						"Label": "跳过倒地目标"
+					},
+					"SkipProneHint": "已倒地或免疫倒地的目标不进行豁免。若没有剩余目标，则取消使用。",
+					"Name": "失败倒地"
+				},
+				"EndIfUnaffected": {
+					"Condition": {
+						"Hint": "掷骰结果满足此条件时，结束对此法术的专注。",
+						"Label": "结束条件"
+					},
+					"ConditionHint": "掷骰结果满足此条件时，结束对此法术的专注。",
+					"ConditionOptions": {
+						"failedSave": "没有豁免失败者",
+						"noTargets": "没有目标",
+						"noHits": "没有命中目标"
+					},
+					"ActivityHint": "仅检查此行动的使用结果。留空则检查全部行动。",
+					"Activity": {
+						"Hint": "仅检查此行动的使用结果。留空则检查全部行动。"
+					},
+					"Name": "未受影响时结束"
+				},
+				"MoveRegion": {
+					"SourceActivity": {
+						"Hint": "放置待移动区域的原始行动。",
+						"Label": "来源行动"
+					},
+					"SourceActivityHint": "放置待移动区域的原始行动。",
+					"MaxRange": {
+						"Hint": "区域中心相对原位置的最大移动距离。设为 0 则忽略距离。",
+						"Label": "移动距离上限"
+					},
+					"MaxRangeHint": "区域中心相对原位置的最大移动距离。设为 0 则忽略距离。",
+					"NoSourceActivity": "找不到用于移动区域的来源行动。",
+					"NoRegion": "找不到已放置的可移动区域。",
+					"TooFar": "该区域最多只能移动 {maxRange} 英尺。",
+					"Name": "移动区域"
+				},
+				"Wall": {
+					"PreviewSaves": "{count} 个目标进行豁免",
+					"PreviewInside": "区域内有 {count} 个目标",
+					"FreeDraw": {
+						"Hint": "将墙绘制为多段路径，而非一条直线。",
+						"Label": "自由绘制墙"
+					},
+					"FreeDrawHint": "将墙绘制为多段路径而不是一条直线。",
+					"MovementCost": "缓慢移动",
+					"HarmfulSide": "有害的一面",
+					"PreviewSide": "有害一侧有 {count} 个目标",
+					"PreviewPushed": "{count} 个目标被推开",
+					"Zone": "20 英尺内",
+					"FrigidAir": "寒冷的空气",
+					"Designate": "选择可以穿过并停留在墙边而不受伤害的生物。施法者始终可以安全通行。"
+				},
+				"Breathing": {
+					"Mode": {
+						"Hint": "在可以呼吸的地方，环境区域不会迫使生物屏息。",
+						"Label": "呼吸方式"
+					},
+					"ModeHint": "在可以呼吸的地方，环境区域不会迫使生物屏息。",
+					"None": "无需呼吸",
+					"Water": "水与空气",
+					"Name": "呼吸"
+				},
+				"Environment": {
+					"Always": "始终",
+					"BreathableAir": "可呼吸的空气",
+					"ColdDC": {
+						"Hint": "极寒豁免的 DC。",
+						"Label": "极寒：DC"
+					},
+					"ColdDCHint": "极寒豁免的 DC。",
+					"ColdIdentifiers": {
+						"Hint": "使生物在极寒豁免中自动成功的已装备物品或效果的标识符。",
+						"Label": "极寒豁免免除项"
+					},
+					"ColdIdentifiersHint": "使生物在极寒豁免中自动成功的已装备物品或效果的标识符。",
+					"Combat": "战斗",
+					"Environments": {
+						"Hint": "该区域具有的环境。其中的 Token 会获得对应的效果。",
+						"Label": "环境"
+					},
+					"Exhaustion": {
+						"Hint": "极寒或极热豁免失败时给予的力竭等级。",
+						"Label": "豁免失败时力竭"
+					},
+					"ExhaustionHint": "极寒或极热豁免失败时给予的力竭等级。",
+					"ExtremeCold": "极寒",
+					"ExtremeHeat": "极热",
+					"HeatArmorTypes": {
+						"Hint": "穿着这些类型护甲的生物在极热豁免中具有劣势。",
+						"Label": "极热：劣势护甲"
+					},
+					"HeatArmorTypesHint": "穿着这些类型护甲的生物在极热豁免中具有劣势。",
+					"HeatDC": {
+						"Hint": "首次极热豁免的 DC。",
+						"Label": "极热：首个 DC"
+					},
+					"HeatDCHint": "首次极热豁免的 DC。",
+					"HeatDCIncrease": {
+						"Hint": "首次之后的每次豁免都会将此值加到极热 DC 上。",
+						"Label": "极热：DC 增加"
+					},
+					"HeatDCIncreaseHint": "首次之后的每次豁免都会将此值加到极热 DC 上。",
+					"HeatDisadvantageIdentifiers": {
+						"Hint": "使生物在极热豁免中具有劣势的已装备物品或效果的标识符，例如厚重衣物。",
+						"Label": "极热豁免劣势"
+					},
+					"HeatDisadvantageIdentifiersHint": "使生物在极热豁免中具有劣势的已装备物品或效果的标识符，例如厚重衣物。",
+					"HeatIdentifiers": {
+						"Hint": "使生物在极热豁免中自动成功的已装备物品或效果的标识符。",
+						"Label": "极热豁免免除项"
+					},
+					"HeatIdentifiersHint": "使生物在极热豁免中自动成功的已装备物品或效果的标识符。",
+					"HighAltitude": "高海拔",
+					"NoAir": "无空气",
+					"SaveInterval": {
+						"Hint": "极寒或极热豁免之间间隔的世界时间秒数。一个战斗轮为 6 秒。",
+						"Label": "豁免间隔"
+					},
+					"SaveIntervalHint": "极寒或极热豁免之间间隔的世界时间秒数。一个战斗轮为 6 秒。",
+					"Timing": {
+						"Hint": "始终影响该区域内的 Token，还是仅在它们处于战斗中时影响。",
+						"Label": "触发时机"
+					},
+					"TimingHint": "该区域内的 Token 在何时受到影响。",
+					"Underwater": "水下",
+					"Name": "环境区域"
+				},
+				"StoredItem": {
+					"Missing": "未找到所储存的物品。",
+					"Name": "储存的物品"
 				},
 				"PackTactics": {
 					"Allies": "盟友",
-					"Grant": "授予优势",
+					"Grant": {
+						"Hint": "自身：持有者的攻击获得优势。盟友：其他生物对持有者附近目标的攻击获得优势。自身与盟友：两者皆可获得。",
+						"Label": "授予优势"
+					},
 					"GrantHint": "满足此特性的条件时，谁获得优势。",
-					"SelfAndAllies": "自身与盟友"
-				},
-				"TargetCreatureTypes": {
-					"CanSee": "可看见",
-					"CanSeeHint": "仅保留攻击者可见的目标。",
-					"ExcludeSelf": "排除自身",
-					"ExcludeSelfHint": "使用者会从目标中移除。",
-					"LimitHint": "若筛选后的目标数量超过此上限，将显示剩余目标的清单。"
-				},
-				"Teleport": {
-					"VisitedThisTurn": "仅限本回合到过的位置",
-					"VisitedThisTurnHint": "自身传送时，仅允许使用者本回合先前占据过的位置。",
-					"NoVisited": "你本回合尚未占据其他任何位置。"
+					"SelfAndAllies": "自身与盟友",
+					"Name": "集群战术",
+					"Range": {
+						"Hint": "授予优势的生物必须处于距目标此距离（尺）以内。"
+					},
+					"Self": "自身"
 				},
 				"Hide": {
-					"DCHint": "潜行检定必须达到的公式才能隐藏。留空则不设 DC。"
+					"DCHint": "潜行检定必须达到的公式才能隐藏。留空则不设 DC。",
+					"Animation": {
+						"Hint": "隐藏状态被创建与移除时播放的动画。"
+					},
+					"DC": {
+						"Hint": "隐藏检定总值必须达到的公式。留空则不设 DC。"
+					},
+					"Name": "隐藏"
 				},
 				"HeroicInspiration": {
-					"Affects": "接受者",
+					"Affects": {
+						"Hint": "将英雄激励给予行动的使用者或其目标。",
+						"Label": "接受者"
+					},
 					"AffectsHint": "将英雄激励给予行动的使用者或其目标。",
 					"Self": "自身",
-					"Targets": "目标"
+					"Targets": "目标",
+					"Name": "英雄激励"
 				},
 				"ProneOnHit": {
-					"MaxSizeHint": "体型超过此值的目标不会被击倒。"
+					"MaxSizeHint": "体型超过此值的目标不会被击倒。",
+					"MaxSize": {
+						"Hint": "体型超过此值的目标不会被击倒。"
+					},
+					"Name": "命中倒地"
 				},
 				"WeaponAnimation": {
 					"ActivityHint": "仅为该行动播放动画。留空则为全部行动播放。",
-					"Advanced": "进阶",
+					"Advanced": {
+						"Hint": "改为播放进阶动画。其选项会增加血液、屏幕震动和投掷攻击。",
+						"Label": "进阶"
+					},
 					"AdvancedHint": "改为播放进阶动画。其选项会增加血液、屏幕震动和投掷攻击。",
-					"AdvancedAnimation": "进阶动画"
+					"AdvancedAnimation": {
+						"Hint": "由攻击者向所有目标播放，并根据攻击射程在近战与远程之间切换。默认为进阶近战攻击。",
+						"Label": "进阶动画"
+					},
+					"Activity": {
+						"Hint": "仅为该行动播放动画。留空则为全部行动播放。"
+					},
+					"Animation": {
+						"Hint": "由攻击者向每个目标播放。默认的武器攻击会根据武器选择挥砍、投掷或射击，并在火器故障时播放烟雾。"
+					},
+					"Name": "武器动画"
 				},
 				"SpellAnimation": {
-					"TargetAnimation": "目标动画",
+					"TargetAnimation": {
+						"Hint": "由施法者向每个目标播放。它会接收伤害类型以及每个目标的命中、豁免与 0 生命值结果。",
+						"Label": "目标动画"
+					},
 					"TargetAnimationHint": "由施法者向各个目标播放。",
-					"AreaAnimation": "区域动画",
+					"AreaAnimation": {
+						"Hint": "在放置的区域内播放；若没有区域，则在施法者周围播放。它会接收伤害类型以及每个目标的结果。",
+						"Label": "区域动画"
+					},
 					"AreaAnimationHint": "在区域上播放；若没有区域，则在施法者周围播放。",
-					"AreaOnly": "仅限区域行动",
+					"AreaOnly": {
+						"Hint": "对没有区域的行动跳过区域动画。",
+						"Label": "仅限区域行动"
+					},
 					"AreaOnlyHint": "对没有区域的行动跳过区域动画。",
-					"IncludeSelf": "为自身实用行动播放动画"
+					"IncludeSelf": {
+						"Hint": "当实用行动以施法者为目标时，也为施法者播放目标动画。",
+						"Label": "为自身实用行动播放动画"
+					},
+					"Name": "法术动画"
 				},
 				"ModifyNextDamage": {
-					"Mode": "模式",
+					"Mode": {
+						"Hint": "使每颗伤害骰取满，或将每次伤害掷骰计算两次。",
+						"Label": "模式"
+					},
 					"Maximize": "最大化",
 					"Double": "翻倍",
-					"Consume": "使用后移除"
+					"Consume": {
+						"Hint": "效果修改一次伤害掷骰后即被删除。",
+						"Label": "使用后移除"
+					},
+					"ConsumeOn": {
+						"Hint": "设为攻击时，持有者下一次符合条件的攻击后（即使未命中）也会结束效果。",
+						"Label": "结束时机"
+					},
+					"ConsumeOnAttack": "攻击",
+					"ConsumeOnRoll": "伤害掷骰",
+					"Incoming": {
+						"Hint": "修改命中持有者的下一次符合条件的伤害掷骰，而不是持有者自身的伤害掷骰。",
+						"Label": "受到的伤害"
+					},
+					"ItemTypes": {
+						"Hint": "仅修改来自这些物品类型的伤害。留空则允许任意物品。"
+					},
+					"MaxSpellLevel": {
+						"Hint": "高于此环阶施放的法术不会被修改。"
+					},
+					"Name": "修改下次伤害",
+					"RequireHit": {
+						"Hint": "仅修改命中的攻击。",
+						"Label": "需要命中"
+					},
+					"RollActivity": {
+						"Hint": "效果改变伤害掷骰时，掷骰效果来源物品的此行动。"
+					},
+					"WeaponTypes": {
+						"Hint": "仅修改这些类型武器的掷骰。"
+					}
 				},
 				"RolledDuration": {
-					"Units": "持续时间单位"
+					"Units": {
+						"Hint": "掷骰持续时间的时间单位。",
+						"Label": "持续时间单位"
+					},
+					"Formula": {
+						"Hint": "为效果持续时间掷骰的公式。"
+					},
+					"Name": "掷骰持续时间"
 				},
 				"Firearm": {
-					"Misfire": "故障值",
-					"UnproficientPenalty": "无熟练时故障值增加",
+					"Misfire": {
+						"Hint": "天然攻击检定结果等于或低于此值时发生故障。设为 0 可关闭故障。",
+						"Label": "故障值"
+					},
+					"UnproficientPenalty": {
+						"Hint": "使用者对该火器不熟练时，加到故障值上。",
+						"Label": "无熟练时故障值增加"
+					},
 					"Damaged": "受损",
 					"Broken": "损坏",
 					"Unusable": "{item} 已{status}，无法攻击。",
@@ -4224,59 +5246,763 @@
 						"Magazine": "弹匣",
 						"Recoil": "后坐力",
 						"SpreadFire": "散射",
-						"TwinnedBarrel": "双联枪管"
-					}
-				},
-				"MultiSingleTarget": {
-					"CombineAttacksHint": "对每个目标仅进行一次攻击检定。攻击的第一项伤害按分配给该目标的攻击次数投掷相同数量的骰子。"
-				},
-				"AttackRider": {
-					"Automatic": "自动",
-					"AutomaticHint": "直接应用此选项，不弹出选择提示。",
-					"CriticalOnly": "仅限重击",
-					"CriticalOnlyHint": "仅在重击时提供此选项。",
-					"OwnsTag": "拥有标签",
-					"OwnsTagHint": "此加值只提供一次，带有此标签的选项将作为可选项。必须至少选择其中一项。",
-					"SingleTarget": "仅限单一目标",
-					"SingleTargetHint": "仅在攻击恰好命中一个目标时提供此选项。",
-					"WeaponTypesHint": "仅在使用所列类型之一的武器进行攻击时提供此选项。"
-				},
-				"ContestedCheck": {
-					"GrappledOnly": "仅限被擒抱的目标",
-					"GrappledOnlyHint": "移除使用者未擒抱的目标。若无剩余目标，则取消使用。"
-				},
-				"Grapple": {
-					"BonusHint": "未指定 DC 时，进行掷骰并加到擒抱者的运动检定中。"
-				},
-				"PreventDeath": {
-					"HealingTraits": "应用治疗抗性与免疫",
-					"HealingTraitsHint": "治疗免疫会使此特性无法生效；治疗抗性会使剩余生命值减半。",
-					"TargetHP": "剩余生命值",
-					"TargetHPHint": "生物剩余生命值的公式。留空则使其保留 1 点生命值。",
-					"UseActivity": "使用行动",
-					"UseActivityHint": "此特性触发时，以此行动代替物品进行掷骰。"
+						"TwinnedBarrel": "双联枪管",
+						"Burstfire": "连发",
+						"Spreadfire": "散射",
+						"Twinnedbarrel": "双联枪管"
+					},
+					"Name": "火器",
+					"NotDamaged": "{item} 未受损。"
 				},
 				"ReduceDamageTaken": {
-					"AlliesOnly": "仅限盟友",
+					"AlliesOnly": {
+						"Hint": "设置射程后，仅保护持有者的盟友。",
+						"Label": "仅限盟友"
+					},
 					"Any": "任意",
 					"Attack": "攻击",
-					"Confirm": "使用前询问",
+					"Confirm": {
+						"Hint": "在使用减伤前询问持有者。",
+						"Label": "使用前询问"
+					},
 					"Magical": "法术与魔法效果",
 					"RangeHint": "同时保护此距离内的其他生物。设为 0 则仅保护持有者。",
-					"RollActivity": "减伤行动",
+					"RollActivity": {
+						"Hint": "掷骰其中第一个能够支付其代价的行动。其掷骰总值会从伤害中扣除。",
+						"Label": "减伤行动"
+					},
 					"RollActivityHint": "特性触发时进行掷骰。其掷骰总值会从伤害中扣除，并消耗其资源。",
-					"SkipIncapacitated": "失能时不生效",
-					"Source": "伤害来源"
+					"SkipIncapacitated": {
+						"Hint": "持有者失能时不会触发。",
+						"Label": "失能时不生效"
+					},
+					"Source": {
+						"Hint": "可被减少的伤害种类。法术与魔法效果涵盖法术、魔法物品以及带有魔法效果或伤害的行动。",
+						"Label": "伤害来源"
+					},
+					"Name": "减少所受伤害",
+					"Range": {
+						"Hint": "同时保护此距离内的其他生物。设为 0 则仅保护持有者。"
+					},
+					"SeeSource": {
+						"Hint": "仅当持有者能看到造成伤害的生物时触发。",
+						"Label": "来源必须可见"
+					}
 				},
 				"SkillAbility": {
-					"UseItem": "使用物品",
-					"UseItemHint": "检定切换属性时使用该物品，以便此次切换在聊天中显示。"
+					"UseItem": {
+						"Hint": "检定切换属性时使用该物品，以便此次切换在聊天中显示。",
+						"Label": "使用物品"
+					},
+					"UseItemHint": "检定切换属性时使用该物品，以便此次切换在聊天中显示。",
+					"Abilities": {
+						"Hint": "使用所选技能之一进行检定时，可替代其常规属性的属性。"
+					},
+					"Name": "技能属性",
+					"Skills": {
+						"Hint": "其检定可以切换属性的技能。"
+					}
 				},
 				"FeatAbility": {
-					"AbilitiesHint": "该专长可供选择的属性。在专长的属性值提升中所选的属性将决定豁免 DC、攻击检定与施法。若没有已记录的选择，豁免 DC 保留原有公式，其余则采用所列属性中最高的那项。"
+					"AbilitiesHint": "该专长可供选择的属性。在专长的属性值提升中所选的属性将决定豁免 DC、攻击检定与施法。若没有已记录的选择，豁免 DC 保留原有公式，其余则采用所列属性中最高的那项。",
+					"Abilities": {
+						"Hint": "该专长可供选择的属性。在专长的属性值提升中所选的属性将决定豁免 DC、攻击检定与施法。若没有已记录的选择，豁免 DC 保留原有公式，其余则采用所列属性中最高的那项。"
+					},
+					"Name": "专长属性"
+				},
+				"ActionDismissal": {
+					"ActivityId": {
+						"Hint": "仅在使用此行动时删除该物品。留空则任何行动都会删除它。"
+					},
+					"Name": "行动后移除",
+					"Summon": {
+						"Hint": "解散拥有此物品的召唤物，而不是删除物品。",
+						"Label": "解散召唤物"
+					}
+				},
+				"AllyAttack": {
+					"Choose": "选择用于攻击的武器或戏法。",
+					"ChooseWeapon": "选择用于攻击的武器。"
+				},
+				"AttackBonus": {
+					"Name": "攻击加值"
+				},
+				"AttackDisadvantage": {
+					"Against": {
+						"Hint": "带有此效果的生物所进行的哪些攻击具有劣势。",
+						"Label": "劣势对象"
+					},
+					"Name": "攻击劣势",
+					"Others": "除来源外的任何人",
+					"Source": "来源"
+				},
+				"Banish": {
+					"Animation": {
+						"Hint": "在每个 Token 被隐藏前播放，并在其返回时再次播放。"
+					},
+					"Name": "放逐"
+				},
+				"CheckBonus": {
+					"Name": "检定加值"
+				},
+				"CheckModifier": {
+					"Name": "检定调整值"
+				},
+				"ConditionAutoSave": {
+					"Conditions": {
+						"Hint": "对抗施加所列任一状态之行动的豁免自动成功。"
+					},
+					"Display": {
+						"Hint": "触发时掷骰此物品。"
+					},
+					"Magical": {
+						"Hint": "仅对法术与魔法物品触发。"
+					},
+					"Name": "状态自动豁免"
+				},
+				"ConditionGainedChoiceRemoveCondition": {
+					"Name": "获得状态时移除状态选择"
+				},
+				"ContextAdvantage": {
+					"Check": {
+						"Hint": "其检定可获得此选项的属性。使用这些属性的技能与工具检定也可获得。"
+					},
+					"CheckAbilities": "检定属性",
+					"Label": {
+						"Hint": "掷骰选项上显示的名称。{name} 会替换为文档名称。留空则使用文档名称。",
+						"Label": "标签"
+					},
+					"Name": "情境优势",
+					"RollActivity": {
+						"Hint": "仅限物品。掷骰前询问，并使用此行动（支付其消耗）来获得优势。"
+					},
+					"Save": {
+						"Hint": "可获得此选项的豁免检定。"
+					},
+					"SaveAbilities": "豁免属性",
+					"Skill": {
+						"Hint": "其检定可获得此选项的技能。"
+					},
+					"Statuses": {
+						"Hint": "生物具有所列任一状态时，不提供此选项。"
+					},
+					"Tool": {
+						"Hint": "其检定可获得此选项的工具。"
+					}
+				},
+				"GrappleAttackAdvantage": {
+					"Name": "擒抱攻击优势"
+				},
+				"GrappleSizeBonus": {
+					"AppliesTo": {
+						"Both": "擒抱与推撞",
+						"Hint": "此加值应用于哪些体型检查。",
+						"Label": "应用对象",
+						"Shove": "推撞"
+					},
+					"Name": "擒抱体型加值",
+					"SizeBonus": {
+						"Hint": "检查可擒抱或推撞哪些生物时，加到角色体型上的级数。",
+						"Label": "体型加值"
+					}
+				},
+				"IgnoreCover": {
+					"Cover": {
+						"Hint": "攻击所忽略的最高掩护等级。"
+					},
+					"Name": "忽略掩护"
+				},
+				"ImmuneAutoSucceed": {
+					"Name": "免疫自动成功"
+				},
+				"InheritCastLevel": {
+					"Name": "继承施法环阶"
+				},
+				"LanguageChoice": {
+					"Count": {
+						"Hint": "每次使用可选择多少种语言的公式。",
+						"Label": "语言数量"
+					},
+					"Name": "语言选择",
+					"Replace": {
+						"Hint": "每次使用都会替换上一次使用所给予的语言。",
+						"Label": "替换先前选择"
+					},
+					"ReplaceLimit": {
+						"Hint": "一次使用最多可替换多少种先前给予的语言的公式。留空则不限制数量。",
+						"Label": "每次使用替换的语言数"
+					},
+					"Select": "选择你能说的语言。",
+					"TooMany": "你最多只能替换 {count} 种已有语言。"
+				},
+				"MoveTargets": {
+					"Fraction": {
+						"Hint": "每个目标可移动其步行速度的比例。0.5 即其速度的一半。",
+						"Label": "速度比例"
+					},
+					"Name": "移动目标"
+				},
+				"NegateDamageFromEffect": {
+					"Identifiers": {
+						"Hint": "带有符合所列任一标识符的效果的目标不会受到该物品的伤害。"
+					},
+					"Name": "抵消效果伤害"
+				},
+				"PullOnFail": {
+					"Name": "失败拉近"
+				},
+				"PullOnHit": {
+					"Name": "命中拉近"
+				},
+				"PushOnHit": {
+					"Name": "命中推开"
+				},
+				"RemoveRegion": {
+					"Name": "移除区域"
+				},
+				"RequireTools": {
+					"Equipped": {
+						"Hint": "工具必须已装备。关闭时，仅携带即可。",
+						"Label": "必须已装备"
+					},
+					"Missing": "{feature} 需要以下工具之一：{tools}。",
+					"Name": "需要工具",
+					"Tools": {
+						"Hint": "满足要求的工具。其中任意一件即可。"
+					}
+				},
+				"RerollCheckWithBonus": {
+					"Name": "带加值重掷属性检定"
+				},
+				"RerollSaveWithBonus": {
+					"Name": "带加值重掷豁免检定"
+				},
+				"RerollSkillWithBonus": {
+					"Name": "带加值重掷技能检定"
+				},
+				"RerollToolWithBonus": {
+					"Name": "带加值重掷工具检定"
+				},
+				"RollModifier": {
+					"Ability": {
+						"Hint": "仅修改使用这些属性的掷骰。留空则允许所有属性。"
+					},
+					"Skill": {
+						"Hint": "仅修改使用这些技能的检定。留空则允许所有技能。"
+					},
+					"Tool": {
+						"Hint": "仅修改使用这些工具的检定。留空则允许所有工具。"
+					}
+				},
+				"SaveBonus": {
+					"Name": "豁免加值"
+				},
+				"SaveModifier": {
+					"Name": "豁免调整值"
+				},
+				"SelfDamage": {
+					"Formula": {
+						"Hint": "使用此行动时使用者所受的伤害。该伤害无法以任何方式减少。"
+					},
+					"Name": "自身伤害"
+				},
+				"SkillBonus": {
+					"Name": "技能加值"
+				},
+				"SkillModifier": {
+					"Name": "技能调整值"
+				},
+				"SoundEffects": {
+					"Attack": {
+						"Hint": "掷骰攻击时播放的音效。",
+						"Label": "攻击音效"
+					},
+					"Crit": {
+						"Hint": "重击时播放的音效。",
+						"Label": "重击音效"
+					},
+					"Damage": {
+						"Hint": "掷骰伤害时播放的音效。",
+						"Label": "伤害音效"
+					},
+					"Hit": {
+						"Hint": "攻击命中时播放的音效。",
+						"Label": "命中音效"
+					},
+					"Miss": {
+						"Hint": "攻击失手时播放的音效。",
+						"Label": "失手音效"
+					},
+					"Name": "音效",
+					"Use": {
+						"Hint": "使用物品时播放的音效。",
+						"Label": "使用音效"
+					}
+				},
+				"SpellSlotRecovery": {
+					"Formula": {
+						"Hint": "可恢复的法术位总环阶。"
+					},
+					"MaxSlotLevel": {
+						"Hint": "可恢复的最高法术位环阶。"
+					},
+					"Name": "法术位恢复"
+				},
+				"ToolBonus": {
+					"Name": "工具加值"
+				},
+				"ToolModifier": {
+					"Name": "工具调整值"
+				},
+				"TouchDelivery": {
+					"InvalidSpell": "只有射程为触及的法术可以此方式传递。",
+					"Name": "触及传递",
+					"NextAttack": "下次攻击",
+					"NextSpell": "下次法术",
+					"NoSummon": "场景中没有可传递该法术的召唤物。",
+					"Range": {
+						"Hint": "施法者与传递法术的召唤物之间的最大距离（尺）。"
+					},
+					"ReactionUsed": "射程内的每个召唤物都已使用了反应。",
+					"SpecialDuration": {
+						"Hint": "传递在角色的下次攻击或下次法术之后结束。",
+						"Label": "结束于"
+					},
+					"SummonIdentifier": {
+						"Hint": "带有此标识符的召唤物可传递该法术。留空则使用由此物品创建的召唤物。",
+						"Label": "召唤物标识符"
+					},
+					"TooFar": "没有足够接近的召唤物可传递该法术。"
+				},
+				"TurnEndChoiceRemoveCondition": {
+					"Name": "回合结束时选择移除状态"
+				},
+				"TurnStartChoiceRemoveCondition": {
+					"Name": "回合开始时选择移除状态"
+				},
+				"UnhideActivities": {
+					"ActivityIds": {
+						"Hint": "效果存在期间取消隐藏的起源物品上的行动。"
+					},
+					"Favorite": {
+						"Hint": "同时将取消隐藏的行动加入收藏。"
+					},
+					"FavoriteActivities": "收藏的行动",
+					"Name": "取消隐藏行动"
+				},
+				"UniqueEffect": {
+					"Item": "本文档",
+					"Name": "唯一效果",
+					"Origin": "场景中的起源物品",
+					"Scope": {
+						"Hint": "此效果只能存在一份的范围。",
+						"Label": "唯一范围"
+					}
+				},
+				"UseOnDeath": {
+					"Confirm": {
+						"Hint": "在使用物品前询问持有者。"
+					},
+					"Name": "死亡时使用",
+					"Statuses": {
+						"Hint": "触发此物品的状态。",
+						"Label": "状态"
+					}
+				},
+				"WillingFail": {
+					"Name": "自愿失败",
+					"Prompt": "{target} 是否自愿在对抗 {item} 的豁免中失败？"
 				}
 			},
 			"Legacy": {
+				"Antagonize": {
+					"Victim": "选择它攻击的生物。",
+					"Weapon": "选择它攻击的武器。"
+				},
+				"AcidArrow": {
+					"HalfDamage": "未命中目标的伤害"
+				},
+				"AmuletOfTheLycanthrope": {
+					"SaveBonus": "兽化诅咒豁免 DC 加值"
+				},
+				"AnimateObjects": {
+					"SummonName": "活化物件",
+					"ExtraPerLevel": "每环额外物体数"
+				},
+				"ArcaneWard": {
+					"Protect": " 使用你的奥术守御保护{tokenName} 吗？",
+					"TempHP": "优先消耗临时生命值："
+				},
+				"AwakenedSpellbook": {
+					"ExtraDamageTypes": "额外伤害类型",
+					"OncePerTurn": "每回合一次",
+					"Select": "改变伤害类型？"
+				},
+				"Bladesong": {
+					"ArmorRestriction": "穿着中甲、重甲或持用盾牌时，无法使用剑歌。",
+					"EnforceArmorRestriction": "强制执行护甲限制"
+				},
+				"BoomingBlade": {
+					"WillingMove": " {actorName} 是自愿移动的吗？"
+				},
+				"ChaosBolt": {
+					"AlwaysBounce": "总是弹跳",
+					"Bounce": "混乱箭应该弹射给谁？",
+					"DamageTypesHint": "依次填写 d8 结果为 1 至 8 时对应的伤害类型，以逗号分隔。",
+					"DamageTypes": {
+						"Hint": "依次填写 d8 结果为 1 至 8 时对应的伤害类型，以逗号分隔。"
+					}
+				},
+				"ChronalShift": {
+					"UseRollTotal": "使用 {itemName}？ (结果总计: {rollTotal})",
+					"UseRollTotalBy": "将 {itemName} 用于 {name} 吗？ (结果总计: {rollTotal})"
+				},
+				"ControlUndead": {
+					"InvalidTarget": "无效目标"
+				},
+				"CreatePactWeapon": {
+					"Existing": "绑定现有武器",
+					"RangedWeapons": "精通契约武器选项",
+					"Select": "选择要创建的武器。",
+					"SelectWeapon": "选择与之建立联系的武器。",
+					"Summon": "创建新武器",
+					"Type": "你想如何创建你的契约武器？",
+					"Weapon": "契约武器"
+				},
+				"DangerSense": "此豁免来自于你可以看到的效果.",
+				"DedicatedWeapon": {
+					"Auto": "休息时自动掷骰",
+					"Choose": "选择武器。",
+					"Current": "当前值",
+					"NoValid": "没有可用的有效武器！",
+					"Proficiency": "需要熟练"
+				},
+				"DestroyUndead": "挑战等级上限",
+				"DivineSmite": {
+					"Ranged": "允许远程攻击使用至圣斩",
+					"Slot": "法术位",
+					"Unarmed": "允许徒手打击使用至圣斩"
+				},
+				"DrakeCompanion": {
+					"Bite": "啃咬",
+					"Dodge": "闪避",
+					"DraconicEssence": "龙族精粹",
+					"InfusedStrikes": "注能打击",
+					"ReactionRange": "反应范围",
+					"Resistance": "使用反应使龙兽获得对伤害的抗性？",
+					"ResistanceSelf": "使用反应使自己获得对伤害的抗性？",
+					"Select": "哪种龙兽形态？",
+					"Self": "是: 自身",
+					"Summon": "是: 龙兽伙伴"
+				},
+				"EldritchSmite": {
+					"Prone": "使目标倒地吗？"
+				},
+				"ExpertDivination": {
+					"MaxSlotLevel": "法术位环阶上限",
+					"Select": "你想要恢复哪个环阶的法术位？",
+					"SlotRegained": "法术位（环阶 {slotLevel}）已恢复！"
+				},
+				"FeyPresence": {
+					"Select": "选择要施加的状态。"
+				},
+				"FindSteed": {
+					"Ask": "每次询问",
+					"Choose": "选择坐骑形态。",
+					"CreatureType": {
+						"Label": "坐骑生物类型",
+						"Hint": "始终召唤该生物类型而不是提示。"
+					},
+					"CreatureTypeHint": "始终召唤该生物类型而不是提示。",
+					"Folder": {
+						"Label": "坐骑角色文件夹",
+						"Hint": "留空则从 SRD 坐骑中选择。"
+					},
+					"FolderHint": "留空以从 SRD 战马中进行选择。",
+					"Language": "选择坐骑能理解的语言。",
+					"NoActors": "在{folder}文件夹中没有找到角色。",
+					"Target": "是否同时以你的坐骑为目标？",
+					"Type": "为您的马匹选择一种生物类型。"
+				},
+				"FocusedAim": "资源物品标识符",
+				"FormOfDread": {
+					"Use": "使目标恐慌吗？"
+				},
+				"FormOfTheBeast": {
+					"Keen": "追踪或跟踪猎物",
+					"Choose": "选择一种兽形。",
+					"Bite": "啃咬",
+					"Claws": "爪击",
+					"Tail": "尾击"
+				},
+				"GraspOfHadar": {
+					"Select": "选择一个生物，用 {item} 将其拉近。"
+				},
+				"GravityWell": {
+					"AllowAllTargets": "允许所有目标",
+					"Move": "用{item}移动{token}？",
+					"Select": "选择一个生物，用 {item} 将其移动 {distance} 英尺。"
+				},
+				"GrimHarvest": {
+					"ExcludedCreatureTypes": "排除的生物类型",
+					"HealingMultiplier": "治疗倍数",
+					"NecromancyMultiplier": "死灵系法术治疗倍数"
+				},
+				"HarkonsBite": {
+					"HybridAvatarImg": "混合形态立绘",
+					"HybridTokenImg": "混合形态 Token 图像",
+					"Keen": "敏锐的听觉和嗅觉",
+					"WolfAvatarImg": "狼形态肖像图像",
+					"WolfTokenImg": "狼形态Token图："
+				},
+				"HarnessDivinePower": {
+					"NoMissing": "你没有可以恢复的已消耗法术位！",
+					"Prompt": "选择要恢复的 {maxAmount} 个法术位。"
+				},
+				"HexbladesCurse": {
+					"CriticalThreshold": "重击阈值",
+					"Transfer": "把你的诅咒转移到另一个生物身上？",
+					"TransferRange": "诅咒大师距离"
+				},
+				"HexWarrior": {
+					"NoWeapons": "您没有符合条件的装备武器。",
+					"SelectWeapon": "选择与之建立联系的武器。"
+				},
+				"HolyNimbus": {
+					"Save": "至圣光轮"
+				},
+				"HoundOfIllOmen": {
+					"Disadvantage": "凶兆猎犬：劣势"
+				},
+				"HuntersMark": {
+					"Marked": "猎人印记: 已标记",
+					"MovePrompt": "将标记移至新目标？",
+					"MoveSelect": "您想标记哪个目标？",
+					"Multiple": "你想要取消标记哪个目标？",
+					"NoTargets": "范围内没有有效目标！"
+				},
+				"InfuseItem": {
+					"ArcanePropulsionGauntlet": "奥能动力甲手套",
+					"BootsOfTheWindingPath": "蜿蜒小径之靴",
+					"ChannelMagic": "魔法传导",
+					"ChooseItem": "选择目标物品：",
+					"ExtraBonus": "给予 +2 加值",
+					"ForceStrike": "力场打击",
+					"HelmAwareness": "警觉之盔",
+					"HomunculusNotActive": "使用炼金人造人的特性前，请先放置其 Token。",
+					"HomunculusHeart": "炼金人造人之心",
+					"HomunculusServant": "炼金人造人",
+					"InvalidSpell": "只有射程为接触的法术才能通过炼金人造人施放。",
+					"NoArmor": "目标没有有效的非魔法护甲！",
+					"NoFoci": "目标没有有效的非魔法棒、法杖或魔杖！",
+					"NoShield": "目标没有符合条件的非魔法盾牌！",
+					"NotProne": "你没有需要移除的倒地状态！",
+					"NoWeapon": "目标没有有效的非魔法武器！",
+					"PlanName": "注法",
+					"ReactionUsed": "你的炼金人造人已用过反应。",
+					"Resistance": "抗性类型",
+					"SpellRing": "法力恢复戒指",
+					"TooFar": "你的炼金人造人超出了魔法传导的距离。"
+				},
+				"InsightfulManipulator": {
+					"ChaScore": "魅力值",
+					"Equal": "{ability} 与你相等",
+					"EqualLevel": "职业等级相等",
+					"Higher": "{ability} 高于你",
+					"HigherLevel": "等级高于你",
+					"IntScore": "智力值",
+					"Levels": "职业等级",
+					"Lower": "{ability} 低于你",
+					"LowerLevel": "等级低于你",
+					"NoLevel": "无职业等级",
+					"Select": "选择要了解的信息：",
+					"WisScore": "感知值"
+				},
+				"InspiringSmite": {
+					"Offer": "使用 {item} 授予临时生命值？",
+					"Select": "在 30 英尺内的盟友之间分配 {total} 临时生命值。"
+				},
+				"InvestmentOfTheChainMaster": {
+					"Movement": "为你的魔宠选择一种移动类型。",
+					"Speed": "授予移动速度"
+				},
+				"ManifestMind": {
+					"Far": "{actorName} 的神识显现距离过远。是否移除？",
+					"Invalid": "无效的动作类型!",
+					"SummonName": "神识显现"
+				},
+				"Metamagic": {
+					"CarefulWhich": "哪些目标自动成功豁免？ (最多 {max})",
+					"Empowered": "消耗 {cost} 点术法点重掷伤害骰吗？（最多 {max} 个）",
+					"HeightenedWhich": "哪个目标获得劣势？",
+					"NoValid": "没有可施放的法术!",
+					"Rerolled": "重掷 {dice}",
+					"TransmutedFirst": "你想替换为哪种伤害类型？",
+					"TransmutedSecond": "你想使用哪种伤害类型？",
+					"TwinnedUpcast": "术法点不足以将此法术孪生施法!",
+					"TwinnedUpcastTargets": "此法术无法孪生施法!",
+					"TwinnedWhich": "消耗等同于法术环阶的术法点（至少 1 点），选择要施放的法术：",
+					"Which": "消耗 {cost} 点术法点{plural}，选择要施放的法术："
+				},
+				"NaturalAttunement": {
+					"Arctic": "极地法术",
+					"ChosenTerrain": "已选地形",
+					"Coast": "海岸法术",
+					"Desert": "沙漠法术",
+					"Forest": "森林法术",
+					"Grassland": "草原法术",
+					"Mountain": "山地法术",
+					"NoSpells": "未发现 {terrain} 的法术。检查该特性配置中的法术列表以及您已启用的法术合集。",
+					"PromptOnLongRest": "长休后提示重新同调",
+					"SelectTerrain": "是否与附近地脉同调？同时只能同调一条地脉。",
+					"Spells": "法术",
+					"Swamp": "沼泽法术"
+				},
+				"Overchannel": {
+					"Damage": "使用 {itemName} 并承受 {damageFormula} 的伤害吗？"
+				},
+				"PsionicSorcery": {
+					"NoSpells": "没有可用术法点足够施放的灵能法术！",
+					"Select": "选择要施放的法术："
+				},
+				"PsionicSpells": {
+					"Chosen": "灵能法术：{spells}",
+					"NoSpells": "没有法术可供选择！",
+					"Select": "选择哪些是你的灵能法术："
+				},
+				"Rage": {
+					"EndEarly": "{actorName} 自上次回合以来没有攻击敌人或受到伤害。要移除狂暴吗？"
+				},
+				"RelentlessHex": {
+					"Identifiers": "诅咒效果标识符",
+					"NoTargets": "范围内没有被诅咒的生物！",
+					"Select": "要传送至哪个被诅咒生物身边？"
+				},
+				"RevelationInFlesh": {
+					"NotEnough": "没有足够的术法点!",
+					"Select": "选择要获得哪些增益："
+				},
+				"RightToolForTheJob": "选择一个工具来创建：",
+				"SacredWeapon": {
+					"Select": "选择要注入魔法的武器。"
+				},
+				"SculptSpells": {
+					"Select": "哪些目标可以自动豁免成功且不受伤害？ (最大: {max})"
+				},
+				"ShockingGrasp": {
+					"MetalArmor": {
+						"Label": "金属铠甲",
+						"Hint": "视为金属护甲的基础护甲类型。对穿着其中任一护甲的目标发动此攻击时具有优势。"
+					},
+					"MetalArmorHint": "视为金属护甲的基础护甲类型。对穿着其中任一护甲的目标进行此攻击时具有优势。"
+				},
+				"SongOfDefense": {
+					"ReductionPerLevel": "每法术位环阶的伤害减免",
+					"Select": "用自己的反应来消耗一个法术位，以使你受到的伤害减少？"
+				},
+				"SoulOfArtifice": "选择要销毁的物品：",
+				"SummonFey": {
+					"FeyStep": "妖精步",
+					"Fuming": "愤怒",
+					"Mirthful": "欢欣",
+					"Shortsword": "短剑",
+					"Tricksy": "诡诈"
+				},
+				"ThrumOfTheLand": {
+					"AttackBonus": "攻击检定加值",
+					"Concentration": "专注豁免具有优势，持续时间加倍",
+					"DC": "法术豁免 DC +{bonus}",
+					"DCBonus": "法术豁免 DC 加值",
+					"Select": "是否将 {itemName} 的增益应用于 {spellName}？（已同调地脉：{terrain}）",
+					"SelectASpell": "选择一个法术：",
+					"Unattuned": "未同调",
+					"Attack": "+{bonus} 攻击检定"
+				},
+				"WailsFromTheGrave": {
+					"MustSpend": "{feature} 的使用次数已耗尽。你必须消耗 {name} 来激活它。",
+					"Select": "为 {item} 选择目标 30 英尺内的第二个生物。",
+					"Spend": "是否消耗 {name} 来使用 {feature} 而不消耗使用次数？"
+				},
+				"FlockOfFamiliars": {
+					"Type": "为你的魔宠选择一种生物类型。",
+					"CreatureTypeHint": "始终召唤此生物类型，不再询问。未指定时，若已有由获得魔宠召唤的魔宠，则沿用其生物类型。",
+					"BaseSummons": {
+						"Label": "基础魔宠数量",
+						"Hint": "使用 2 环法术位召唤的魔宠数量。每比 2 环高一环增加一个；若已拥有通过获得魔宠召唤的魔宠，则减少一个。"
+					},
+					"BaseSummonsHint": "使用 2 环法术位召唤的魔宠数量。每比 2 环高一环增加一个；若已拥有通过获得魔宠召唤的魔宠，则减少一个。",
+					"CreatureType": {
+						"Hint": "始终召唤此生物类型，不再询问。未指定时，若已有由获得魔宠召唤的魔宠，则沿用其生物类型。"
+					}
+				},
+				"HealingSpirit": {
+					"Apply": "使用治愈之魂治疗 {name} 吗？（剩余 {uses} 次）"
+				},
+				"MaximiliansEarthenGrasp": {
+					"Grasping": "大地之握：抓握中",
+					"OutOfReach": "土手只能抓住其所能触及的生物。",
+					"NoTarget": "土手当前未束缚任何生物。"
+				},
+				"ShadowBlade": {
+					"Sword": "幽影剑"
+				},
+				"WitherAndBloom": {
+					"SelectTarget": "谁可以掷骰未使用的生命骰？",
+					"SelectHitDie": "选择掷骰多少个生命骰。",
+					"HitDiceOffset": {
+						"Label": "生命骰数量修正",
+						"Hint": "与法术环阶相加，得出可消耗的生命骰数量上限。"
+					},
+					"HitDiceOffsetHint": "与法术环阶相加，得出可消耗的生命骰数量上限。"
+				},
+				"DancingSword": {
+					"TooFar": "该武器在攻击前只能飞行 30 英尺。"
+				},
+				"ManifestEcho": {
+					"Echo": "{name} 的回音",
+					"Far": "{actorName} 的回音距离超过 30 英尺。是否将其摧毁？",
+					"NoWeapons": "没有可供攻击的装备武器。",
+					"RangeOverride": "从回音处攻击",
+					"Weapon": "选择武器。",
+					"Which": "选择一个回音。",
+					"Martyr": "{name} 正受到攻击。使用 {item} 让你的回音挡在前面？"
+				},
+				"SpiritTotem": {
+					"Detect": "{name}：用于发现生物的属性检定",
+					"HawkAttack": "使用反应，使 {name} 的本次攻击具有优势吗？"
+				},
+				"WildSurge": {
+					"BoltOfLight": "光箭",
+					"FlowersAndVines": "花朵与藤蔓",
+					"IntangibleSpirit": "不定形精魂",
+					"MagicInfusion": "魔力注入",
+					"ProtectiveLights": "防护光芒",
+					"Retribution": "反击",
+					"Select": "选择狂野魔法浪涌效果。",
+					"SelectWeapon": "选择要注入的武器。",
+					"ShadowyTendrils": "阴暗卷须",
+					"Target": "选择能量弹的目标。",
+					"Teleport": "传送"
+				},
+				"SummonWildfireSpirit": {
+					"FieryTeleportation": "烈焰传送",
+					"FlameSeed": "火种"
+				},
+				"SpiritOfDeath": {
+					"HauntCreature": "作祟生物",
+					"ReapingScythe": "收割之镰",
+					"IncorporealMovement": "虚体移动",
+					"InvalidTarget": "灵魄只能攻击其作祟的生物。"
+				},
+				"BigbysHand": {
+					"ClenchedFist": "金刚拳",
+					"ForcefulHand": "飞击掌",
+					"GraspingHand": "擒拿掌",
+					"InterposingHand": "护身掌",
+					"Big": "目标体型过大，无法抓住。",
+					"NoGrapple": "巨手当前未擒抱任何生物。",
+					"HalfCover": "半身掩护（毕格比之手）"
+				},
 				"AspectBeastBear": "这次检定是用于推、拉、举或破坏吗？",
 				"BladeFlourish": {
 					"Label": "剑舞",
@@ -4288,12 +6014,6 @@
 				"ElementalCleaver": {
 					"Damage": "元素战刃伤害加值",
 					"NoActive": "你没有生效中的元素战刃！"
-				},
-				"FormOfTheBeast": {
-					"Choose": "选择一种兽形。",
-					"Bite": "啃咬",
-					"Claws": "爪击",
-					"Tail": "尾击"
 				},
 				"Frenzy": "使用近战武器进行一次附赠动作攻击？",
 				"GiantsHavoc": {
@@ -4418,9 +6138,6 @@
 					"Protect": "使用你的反应和 {item} 代替 {name} 承受伤害？",
 					"MaxBonus": "最大 AC 加值"
 				},
-				"ThrumOfTheLand": {
-					"Attack": "+{bonus} 攻击检定"
-				},
 				"AberrantDragonmark": {
 					"SelectHitDie": "消耗一个生命骰以强化你的龙纹吗？"
 				},
@@ -4436,7 +6153,10 @@
 					"ExtraDice": "额外武器骰",
 					"Target": "选择要攻击的生物。",
 					"TriggerIdentifiersHint": "在你免于一死后提供此反应攻击的特性。",
-					"Weapon": "选择用于攻击的武器。"
+					"Weapon": "选择用于攻击的武器。",
+					"TriggerIdentifiers": {
+						"Hint": "在你免于一死后提供此反应攻击的特性。"
+					}
 				},
 				"SpellBreaker": {
 					"Prompt": "选择一名盟友，以及要在其身上结束的法术效果。",
@@ -4451,9 +6171,400 @@
 					"Self": "你",
 					"SweepingSelect": "选择此次攻击同时命中的生物。",
 					"Weapon": "选择用于攻击的武器。"
+				},
+				"WayOfShadow": {
+					"LightCheck": "检查光照等级"
+				},
+				"ExtractAspects": {
+					"Strike": "{name} 未击中你。使用你的反应对其发动一次徒手打击？"
+				},
+				"ArtisansBlessing": {
+					"CostHint": "限制所创造物品的价值，以金币计。",
+					"Note": "已在 {actor} 上创建 <b>{item}</b>。",
+					"Prompt": "选择要锻造的物品。"
+				},
+				"AspectOfTheWyrm": {
+					"Resistance": "选择光环抗性的伤害类型。"
+				},
+				"BalefulInterdict": {
+					"AlreadyPlaced": "你本回合已放置过缄印。",
+					"Boons": "禁令恩惠",
+					"BoonsPrompt": "要激活一项禁令恩惠吗？",
+					"BurnPrompt": "焚灭 {target} 身上的缄印？",
+					"DamageType": "选择被焚灭缄印的伤害类型。",
+					"NoSource": "目标射程内没有带有你缄印的死亡生物。",
+					"PlacePrompt": "在 {target} 身上放置缄印？",
+					"Seals": "缄印",
+					"SelectSource": "从哪名生物身上移走缄印？"
+				},
+				"BalmOfPeace": "你来自和平抚慰的额外移动已用完。要结束此效果吗？",
+				"BlessingOfTheForge": {
+					"NoItems": "你和你的盟友没有携带可用于 {feature} 的有效物品！",
+					"NonmagicalOnly": "仅限非魔法",
+					"Prompt": "选择一件物品以赋予 {feature}。"
+				},
+				"BloodPrice": {
+					"Prompt": "使用 {itemName}？（掷骰总值：{rollTotal}）",
+					"Retaliate": "选择一名承受生命骰伤害的敌人。"
+				},
+				"CauterizingFlames": {
+					"Damage": "伤害",
+					"Heal": "治疗",
+					"None": "不做任何事",
+					"Prompt": "{name} 进入了幽魂烈焰。要使用你的反应吗？",
+					"ExcludedSizes": "排除的体型"
+				},
+				"CombatMasteryLies": {
+					"Select": "选择使用魅力的近战武器类型。"
+				},
+				"DampenElements": "对 {target} 受到的 {type} 伤害使用 {feature}？",
+				"DispatersSupremacy": {
+					"CriticalRange": "暴击范围提升"
+				},
+				"EyesOfTheGate": {
+					"Break": "{name}：断开联结",
+					"NoBond": "你未与任何生物的意识建立联结。",
+					"OutOfRange": "目标必须位于被联结生物的缄印射程内，且该生物必须能看见它。",
+					"TooFar": "被联结的生物必须在 300 尺以内。"
+				},
+				"EldritchCannon": {
+					"CommandRange": "命令射程",
+					"Flamethrower": "魔能炮台：投火机",
+					"ForceBallista": "魔能炮台：力场弩炮",
+					"Limit": "你已拥有 {max} 台魔能炮台。",
+					"Protector": "魔能炮台：防御者",
+					"Second": "以同一动作创建你的第二台炮台？",
+					"TooFar": "你必须位于炮台 {distance} 尺范围内。"
+				},
+				"ElementalWildShape": {
+					"AirName": "气元素名称",
+					"EarthName": "土元素名称",
+					"FireName": "火元素名称",
+					"WaterName": "水元素名称"
+				},
+				"ExperimentalElixir": {
+					"Administer": "灵药只能喂给失能生物。",
+					"Boldness": "实验性灵药：气魄",
+					"Choose": "选择灵药的效果。",
+					"ChooseType": "选择灵药类型",
+					"Count": "每次长休的灵药数量",
+					"Flight": "实验性灵药：飞行",
+					"Healing": "实验性灵药：治疗",
+					"Resilience": "实验性灵药：韧性",
+					"Swiftness": "实验性灵药：疾速",
+					"Transformation": "实验性灵药：变形"
+				},
+				"BlessingHearth": "选择你想要重掷的任意生命骰。<br><b>公式：</b> <code>{formula}</code>",
+				"InfernalConduit": {
+					"ExhaustionLevel": "力竭等级",
+					"Self": "你必须触及另一名生物。"
+				},
+				"InterdictBoon": {
+					"BonusActionOnly": "仅限附赠动作放置",
+					"Burned": "已焚灭的缄印",
+					"Choose": "你选择的生物",
+					"DamageFromBurn": "造成焚灭缄印的伤害",
+					"Hit": "武器命中被施加缄印的生物",
+					"NearTarget": "目标 5 尺内的敌人",
+					"Placed": "已放置缄印",
+					"RelativeSize": "体型大于你的生物",
+					"Self": "自身",
+					"Target": "被施加缄印的生物",
+					"Targets": "目标",
+					"Trigger": "触发"
+				},
+				"IronGaol": {
+					"Native": "{target} 是地狱的原生生物吗？"
+				},
+				"LastWord": {
+					"No": "否",
+					"Prompt": "使用 {itemName}？",
+					"Use": "消耗 {count}"
+				},
+				"MagnificentFeast": {
+					"Meals": "餐点图标",
+					"Name": "宏伟盛宴",
+					"Prompt": "最多分发 {maxAmount} 份餐点。"
+				},
+				"ProtectiveBond": {
+					"BloodiedHint": "仅对浴血目标询问。",
+					"PercentHint": "当伤害总值超过目标最大生命值的一定百分比时询问。",
+					"Prompt": "是否使用保护联结？（伤害总值：{damage}）",
+					"Request": "对 {target} 使用保护联结？（伤害总值：{damage}）"
+				},
+				"CloudRune": {
+					"Reaction": "{name} 被命中。使用 {item} 将攻击转向另一名生物？"
+				},
+				"KnowYourEnemy": {
+					"Select": "选择两项要比较的特征。",
+					"Str": "力量值",
+					"Dex": "敏捷值",
+					"Con": "体质值",
+					"Ac": "护甲等级",
+					"Hp": "当前生命值",
+					"Levels": "职业等级总数",
+					"Fighter": "战士等级",
+					"Superior": "更强",
+					"Equal": "相同",
+					"Inferior": "更弱"
+				},
+				"RunicShield": {
+					"Use": "{name} 被命中。使用 {item} 迫使攻击者重掷？"
+				},
+				"StormRune": {
+					"AdvDis": "{tokenName} 正在进行：{actionType}。要给予优势还是劣势？"
+				},
+				"TrickShots": {
+					"NoFirearm": "你没有装备的火器。",
+					"SelectFirearm": "选择一把火器。"
+				},
+				"AcheronsChain": {
+					"Choose": "将 {target} 拉近 10 尺，还是擒抱它？",
+					"Grapple": "擒抱",
+					"Pull": "拉近"
+				},
+				"Devastator": {
+					"Allies": "选择可以使用其反应进行攻击的盟友。"
+				},
+				"TelekineticSeal": {
+					"NoSeal": "你没有可放置的缄印了。"
+				},
+				"BloodCurses": {
+					"Amplified": "已增幅",
+					"Amplify": "增幅此血咒？",
+					"FallenPuppet": "选择要操纵的生物。",
+					"InvalidTarget": "{feature} 无法以该生物为目标。",
+					"Normal": "普通",
+					"SelectTarget": "选择它攻击的生物。",
+					"SelectWeapon": "选择它攻击所用的武器。"
+				},
+				"BloodHunter": {
+					"GrimPsychometry": "回想所触碰物件或此地点的不祥历史",
+					"HeightenedSenses": "依靠听觉或嗅觉",
+					"HuntersBane": "追踪妖精、邪魔或亡灵，或回想有关它们的信息"
+				},
+				"BloodMaledict": {
+					"Ability": {
+						"Hint": "用于血魔法调整值的属性。"
+					}
+				},
+				"CrimsonRite": {
+					"NotHolding": "猩红仪式只能在你手持的武器上激活。"
+				},
+				"Mutagens": {
+					"ExaltEnd": "选择要结束的诱变剂。",
+					"ExaltStart": "选择替代它的诱变剂。",
+					"NoMutagen": "{feature} 没有可影响的已激活诱变剂。",
+					"Sunlight": "攻击者或目标是否处于阳光直射下？",
+					"SunlightCheck": "夜眼：处于阳光直射下",
+					"Suppress": "选择要忽略的副作用。"
+				},
+				"FaithfulSummons": {
+					"SpellSummon": "视为由法术召唤"
+				},
+				"CombatWildShape": {
+					"NotTransformed": "你只能在荒野变形期间使用此能力。"
 				}
 			},
 			"Modern": {
+				"AuraOfVitality": {
+					"Select": "选择光环中的生物进行治疗。"
+				},
+				"AgonizingBlast": {
+					"Select": "选择此魔能祈唤适用的戏法。"
+				},
+				"ArcaneRecovery": {
+					"Context": "你总共可以恢复 {totalSlots} 环的法术位。",
+					"Slot": "第 {slot} 环法术位"
+				},
+				"Archdruid": {
+					"NoSpellSlots": "你没有消耗的法术位可以恢复！"
+				},
+				"BrutalStrike": {
+					"Choice": "可选数量",
+					"Use": "牺牲优势来使用{item}？"
+				},
+				"ChromaticOrb": {
+					"BaseMaxJumps": "基础跳跃次数上限",
+					"Bounce": "法术应该弹向谁？",
+					"TargetDamageSelection": "为每个目标选择伤害类型"
+				},
+				"DeflectAttacks": "拨挡攻击？",
+				"ExtremeResilience": {
+					"Select": "选择要恢复一次使用次数的特性。"
+				},
+				"FelineForm": {
+					"Actor": "猫科动物角色名称",
+					"Equipment": "选择要以新形态继续穿着的装备。",
+					"NoActor": "世界上或SRD中均未发现名为{name}的角色。"
+				},
+				"FontOfInspiration": {
+					"NoSlots": "你没有剩余法术位！",
+					"Prompt": "选择要消耗的法术位。"
+				},
+				"GreaterDivineIntervention": {
+					"RestFormula": "休息恢复公式"
+				},
+				"Guidance": {
+					"Modes": {
+						"auto": "自动",
+						"never": "从不",
+						"prompt": "提示"
+					}
+				},
+				"HeightenedFocus": {
+					"Prompt": "携带一名盟友？",
+					"PromptNoAnimation": "携带一名盟友同行吗？<br>请选择目标，移动你的 Token，然后提交此提示。"
+				},
+				"HuntersMark": {
+					"Marked": "猎人印记: 已标记",
+					"MovePrompt": "将标记移至新目标？",
+					"MoveSelect": "您想标记哪个目标？",
+					"Multiple": "你想要取消标记哪个目标？",
+					"NoTargets": "范围内没有有效目标！"
+				},
+				"ImprovedPotentSpellcasting": "选择一个盟友以给予临时生命值：",
+				"MagicItemTinker": {
+					"ChargePrompt": "选择要消耗的法术位，以及要充能的物品：",
+					"DeletePrompt": "删除{item}以授予{spellslot}？",
+					"DrainCommon": "汲取普通物品",
+					"DrainPrompt": "选择要汲取能量的物品以获取一个法术位：",
+					"DrainRare": "汲取稀有物品",
+					"DrainUncommon": "汲取非普通物品",
+					"DrainVeryRare": "汲取极稀有物品",
+					"NoItems": "没有可用的有效物品！",
+					"NoSpell": "无增益",
+					"TransmutePrompt": "选择要转化为其他魔法物品的物品："
+				},
+				"MemorizeSpell": {
+					"Prepare": "选择要准备的法术：",
+					"Unprepare": "选择要取消准备的法术："
+				},
+				"MistyWanderer": {
+					"TeleportAlly": "传送一位自愿盟友？"
+				},
+				"PactOfTheBlade": {
+					"Conjure": "选择要创建的武器。",
+					"Name": "契约武器",
+					"ReplaceDamage": "改变这次攻击的伤害类型？",
+					"SelectBond": "选择与之建立联系的武器。"
+				},
+				"PactOfTheChain": {
+					"Attack": "选择你的魔宠要进行的攻击。"
+				},
+				"PowerNap": {
+					"Select": "选择要恢复的生命骰。"
+				},
+				"PsychicSpells": {
+					"ChangeDamage": "将伤害类型从 {from} 更改为 {to}？",
+					"ChangeDamageMode": "更改伤害类型",
+					"Modes": {
+						"always": "总是",
+						"never": "从不",
+						"prompt": "提示"
+					}
+				},
+				"Rage": {
+					"EndEarly": "{actorName} 自上一回合以来既未攻击敌人，也未迫使敌人进行豁免，亦未延续狂暴。是否移除狂暴？"
+				},
+				"ReplicateMagicItem": {
+					"NotFound": "找不到所选设计方案对应的魔法物品！（{plan}）",
+					"PlanName": "魔法物品设计方案"
+				},
+				"ShadowyDodge": {
+					"Use": "使用{item}？"
+				},
+				"ShareSpells": {
+					"Confirm": "与 {name} 共享 {spell}？"
+				},
+				"SoulOfArtifice": {
+					"HPPerItem": "每件物品恢复的生命值",
+					"Prompt": "选择要摧毁的物品，每件恢复 {amount} 点生命值：",
+					"Rarity": "允许的稀有度"
+				},
+				"SpellThief": {
+					"Disabled": "禁用"
+				},
+				"StalkersFlurry": {
+					"MassFear": "群慌",
+					"NoTargets": "范围内没有生物。",
+					"Select": "效果",
+					"SuddenStrike": "瞬杀",
+					"SuddenStrikeRange": "突然打击范围",
+					"Use": "使用{item}？",
+					"IncludeSelf": "包括自身"
+				},
+				"StealBlood": {
+					"Validate": "在使用偷血之前必须先激活偷袭！"
+				},
+				"StepsOfTheFey": {
+					"Select": "选择一种生物来治疗。"
+				},
+				"SummonAberration": {
+					"EyeRay": "眼波射线",
+					"PsychicSlam": "灵能猛击",
+					"Regeneration": "再生",
+					"WhisperingAura": "低语灵光"
+				},
+				"SummonFey": {
+					"FeyBlade": "妖精之剑",
+					"FeyStep": "妖精步伐",
+					"Fuming": "愤怒",
+					"Mirthful": "欢欣",
+					"Tricksy": "诡诈"
+				},
+				"TinkersMagic": {
+					"CustomCompendium": {
+						"Label": "自定义凡俗物品合集",
+						"Hint": "使用指定合集中的物品，替代标准列表。"
+					},
+					"CustomCompendiumHint": "使用指定合集中的物品，替代标准列表。",
+					"NeedTools": "您必须至少配备其中一种工具才能使用 {feature}！ [{tools}]",
+					"Prompt": "选择要制造的物品：",
+					"RequireTools": {
+						"Label": "需要工具",
+						"Hint": "必须至少配备其中一个工具才能使用此特性。"
+					},
+					"RequireToolsHint": "必须至少配备其中一个工具才能使用此特性。"
+				},
+				"UnarguableWizardry": {
+					"Prompt": "无可争议的魔法"
+				},
+				"VersatileTrickster": {
+					"Select": "选择幽灵之手 5 英尺内的另一个生物，使其倒地："
+				},
+				"WildResurgence": {
+					"NoSpellSlots": "你没有消耗的法术位可以恢复！",
+					"WildShapeUses": "你的荒野变形还有剩余使用次数！"
+				},
+				"Command": {
+					"Approach": "你必须以最短、最直接的路线向施法者移动，如果你移动到距离施法者5英尺之内，则结束你的回合。",
+					"Drop": "你必须放下手中持有的任何东西，然后结束你的回合。",
+					"Flee": "你必须在轮到你时以最快的方式远离施法者。",
+					"Grovel": "你陷入倒地状态，并且必须结束回合。",
+					"Halt": "本回合你不能移动，也不能执行动作或附赠动作。"
+				},
+				"ForestGuard": {
+					"NoShrub": "你的灌木丛都不在目标的 {distance} 英尺范围内！"
+				},
+				"AlterSelf": {
+					"SelectGrowth": "选择你的天生武器。",
+					"Claws": "爪击",
+					"Fangs": "獠牙",
+					"Horns": "犄角",
+					"Hooves": "蹄子",
+					"NoUnarmedStrike": "变身术要求角色拥有徒手打击物品，其标识符为 unarmed-strike。",
+					"Denomination": "天生武器伤害骰面数"
+				},
+				"ArcaneVigor": {
+					"Choose": "选择使用的生命骰："
+				},
+				"FindSteed": {
+					"LifeBondRange": "生命联结范围"
+				},
+				"SummerWinds": {
+					"MissingActivity": "夏日之风缺少对亡灵使用的豁免行动。"
+				},
 				"SupremeSneak": {
 					"TurnEnd": "你是否处于四分之三掩护或完全掩护之后？否则你会停止躲藏。"
 				},
@@ -4464,19 +6575,34 @@
 					"Hostile": "敌对",
 					"HowWilling": "该生物的意愿如何？",
 					"Indifferent": "冷漠",
-					"MinimumDC": "最低 DC",
+					"MinimumDC": {
+						"Label": "最低 DC",
+						"Hint": "检定的 DC 为此值或该生物的智力值，取较高者。"
+					},
 					"MinimumDCHint": "检定的 DC 为此值或该生物的智力值，取较高者。",
 					"SkillsHint": "为检定提供的技能。仅提供一项技能时，将直接使用而不提示。",
 					"Skill": "选择哪项技能？",
 					"Unwilling": "非自愿",
-					"Willing": "自愿"
+					"Willing": "自愿",
+					"Skills": {
+						"Hint": "为检定提供的技能。仅提供一项技能时，将直接使用而不提示。"
+					}
 				},
 				"Suffocation": {
-					"BreathFormula": "屏息时长",
+					"BreathFormula": {
+						"Label": "屏息时长",
+						"Hint": "生物可以屏息的时间（秒）。"
+					},
 					"BreathFormulaHint": "生物可以屏息的时间（秒）。",
-					"StartsOutOfAir": "起始即缺氧",
+					"StartsOutOfAir": {
+						"Label": "起始即缺氧",
+						"Hint": "跳过屏息并直接开始缺氧，适用于窒息或抵达时没有空气的情况。"
+					},
 					"StartsOutOfAirHint": "跳过屏息并直接开始缺氧，适用于窒息或抵达时没有空气的情况。",
-					"SurvivalFormula": "缺氧可撑过的轮数",
+					"SurvivalFormula": {
+						"Label": "缺氧可撑过的轮数",
+						"Hint": "生物在缺氧状态下存活的轮数。在其下一回合开始时，其生命值降至 0。"
+					},
 					"SurvivalFormulaHint": "生物在缺氧状态下存活的轮数。在其下一回合开始时，其生命值降至 0。"
 				},
 				"ShieldGuardian": {
@@ -4512,7 +6638,10 @@
 				"Spells": {
 					"BurningHandsDamage": "燃烧之手伤害",
 					"BurningHandsType": "燃烧之手类型",
-					"MagicMissile": "选择你的飞弹：",
+					"MagicMissile": {
+						"Label": "选择你的飞弹：",
+						"Hint": "除符合其他限制的武器外还可选择的武器。"
+					},
 					"MagicMissileAttacks": "魔法飞弹攻击",
 					"MagicMissileAttackAbility": "魔法飞弹攻击属性",
 					"MagicMissileHint": "除符合其他限制的武器外还可选择的武器。",
@@ -4522,7 +6651,10 @@
 				},
 				"TandemFootWork": {
 					"Change": "先攻变化",
-					"Combatant": "仅限战斗参与者",
+					"Combatant": {
+						"Label": "仅限战斗参与者",
+						"Hint": "此特性仅适用于在战斗追踪器中有战斗参与者的角色。"
+					},
 					"CombatantHint": "此特性仅适用于在战斗追踪器中有战斗参与者的角色。"
 				},
 				"TravelAlongTheTree": {
@@ -4534,12 +6666,18 @@
 					"RangeHint": "在没有至少两个目标时使用绘制地图，此距离内的生物会被提供地图。",
 					"RequireTools": "需要制图工具",
 					"Select": "选择至多 {maxAmount} 个生物获得地图。至少需要两个。",
-					"TooFew": "冒险者的地图匣至少需要两个生物。"
+					"TooFew": "冒险者的地图匣至少需要两个生物。",
+					"Range": {
+						"Hint": "使用绘制地图时若目标不足两个，会向此距离内的生物提供地图。"
+					}
 				},
 				"AuraOfElementalShielding": {
 					"Ask": "每回合询问",
 					"DamageTypeHint": "固定伤害类型在物品添加时以及每回合开始时跳过提示。",
-					"Select": "选择你的灵光授予抗性的伤害类型。"
+					"Select": "选择你的灵光授予抗性的伤害类型。",
+					"DamageType": {
+						"Hint": "固定伤害类型在物品添加时以及每回合开始时跳过提示。"
+					}
 				},
 				"BewitchedEffigy": {
 					"NoEffigy": "你没有人偶。",
@@ -4562,7 +6700,10 @@
 					"Airborne": "{name} 离地太高，藤蔓无法触及。",
 					"Ask": "添加时询问",
 					"AutumnRange": "秋季第二目标射程",
-					"Season": "季节",
+					"Season": {
+						"Label": "季节",
+						"Hint": "曼德拉草被收获时的季节，决定额外效果。"
+					},
 					"SeasonHint": "曼德拉草被收获时的季节，决定额外效果。",
 					"SeasonLevel": "季节效果环阶",
 					"Seasons": {
@@ -4599,7 +6740,10 @@
 					"NotTurn": "传送门跳跃只能在你自己的回合使用。"
 				},
 				"NobleScion": {
-					"DistanceHint": "微小祈愿可影响此距离内的生物，与防护灵光一致。"
+					"DistanceHint": "微小祈愿可影响此距离内的生物，与防护灵光一致。",
+					"Distance": {
+						"Hint": "微小祈愿可影响此距离内的生物，与防护灵光一致。"
+					}
 				},
 				"OldBlessing": {
 					"Charms": "柳条护符",
@@ -4614,7 +6758,10 @@
 					"AbilityHint": "使用此特性施放法术的施法属性。",
 					"Ask": "添加时询问",
 					"Limb": "肢体（棍棒）",
-					"SelectAbility": "选择根须魔法的施法属性。"
+					"SelectAbility": "选择根须魔法的施法属性。",
+					"Ability": {
+						"Hint": "使用此特性施放法术的施法属性。"
+					}
 				},
 				"SoulboundPoppet": {
 					"Doll": "缚魂人偶（{name}）"
@@ -4639,17 +6786,26 @@
 				"WickerRising": {
 					"Ask": "每个人偶询问",
 					"DamageTypeHint": "固定伤害类型在创建守护人偶时跳过提示。",
-					"HitPointCost": "生命值花费",
+					"HitPointCost": {
+						"Label": "生命值花费",
+						"Hint": "用安抚移除状态所消耗的人偶生命值。"
+					},
 					"HitPointCostHint": "用安抚移除状态所消耗的人偶生命值。",
 					"RemoveCondition": "花费你人偶的 {cost} 点生命值来移除 {name} 的一个状态？",
-					"SelectDamageType": "选择你的人偶所守护的伤害类型。"
+					"SelectDamageType": "选择你的人偶所守护的伤害类型。",
+					"DamageType": {
+						"Hint": "固定伤害类型在创建守护人偶时跳过提示。"
+					}
 				},
 				"ManifoldTool": {
 					"Select": "变形为哪种工匠工具？"
 				},
 				"WickerToken": {
 					"Give": "将至多 {quantity} 个柳条 Token 给予生物。未分配的 Token 会留在你身上。",
-					"PartyMembers": "提供队伍成员",
+					"PartyMembers": {
+						"Label": "提供队伍成员",
+						"Hint": "长休提示还会列出不在场景中的主队伍成员。"
+					},
 					"PartyMembersHint": "长休提示还会列出不在场景中的主队伍成员。",
 					"Quantity": "Token 数量",
 					"Token": "柳条 Token"
@@ -4659,7 +6815,10 @@
 					"Ask": "每个人偶询问",
 					"ChangeAura": "更改你人偶的灵光？",
 					"Keep": "保留当前灵光",
-					"SelectAbility": "选择你的人偶赋予豁免检定优势的属性。"
+					"SelectAbility": "选择你的人偶赋予豁免检定优势的属性。",
+					"Ability": {
+						"Hint": "固定属性在创建守护人偶时跳过提示。"
+					}
 				},
 				"LuckyCharm": {
 					"MissingEffect": "幸运护符缺少其施法者效果。",
@@ -4668,7 +6827,10 @@
 				"SanctumOfTheShepherd": {
 					"CreaturesHint": "可供选择的其他生物数量。",
 					"MissingEffect": "牧者圣所缺少其中一个效果。",
-					"Select": "选择至多 {max} 个生物共享圣所。"
+					"Select": "选择至多 {max} 个生物共享圣所。",
+					"Creatures": {
+						"Hint": "可供选择的其他生物数量。"
+					}
 				},
 				"TimeStop": {
 					"Affect": "施法者影响了另一个生物。结束时间停止？"
@@ -4678,11 +6840,17 @@
 					"Tag": "当前 {amount}"
 				},
 				"Wish": {
-					"Blocked": "你无法施放这个法术！",
+					"Blocked": {
+						"Label": "你无法施放这个法术！",
+						"Hint": "在压力掷骰后、你失去施放祈愿术的能力时设置。"
+					},
 					"BlockedLabel": "祈愿术使用被阻止",
 					"BlockedHint": "在压力掷骰后、你失去施放祈愿术的能力时设置。",
 					"ChanceFormula": "阻止几率公式",
-					"ChanceNumber": "阻止几率",
+					"ChanceNumber": {
+						"Label": "阻止几率",
+						"Hint": "当几率掷骰小于或等于此数值时，祈愿术被阻止。0 表示关闭。"
+					},
 					"ChanceNumberHint": "当几率掷骰小于或等于此数值时，祈愿术被阻止。0 表示关闭。",
 					"InstantHealthConditions": "即时生命状态",
 					"MaxLevel": "最大法术环阶",
@@ -4729,6 +6897,72 @@
 					"Missing": "在任何物品合集中都找不到所选的液体。",
 					"PotionOfHealing": "治疗药水",
 					"Select": "你要倒出哪种液体？"
+				},
+				"DigDeep": {
+					"TooExhausted": "你无法以此方式获得更多力竭。"
+				},
+				"ElementalAttunement": {
+					"Move": "将目标推开或拉近至多 10 尺？",
+					"None": "两者皆不",
+					"Pull": "拉近",
+					"Push": "推开"
+				},
+				"ElementalEpitome": {
+					"Resistance": "选择一种伤害类型以获得抗性。"
+				},
+				"Fisticuffs": {
+					"Armored": "拳斗要求穿着轻甲或不穿护甲，且未装备盾牌。"
+				},
+				"Groundwork": {
+					"Inescapable": "花费 1 点胆气使该豁免检定具有劣势？"
+				},
+				"LandsAid": {
+					"Select": "选择一名生物恢复生命值。",
+					"Damage": "选择必须为此次伤害进行豁免的生物。"
+				},
+				"MeatShield": {
+					"Redirect": "将攻击转移给你正擒抱的生物？"
+				},
+				"MoxieFueledFists": {
+					"AutoApply": "始终造成力场伤害",
+					"Force": "此次攻击造成力场伤害？"
+				},
+				"PerfectWeapon": {
+					"Convert": "将武器的伤害类型改为 {type}？",
+					"Element": "选择元素打击的伤害类型。",
+					"Transfer": "将武器加值的多少转移至你的护甲等级？"
+				},
+				"RunesOfWar": {
+					"NotWielding": "你必须持用你的 Ghaal'Shaarat。"
+				},
+				"ShakeItOff": {
+					"Conditions": "状态",
+					"Select": "选择要摆脱的状态。"
+				},
+				"RallyingSurge": {
+					"Choose": "{name} 可以使用其反应进行攻击或移动。",
+					"Attack": "攻击",
+					"Move": "移动"
+				},
+				"CircleOfTheLandSpells": {
+					"Choose": "选择一种地形。",
+					"Lands": {
+						"Label": "地形物品标识符",
+						"Hint": "选择地形时提供的各地形物品标识符，以逗号分隔。"
+					},
+					"RestPrompt": {
+						"Label": "长休时提示",
+						"Hint": "每次长休后提供更换地形的选项。"
+					}
+				},
+				"NaturalRecovery": {
+					"Spells": {
+						"Label": "结社法术标识符",
+						"Hint": "以逗号分隔的法术标识符，用于替换当前地形赋予的法术。"
+					}
+				},
+				"NaturesWard": {
+					"LandItem": "你的地形由你在结社法术中的选择决定。"
 				}
 			}
 		},
@@ -5532,7 +7766,7 @@
 			},
 			"AddActions": {
 				"Name": "为 Token 添加动作",
-				"Hint": "Token 放置到场景时，哪些生物会获得动作。",
+				"Hint": "哪些生物在被放置时获得动作。",
 				"Off": "无 - 不添加动作",
 				"All": "全部 - 任意生物",
 				"Character": "仅全部玩家角色",
@@ -5542,11 +7776,11 @@
 			},
 			"GenericActionsItem": {
 				"Name": "作为单个通用动作物品添加",
-				"Hint": "添加一个可选择动作的通用动作物品。关闭时，每个动作都作为独立物品添加。"
+				"Hint": "将动作作为单个物品添加，而不是每个动作一个物品。"
 			},
 			"HealingSurge": {
 				"Name": "疗愈",
-				"Hint": "在添加的动作中包含疗愈。来自《2014 地下城主指南》。"
+				"Hint": "在添加的动作中包含疗愈。"
 			},
 			"Mechanics": {
 				"Name": "游戏机制选项",
@@ -5560,7 +7794,7 @@
 			},
 			"DmgCleave": {
 				"Name": "DMG 扫荡",
-				"Hint": "令生物倒地的多余近战伤害会传递给触及范围内的另一生物。来自《2014 地下城主指南》。",
+				"Hint": "近战伤害的溢出部分会传递给触及范围内的另一名生物。",
 				"Off": "禁用",
 				"Any": "启用（任意生命值）",
 				"Full": "启用（仅满生命值）"
@@ -5577,6 +7811,17 @@
 				"Name": "博德之门3动作武器",
 				"Label": "配置",
 				"Hint": "授予各武器动作的武器。"
+			},
+			"Firearms": {
+				"Name": "火器",
+				"Hint": "添加火器。选用第三方内容时还会添加 Grim Hollow 火器。需要重新加载。",
+				"Off": "关闭",
+				"FirstParty": "官方内容",
+				"ThirdParty": "官方与第三方内容"
+			},
+			"ThirdPartyMasteries": {
+				"Name": "第三方武器精通",
+				"Hint": "添加第三方武器精通。需要重新加载。"
 			}
 		},
 		"SkillCheck": {
@@ -5719,10 +7964,12 @@
 			"SelectSummons": "选择召唤物（最多 {max} 个）",
 			"SummonedCreature": "召唤物",
 			"Multiattack": "多重攻击（{attacks} 次攻击）",
-			"Features.Bite": "啃咬",
-			"Features.Claws": "爪击",
-			"Features.Rend": "撕裂",
-			"Features.Slam": "猛击"
+			"Features": {
+				"Bite": "啃咬",
+				"Claws": "爪击",
+				"Rend": "撕裂",
+				"Slam": "猛击"
+			}
 		},
 		"Template": {
 			"AttackerCantSeeTarget": "攻击者无法看到目标",
@@ -5839,245 +8086,429 @@
 			"Units": "单位："
 		},
 		"UnknownTarget": "未知目标",
-		"Animations.AdvancedMeleeAttack.AttackDelay": "攻击延迟",
-		"Animations.AdvancedMeleeAttack.AttackDelayHint": "攻击下一个目标之前等待的毫秒数。",
-		"Animations.AdvancedMeleeAttack.EnableBlood": "启用溅血",
-		"Animations.AdvancedMeleeAttack.EnableBloodHint": "每次攻击都会使目标溅出鲜血。",
-		"Animations.AdvancedMeleeAttack.EnableReturn": "启用回返动画",
-		"Animations.AdvancedMeleeAttack.EnableReturnHint": "显示投掷武器飞回攻击者的动画。仅骨头、环刃、巨剑、锤和盾牌提供此动画。",
-		"Animations.AdvancedMeleeAttack.EnableShake": "启用震动",
-		"Animations.AdvancedMeleeAttack.EnableShakeHint": "每次攻击时震动目标 Token。",
-		"Animations.AdvancedMeleeAttack.EnableSwitchDistance": "允许投掷",
-		"Animations.AdvancedMeleeAttack.EnableSwitchDistanceHint": "对近战触及范围外的目标投掷武器。",
-		"Animations.AdvancedMeleeAttack.ImpactFile": "命中特效文件",
-		"Animations.AdvancedMeleeAttack.ImpactFileHint": "命中瞬间在目标身上播放的图像或动画。",
-		"Animations.AdvancedMeleeAttack.Name": "高级近战攻击",
-		"Animations.AdvancedMeleeAttack.SoundDelayHint": "播放投掷声音之前等待的毫秒数。",
-		"Animations.AdvancedMeleeAttack.SoundMeleeHint": "每次挥动武器时播放的音频文件。",
-		"Animations.AdvancedMeleeAttack.SoundRangedHint": "每次投掷时都会播放音频文件。",
-		"Animations.AdvancedMeleeAttack.TrailColor": "轨迹颜色",
-		"Animations.AdvancedMeleeAttack.TrailColorHint": "挥动武器留下的轨迹颜色。选择“无”可隐藏轨迹。",
-		"Animations.AdvancedMeleeAttack.WeaponHint": "对目标挥动或投掷的武器图像。",
-		"Animations.AirSummon": "风元素召唤",
-		"Animations.BoomingBlade": "轰雷剑",
-		"Animations.BoomingBladeColorHint": "法术持续期间，包围目标生物的静电特效颜色。蓝色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.CastBeam": "射线法术",
-		"Animations.CastBuff": "增益法术",
-		"Animations.CastBurst": "爆发法术",
-		"Animations.CastTouch": "接触法术",
-		"Animations.CelestialSummon": "天族召唤",
-		"Animations.CunningActionDash.Name": "灵巧动作：疾走",
-		"Animations.CunningActionDisengage.Name": "灵巧动作：撤离",
-		"Animations.Darkness.Name": "黑暗术",
-		"Animations.Darkness.OpacityHint": "黑云的不透明度，0 为不可见，1 为完全不透明。",
-		"Animations.Darkness.ScaleHint": "黑云相对于黑暗区域的大小。",
-		"Animations.Default": "默认",
-		"Animations.DefaultSummon": "默认召唤",
-		"Animations.DivineStrike": "神圣打击",
-		"Animations.EarthSummon": "土元素召唤",
-		"Animations.EldritchBlast": "魔能爆",
-		"Animations.EldritchBlastColorHint": "每束射线的颜色。“随机”为每束选择随机颜色；“循环”依次使用各颜色。紫色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.FiendSummon": "邪魔召唤",
-		"Animations.FireSummon": "火元素召唤",
-		"Animations.FlurryOfBlows": "疾风连击",
-		"Animations.FutureSummon": "未来召唤",
-		"Animations.GreenFlameBlade": "翠炎剑",
-		"Animations.GreenFlameBladeColorHint": "目标身上的火焰及跃向第二个生物的火焰特效颜色。橙色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.Guidance": "神导术",
-		"Animations.Hide": "躲藏",
-		"Animations.MagicMissile": "魔法飞弹",
-		"Animations.MagicMissileColorHint": "每枚飞弹的颜色。“随机”为每枚选择随机颜色；“循环”依次使用各颜色。紫色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.MistyStep": "迷踪步",
-		"Animations.MistyStepColorHint": "Token 消失和重新出现时的迷雾颜色。蓝色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.MoonFrenzy": "月之狂乱",
-		"Animations.NatureSummon": "自然召唤",
-		"Animations.Pounce": "猛扑",
-		"Animations.Rage.Default": "狂暴",
-		"Animations.Rage.Lightning": "闪电",
-		"Animations.Rage.Saiyan": "赛亚人",
-		"Animations.ScorchingRay": "灼热射线",
-		"Animations.ScorchingRayColorHint": "每条射线的颜色。橙色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.ScorchingRayTypeHint": "“简单”：每次攻击发出一条火焰射线。“复杂”：施法者脚下出现塑能法阵，射线带有火花轨迹。",
-		"Animations.SelectLocations.DarkHint": "在每个放置的路径点显示暗色粒子爆发特效。",
-		"Animations.SelectLocations.DisplayHint": "显示说明",
-		"Animations.SelectLocations.DisplayHintHint": "开始选择时，显示路径点放置说明。",
-		"Animations.SelectLocations.Message": "右键点击添加路径点，左键点击完成。",
-		"Animations.SelectLocations.Name": "选择位置",
-		"Animations.SelectLocations.SpendMovement": "消耗移动距离",
-		"Animations.SelectLocations.SpendMovementHint": "每段路径按与上一点的距离消耗可用距离；关闭后，每个路径点均从起始位置测量距离。",
-		"Animations.ShadowSummon": "暗影召唤",
-		"Animations.ShapeChange": "形体变化",
-		"Animations.ShockingGrasp": "电爪",
-		"Animations.Smite": "惩击",
-		"Animations.SmiteColorHint": "命中目标时的神圣爆发特效颜色。蓝色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.SmokeSummon": "烟雾召唤",
-		"Animations.SneakAttack.Name": "偷袭",
-		"Animations.SpellParts.Aura": "持续光环",
-		"Animations.SpellParts.Circle": "符文法阵",
-		"Animations.SpellParts.BuffColorHint": "施法特效与增益光效的颜色。免费版之外的颜色需要 JB2A Patreon 版。",
-		"Animations.SpellParts.Cast": "施法动作特效",
-		"Animations.SpellParts.CastHint": "效果出现前，在施法者身上播放施法动作特效。",
-		"Animations.SpellParts.ColorHint": "“自动”根据法术伤害类型选择颜色。免费版之外的颜色需要 JB2A Patreon 版。",
-		"Animations.SpellParts.CopySlide": "移动副本",
-		"Animations.SpellParts.CopySlideHint": "隐藏被拉动的 Token，并将其图像副本滑动到新位置。关闭后则直接移动 Token 本体。",
-		"Animations.SpellParts.Detailed": "精细动画",
-		"Animations.SpellParts.DetailedHint": "仅适用于闪电样式。启用后播放从施法者发出电弧的完整动画；关闭后仅在目标身上播放简化的命中特效。",
-		"Animations.SpellParts.PersistentHint": "在效果持续期间对目标保持循环效果；当效果结束时它就会消失。",
-		"Animations.SpellParts.Shake": "目标抖动",
-		"Animations.SpellParts.ShakeHint": "目标被命中或豁免失败时，震动其 Token。",
-		"Animations.SpellParts.Shield": "持续护盾",
-		"Animations.SpellParts.Style": "风格",
-		"Animations.SpellParts.StyleBeamHint": "“能量丝”：从施法者连向目标的能量丝；“投射物”：向目标发射一道能量弹；“闪电”：持续跟随目标的电流，若结束时目标与施法者相邻，则在施法者处爆发。启用 Animated Spell Effects: Cartoon 时，蓝色闪电使用该模组素材。",
-		"Animations.SpellParts.StyleBurstHint": "“钟鸣”：鸣响的钟；“冲击”：单次爆发；“飞溅”：液体飞溅；“汲取”：从目标身上抽出的能量丝。",
-		"Animations.SpellParts.Styles.Bell": "钟鸣",
-		"Animations.SpellParts.Styles.Drain": "汲取",
-		"Animations.SpellParts.Styles.Impact": "冲击",
-		"Animations.SpellParts.Styles.Lightning": "闪电",
-		"Animations.SpellParts.Styles.Projectile": "投射物",
-		"Animations.SpellParts.Styles.Splash": "飞溅",
-		"Animations.SpellParts.Styles.Strands": "能量丝",
-		"Animations.SpellParts.Styles.Strike": "打击",
-		"Animations.SpellParts.Styles.Classic": "经典",
-		"Animations.SpellParts.Styles.Detailed": "详细",
-		"Animations.SpellParts.StyleTouchHint": "“闪电”：施法者发出电弧，目标身上出现静电；“打击”：发光的魔法拳头击中目标。",
-		"Animations.SpellParts.Impact": "目标命中特效",
-		"Animations.SpellParts.ImpactHint": "对每个豁免失败或被命中的目标播放命中特效。",
-		"Animations.SpellParts.Persist": "持续区域特效",
-		"Animations.SpellParts.PersistHint": "在该区域上保持循环效果，直到该区域被删除。",
-		"Animations.SpellParts.Shimmer": "炽热余烬",
-		"Animations.SpellParts.Tether": "系绳",
-		"Animations.StepOfTheWind": "疾步如风",
-		"Animations.SummonSoundHint": "召唤物出现时播放的音频文件。",
-		"Animations.TollTheDead": "亡者丧钟",
-		"Animations.TrueStrike": "克敌先击",
-		"Animations.WaterSummon": "水元素召唤",
-		"Animations.CastArea": "区域法术",
-		"Animations.ArmorOfAgathys": "黯冰狱铠",
-		"Animations.ArmsOfHadar.Name": "哈达之臂",
-		"Animations.ArmsOfHadar.Pull": "拉近目标",
-		"Animations.ArmsOfHadar.PullHint": "将每个豁免失败的生物短暂拉向施法者。启用 Animated Spell Effects: Cartoon 时，还会显示触手。",
-		"Animations.Bane": "灾祸术",
-		"Animations.Bless": "祝福术",
-		"Animations.BlessColorHint": "施法者及各目标身上祝福特效的颜色。黄色和紫色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.BurningHands": "燃烧之手",
-		"Animations.BurningHandsStyleHint": "“精细”：手部火光、烟雾与锥形火焰。“经典”：旧版的旋转塑能符文与锥形火焰。",
-		"Animations.EarthTremor": "地颤",
-		"Animations.EarthTremorShakeHint": "震动地颤范围内每个生物的图像。",
-		"Animations.FrostFingers": "霜指",
-		"Animations.ChromaticOrb": "繁彩球",
-		"Animations.CharmPerson": "魅惑类人",
-		"Animations.CharmPersonColorHint": "被魅惑生物周围的心形特效，以及魅惑持续期间保留的心形标记颜色。粉色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.CompelledDuel": "强令对决",
-		"Animations.CompelledDuelColorHint": "施法特效、连接线和决斗目标身上锁链的颜色。红色和蓝色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.DetectMagic.Name": "侦测魔法",
-		"Animations.DetectMagic.ColorHint": "侦测法阵的颜色。蓝色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.DetectMagic.OpacityHint": "侦测法阵的不透明度，0 为不可见，1 为完全不透明。",
-		"Animations.DetectMagic.SoundHint": "法术开始时播放的音效。留空则不播放。",
-		"Animations.FaerieFire.Name": "妖火",
-		"Animations.FaerieFire.ColorHint": "爆发特效及受影响生物轮廓的颜色。绿色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.FogCloud.Name": "云雾术",
-		"Animations.FogCloud.OpacityHint": "云雾的不透明度，0 为不可见，1 为完全不透明。",
-		"Animations.FogCloud.ScaleHint": "雾相对于雾云区域的大小。",
-		"Animations.Grease.Name": "油腻术",
-		"Animations.GuidingBolt": "光导箭",
-		"Animations.HailOfThorns": "荆棘之雨",
-		"Animations.IceKnife": "冰刃",
-		"Animations.SpellfireFlare": "咒火闪焰",
-		"Animations.SpellfireFlareColorHint": "每道能量弹的颜色。“随机”为每道能量弹选择随机颜色。蓝绿色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.Sanctuary": "庇护术",
-		"Animations.TashasCausticBrew": "塔莎酸蚀酿",
-		"Animations.CrownOfMadness": "疯狂冠冕",
-		"Animations.CrownOfMadnessColorHint": "施法特效、诅咒爆发及法术持续期间环绕被魅惑生物头部的冠冕颜色。红色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.DetectThoughts.Name": "侦测思想",
-		"Animations.DetectThoughts.ColorHint": "读心光环与探测特效的颜色。紫色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.DetectThoughts.OpacityHint": "光环的不透明度，0 为不可见，1 为完全不透明。",
-		"Animations.EnlargeReduce": "变巨术／缩小术",
-		"Animations.FlameBlade": "火焰刀",
-		"Animations.FlameBladeColorHint": "刀刃及其火焰的颜色。橙色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.FlamingSphere": "炽焰法球",
-		"Animations.FlamingSphereBurn": "炽焰法球灼烧",
-		"Animations.GustOfWind.Name": "造风术",
-		"Animations.HealingSpiritSummon": "治愈之魂召唤",
-		"Animations.HeatMetal": "灼热金属",
-		"Animations.MaximiliansEarthenGrasp": "麦克斯米利安的地之攫",
-		"Animations.MirrorImage": "镜影术",
-		"Animations.Moonbeam.Name": "月华之光",
-		"Animations.Moonbeam.ImpactHint": "光束出现时以及笼罩各生物时，播放闪光特效。",
-		"Animations.Moonbeam.OpacityHint": "光束的不透明度，0 为不可见，1 为完全不透明。",
-		"Animations.Moonbeam.ScaleHint": "光束相对于法术区域的大小。",
-		"Animations.RimesBindingIce": "雾凇霜缚",
-		"Animations.ShadowBlade": "幽影刃",
-		"Animations.SpikeGrowth.Name": "荆棘丛生",
-		"Animations.SpikeGrowth.OpacityHint": "尖刺的不透明度，0 为不可见，1 为完全不透明。",
-		"Animations.SpiritualWeapon": "灵体武器",
-		"Animations.SprayOfCards": "卡牌喷射",
-		"Animations.SprayOfCardsColorHint": "卡牌投射物的颜色。未安装 JB2A Patreon 版时，改为播放蓝色锥形特效。",
-		"Animations.VortexWarp": "涡旋翘曲",
-		"Animations.WardingBond": "守护之链",
-		"Animations.WardingBondTetherHint": "守护之链持续期间，在施法者与受保护生物之间显示持续的连接线。",
-		"Animations.WitherAndBloom": "靡叶生华",
-		"Animations.ZoneOfTruth.Name": "诚实之域",
-		"Animations.AlterSelf": "变身术",
-		"Animations.AntilifeShell": "防活物护罩",
-		"Animations.AntilifeShellCircleHint": "在屏障下方地面显示符文法阵。",
-		"Animations.BigbysHandSummon": "毕格比之手",
-		"Animations.AnimateDeadSummon": "活化死尸",
-		"Animations.DivineSmite": "至圣斩",
-		"Animations.Hex": "脆弱诅咒",
-		"Animations.BlindnessDeafness": "目盲术／耳聋术",
-		"Animations.BlindnessDeafnessColorHint": "目标身上诅咒爆发特效的颜色。红色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.Blink": "闪现术",
-		"Animations.SpiritGuardians": "灵体卫士",
-		"Animations.SpiritGuardiansColorHint": "守护灵的颜色。“自动”根据施法时选择的伤害类型决定：光耀守护灵为蓝金色，暗蚀守护灵为深紫色。蓝色和金色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.Blur": "朦胧术",
-		"Animations.Fly": "飞行术",
-		"Animations.HuntersMark": "猎人印记",
-		"Animations.SleetStorm": "雪雨暴",
-		"Animations.Banishment": "放逐术",
-		"Animations.CallLightning": "召雷术",
-		"Animations.Cloudkill": "死云术",
-		"Animations.FarStep": "渺远步",
-		"Animations.FarStepBorder": "渺远步：边框",
-		"Animations.FireShield": "火焰护盾",
-		"Animations.FireShieldVariant": "护盾",
-		"Animations.FireShieldWarm": "暖色",
-		"Animations.FireShieldChill": "冷色",
-		"Animations.IceStorm": "冰风暴",
-		"Animations.ThunderStep": "雷霆步",
-		"Animations.TidalWave": "潮涌",
-		"Animations.WallOfFire": "火墙术",
-		"Animations.WallOfFireShimmerHint": "在火墙灼烧的一侧显示飘浮余烬。需要 JB2A Patreon 版。",
-		"Animations.CalmEmotions.Name": "安定心神",
-		"Animations.CalmEmotions.ColorHint": "区域内安抚脉冲的颜色，以及法术持续期间受影响生物身上光效的颜色。蓝色以外的颜色需要 JB2A Patreon 版。",
-		"Animations.SummerWinds": "夏日之风",
-		"Animations.DustDevil": "龙卷尘暴",
-		"Animations.DustDevilBlueGrey": "龙卷尘暴（蓝灰色）",
-		"Animations.DustDevilBlueWhite": "龙卷尘暴（蓝白色）",
-		"Animations.DustDevilContact": "龙卷尘暴：接触",
-		"Animations.DustDevilDebrisCloud": "龙卷尘暴：碎片云",
-		"Animations.Wall": "墙体",
-		"Animations.WindWall": "风墙术",
-		"Animations.WallOfSand": "沙墙术",
-		"Animations.WallOfWater": "水墙术",
-		"Animations.WallOfSnow": "雪墙术",
-		"Animations.WallOfDeath": "死墙术",
-		"Animations.WallOfForce": "力场墙",
-		"Animations.WallOfLight": "光墙术",
-		"Animations.WallOfStone": "石墙术",
-		"Animations.WallOfIce": "冰墙术",
-		"Animations.WallOfThorns": "棘墙术",
-		"Animations.WallOfGloom": "幽暗之墙",
-		"Animations.PrismaticWall": "虹光法墙",
 		"Animations": {
-			"SpellParts": {
-				"Ground": "地面特效",
-				"Tint": "伤害染色"
+			"AdvancedMeleeAttack": {
+				"AttackDelay": {
+					"Label": "攻击延迟",
+					"Hint": "攻击下一个目标之前等待的毫秒数。"
+				},
+				"AttackDelayHint": "攻击下一个目标之前等待的毫秒数。",
+				"EnableBlood": {
+					"Label": "启用溅血",
+					"Hint": "每次攻击都会使目标溅出鲜血。"
+				},
+				"EnableBloodHint": "每次攻击都会使目标溅出鲜血。",
+				"EnableReturn": {
+					"Label": "启用回返动画",
+					"Hint": "显示投掷武器飞回攻击者的动画。仅骨头、环刃、巨剑、锤和盾牌提供此动画。"
+				},
+				"EnableReturnHint": "显示投掷武器飞回攻击者的动画。仅骨头、环刃、巨剑、锤和盾牌提供此动画。",
+				"EnableShake": {
+					"Label": "启用震动",
+					"Hint": "每次攻击时震动目标 Token。"
+				},
+				"EnableShakeHint": "每次攻击时震动目标 Token。",
+				"EnableSwitchDistance": {
+					"Label": "允许投掷",
+					"Hint": "对近战触及范围外的目标投掷武器，而非挥动攻击。"
+				},
+				"EnableSwitchDistanceHint": "对近战触及范围外的目标投掷武器。",
+				"ImpactFile": {
+					"Label": "命中特效文件",
+					"Hint": "命中瞬间在目标身上播放的图像或动画。"
+				},
+				"ImpactFileHint": "命中瞬间在目标身上播放的图像或动画。",
+				"Name": "高级近战攻击",
+				"SoundDelayHint": "播放投掷声音之前等待的毫秒数。",
+				"SoundMeleeHint": "每次挥动武器时播放的音频文件。",
+				"SoundRangedHint": "每次投掷时都会播放音频文件。",
+				"TrailColor": {
+					"Label": "轨迹颜色",
+					"Hint": "挥动武器留下的轨迹颜色。选择“无”可隐藏轨迹。"
+				},
+				"TrailColorHint": "挥动武器留下的轨迹颜色。选择“无”可隐藏轨迹。",
+				"WeaponHint": "对目标挥动或投掷的武器图像。",
+				"SoundMelee": {
+					"Hint": "每次挥动武器时播放的音频文件。"
+				},
+				"SoundRanged": {
+					"Hint": "每次投掷时播放的音频文件。"
+				},
+				"SoundDelay": {
+					"Hint": "播放投掷声音之前等待的毫秒数。"
+				},
+				"Weapon": {
+					"Hint": "对目标挥动或投掷的武器图像。"
+				}
 			},
+			"AirSummon": "风元素召唤",
+			"BoomingBlade": "轰雷剑",
+			"BoomingBladeColorHint": "法术持续期间，包围目标生物的静电特效颜色。蓝色以外的颜色需要 JB2A Patreon 版。",
+			"CastBeam": "射线法术",
+			"CastBuff": "增益法术",
+			"CastBurst": "爆发法术",
+			"CastTouch": "接触法术",
+			"CelestialSummon": "天族召唤",
+			"CunningActionDash": {
+				"Name": "灵巧动作：疾走"
+			},
+			"CunningActionDisengage": {
+				"Name": "灵巧动作：撤离"
+			},
+			"Darkness": {
+				"Name": "黑暗术",
+				"OpacityHint": "黑云的不透明度，0 为不可见，1 为完全不透明。",
+				"ScaleHint": "黑云相对于黑暗区域的大小。",
+				"Scale": {
+					"Hint": "黑云相对于黑暗区域的大小。"
+				},
+				"Opacity": {
+					"Hint": "黑云的不透明度，0 为不可见，1 为完全不透明。"
+				}
+			},
+			"Default": "默认",
+			"DefaultSummon": "默认召唤",
+			"DivineStrike": "神圣打击",
+			"EarthSummon": "土元素召唤",
+			"EldritchBlast": "魔能爆",
+			"EldritchBlastColorHint": "每束射线的颜色。“随机”为每束选择随机颜色；“循环”依次使用各颜色。紫色以外的颜色需要 JB2A Patreon 版。",
+			"FiendSummon": "邪魔召唤",
+			"FireSummon": "火元素召唤",
+			"FlurryOfBlows": "疾风连击",
+			"FutureSummon": "未来召唤",
+			"GreenFlameBlade": "翠炎剑",
+			"GreenFlameBladeColorHint": "目标身上的火焰及跃向第二个生物的火焰特效颜色。橙色以外的颜色需要 JB2A Patreon 版。",
+			"Guidance": "神导术",
+			"Hide": "躲藏",
+			"MagicMissile": "魔法飞弹",
+			"MagicMissileColorHint": "每枚飞弹的颜色。“随机”为每枚选择随机颜色；“循环”依次使用各颜色。紫色以外的颜色需要 JB2A Patreon 版。",
+			"MistyStep": "迷踪步",
+			"MistyStepColorHint": "Token 消失和重新出现时的迷雾颜色。蓝色以外的颜色需要 JB2A Patreon 版。",
+			"MoonFrenzy": "月之狂乱",
+			"NatureSummon": "自然召唤",
+			"Pounce": "猛扑",
+			"Rage": {
+				"Default": "狂暴",
+				"Lightning": "闪电",
+				"Saiyan": "赛亚人"
+			},
+			"ScorchingRay": "灼热射线",
+			"ScorchingRayColorHint": "每条射线的颜色。橙色以外的颜色需要 JB2A Patreon 版。",
+			"ScorchingRayTypeHint": "“简单”：每次攻击发出一条火焰射线。“复杂”：施法者脚下出现塑能法阵，射线带有火花轨迹。",
+			"SelectLocations": {
+				"DarkHint": "在每个放置的路径点显示暗色粒子爆发特效。",
+				"DisplayHint": {
+					"Label": "显示说明",
+					"Hint": "开始选择时，显示路径点放置说明。"
+				},
+				"DisplayHintHint": "开始选择时，显示路径点放置说明。",
+				"Message": "右键点击添加路径点，左键点击完成。",
+				"Name": "选择位置",
+				"SpendMovement": {
+					"Label": "消耗移动距离",
+					"Hint": "每段路径按与上一点的距离消耗可用距离；关闭后，每个路径点均从起始位置测量距离。"
+				},
+				"SpendMovementHint": "每段路径按与上一点的距离消耗可用距离；关闭后，每个路径点均从起始位置测量距离。",
+				"Dark": {
+					"Hint": "在每个放置的路径点显示暗色粒子爆发特效。"
+				}
+			},
+			"ShadowSummon": "暗影召唤",
+			"ShapeChange": "形体变化",
+			"ShockingGrasp": "电爪",
+			"Smite": "惩击",
+			"SmiteColorHint": "命中目标时的神圣爆发特效颜色。蓝色以外的颜色需要 JB2A Patreon 版。",
+			"SmokeSummon": "烟雾召唤",
+			"SneakAttack": {
+				"Name": "偷袭"
+			},
+			"SpellParts": {
+				"Aura": {
+					"Label": "持续光环"
+				},
+				"Circle": {
+					"Label": "符文法阵"
+				},
+				"BuffColorHint": "施法特效与增益光效的颜色。免费版之外的颜色需要 JB2A Patreon 版。",
+				"Cast": {
+					"Label": "施法动作特效",
+					"Hint": "效果出现前，在施法者身上播放施法动作特效。"
+				},
+				"CastHint": "效果出现前，在施法者身上播放施法动作特效。",
+				"ColorHint": "“自动”根据法术伤害类型选择颜色。免费版之外的颜色需要 JB2A Patreon 版。",
+				"CopySlide": {
+					"Label": "移动副本",
+					"Hint": "隐藏被拉动的 Token，并将其图像副本滑动到新位置。关闭后则直接移动 Token 本体。"
+				},
+				"CopySlideHint": "隐藏被拉动的 Token，并将其图像副本滑动到新位置。关闭后则直接移动 Token 本体。",
+				"Detailed": {
+					"Label": "精细动画",
+					"Hint": "仅适用于闪电样式。启用后播放从施法者发出电弧的完整动画；关闭后仅在目标身上播放简化的命中特效。"
+				},
+				"DetailedHint": "仅适用于闪电样式。启用后播放从施法者发出电弧的完整动画；关闭后仅在目标身上播放简化的命中特效。",
+				"PersistentHint": "在效果持续期间对目标保持循环效果；当效果结束时它就会消失。",
+				"Shake": {
+					"Label": "目标抖动",
+					"Hint": "目标被命中或豁免失败时，震动其 Token。"
+				},
+				"ShakeHint": "目标被命中或豁免失败时，震动其 Token。",
+				"Shield": {
+					"Label": "持续护盾"
+				},
+				"Style": "风格",
+				"StyleBeamHint": "“能量丝”：从施法者连向目标的能量丝；“投射物”：向目标发射一道能量弹；“闪电”：持续跟随目标的电流，若结束时目标与施法者相邻，则在施法者处爆发。启用 Animated Spell Effects: Cartoon 时，蓝色闪电使用该模组素材。",
+				"StyleBurstHint": "“钟鸣”：鸣响的钟；“冲击”：单次爆发；“飞溅”：液体飞溅；“汲取”：从目标身上抽出的能量丝。",
+				"Styles": {
+					"Bell": "钟鸣",
+					"Drain": "汲取",
+					"Impact": "冲击",
+					"Lightning": "闪电",
+					"Projectile": "投射物",
+					"Splash": "飞溅",
+					"Strands": "能量丝",
+					"Strike": "打击",
+					"Classic": "经典",
+					"Detailed": "详细"
+				},
+				"StyleTouchHint": "“闪电”：施法者发出电弧，目标身上出现静电；“打击”：发光的魔法拳头击中目标。",
+				"Impact": {
+					"Label": "目标命中特效",
+					"Hint": "对每个豁免失败或被命中的目标播放命中特效。"
+				},
+				"ImpactHint": "对每个豁免失败或被命中的目标播放命中特效。",
+				"Persist": {
+					"Label": "持续区域特效",
+					"Hint": "在该区域上保持循环效果，直到该区域被删除。"
+				},
+				"PersistHint": "在该区域上保持循环效果，直到该区域被删除。",
+				"Shimmer": {
+					"Label": "炽热余烬"
+				},
+				"Tether": {
+					"Label": "系绳"
+				},
+				"Ground": {
+					"Label": "地面特效"
+				},
+				"Tint": {
+					"Label": "伤害染色"
+				},
+				"StyleTouch": {
+					"Hint": "“闪电”：施法者发出电弧，目标身上出现静电；“打击”：发光的魔法拳头击中目标。"
+				},
+				"StyleBeam": {
+					"Hint": "“能量丝”：从施法者连向目标的能量丝；“投射物”：向目标发射一道能量弹；“闪电”：持续跟随目标的电流，若结束时目标与施法者相邻，则在施法者处爆发。启用 Animated Spell Effects: Cartoon 时，蓝色闪电使用该模组素材。"
+				},
+				"Persistent": {
+					"Hint": "在效果持续期间对目标保持循环效果；当效果结束时它就会消失。"
+				},
+				"StyleBurst": {
+					"Hint": "“钟鸣”：鸣响的钟；“冲击”：单次爆发；“飞溅”：液体飞溅；“汲取”：从目标身上抽出的能量丝。"
+				},
+				"BuffColor": {
+					"Hint": "施法特效与增益光效的颜色。免费版之外的颜色需要 JB2A Patreon 版。"
+				},
+				"Color": {
+					"Hint": "“自动”根据法术伤害类型选择颜色。免费版之外的颜色需要 JB2A Patreon 版。"
+				}
+			},
+			"StepOfTheWind": "疾步如风",
+			"SummonSoundHint": "召唤物出现时播放的音频文件。",
+			"TollTheDead": "亡者丧钟",
+			"TrueStrike": "克敌先击",
+			"WaterSummon": "水元素召唤",
+			"CastArea": "区域法术",
+			"ArmorOfAgathys": "黯冰狱铠",
+			"ArmsOfHadar": {
+				"Name": "哈达之臂",
+				"Pull": {
+					"Label": "拉近目标",
+					"Hint": "将每个豁免失败的生物短暂拉向施法者。启用 Animated Spell Effects: Cartoon 时，还会显示触手。"
+				},
+				"PullHint": "将每个豁免失败的生物短暂拉向施法者。启用 Animated Spell Effects: Cartoon 时，还会显示触手。"
+			},
+			"Bane": "灾祸术",
+			"Bless": "祝福术",
+			"BlessColorHint": "施法者及各目标身上祝福特效的颜色。黄色和紫色以外的颜色需要 JB2A Patreon 版。",
+			"BurningHands": "燃烧之手",
+			"BurningHandsStyleHint": "“精细”：手部火光、烟雾与锥形火焰。“经典”：旧版的旋转塑能符文与锥形火焰。",
+			"EarthTremor": "地颤",
+			"EarthTremorShakeHint": "震动地颤范围内每个生物的图像。",
+			"FrostFingers": "霜指",
+			"ChromaticOrb": "繁彩球",
+			"CharmPerson": "魅惑类人",
+			"CharmPersonColorHint": "被魅惑生物周围的心形特效，以及魅惑持续期间保留的心形标记颜色。粉色以外的颜色需要 JB2A Patreon 版。",
+			"CompelledDuel": "强令对决",
+			"CompelledDuelColorHint": "施法特效、连接线和决斗目标身上锁链的颜色。红色和蓝色以外的颜色需要 JB2A Patreon 版。",
+			"DetectMagic": {
+				"Name": "侦测魔法",
+				"ColorHint": "侦测法阵的颜色。蓝色以外的颜色需要 JB2A Patreon 版。",
+				"OpacityHint": "侦测法阵的不透明度，0 为不可见，1 为完全不透明。",
+				"SoundHint": "法术开始时播放的音效。留空则不播放。",
+				"Sound": {
+					"Hint": "法术开始时播放的音效。留空则不播放。"
+				},
+				"Color": {
+					"Hint": "侦测法阵的颜色。蓝色以外的颜色需要 JB2A Patreon 版。"
+				},
+				"Opacity": {
+					"Hint": "侦测法阵的不透明度，0 为不可见，1 为完全不透明。"
+				}
+			},
+			"FaerieFire": {
+				"Name": "妖火",
+				"ColorHint": "爆发特效及受影响生物轮廓的颜色。绿色以外的颜色需要 JB2A Patreon 版。",
+				"Color": {
+					"Hint": "爆发特效及受影响生物轮廓的颜色。绿色以外的颜色需要 JB2A Patreon 版。"
+				}
+			},
+			"FogCloud": {
+				"Name": "云雾术",
+				"OpacityHint": "云雾的不透明度，0 为不可见，1 为完全不透明。",
+				"ScaleHint": "雾相对于雾云区域的大小。",
+				"Scale": {
+					"Hint": "雾相对于雾云区域的大小。"
+				},
+				"Opacity": {
+					"Hint": "云雾的不透明度，0 为不可见，1 为完全不透明。"
+				}
+			},
+			"Grease": {
+				"Name": "油腻术"
+			},
+			"GuidingBolt": "光导箭",
+			"HailOfThorns": "荆棘之雨",
+			"IceKnife": "冰刃",
+			"SpellfireFlare": "咒火闪焰",
+			"SpellfireFlareColorHint": "每道能量弹的颜色。“随机”为每道能量弹选择随机颜色。蓝绿色以外的颜色需要 JB2A Patreon 版。",
+			"Sanctuary": "庇护术",
+			"TashasCausticBrew": "塔莎酸蚀酿",
+			"CrownOfMadness": "疯狂冠冕",
+			"CrownOfMadnessColorHint": "施法特效、诅咒爆发及法术持续期间环绕被魅惑生物头部的冠冕颜色。红色以外的颜色需要 JB2A Patreon 版。",
+			"DetectThoughts": {
+				"Name": "侦测思想",
+				"ColorHint": "读心光环与探测特效的颜色。紫色以外的颜色需要 JB2A Patreon 版。",
+				"OpacityHint": "光环的不透明度，0 为不可见，1 为完全不透明。",
+				"Color": {
+					"Hint": "读心光环与探测特效的颜色。紫色以外的颜色需要 JB2A Patreon 版。"
+				},
+				"Opacity": {
+					"Hint": "光环的不透明度，0 为不可见，1 为完全不透明。"
+				}
+			},
+			"EnlargeReduce": "变巨术／缩小术",
+			"FlameBlade": "火焰刀",
+			"FlameBladeColorHint": "刀刃及其火焰的颜色。橙色以外的颜色需要 JB2A Patreon 版。",
+			"FlamingSphere": "炽焰法球",
+			"FlamingSphereBurn": "炽焰法球灼烧",
+			"GustOfWind": {
+				"Name": "造风术"
+			},
+			"HealingSpiritSummon": "治愈之魂召唤",
+			"HeatMetal": "灼热金属",
+			"MaximiliansEarthenGrasp": "麦克斯米利安的地之攫",
+			"MirrorImage": "镜影术",
+			"Moonbeam": {
+				"Name": "月华之光",
+				"ImpactHint": "光束出现时以及笼罩各生物时，播放闪光特效。",
+				"OpacityHint": "光束的不透明度，0 为不可见，1 为完全不透明。",
+				"ScaleHint": "光束相对于法术区域的大小。",
+				"Scale": {
+					"Hint": "光束相对于法术区域的大小。"
+				},
+				"Impact": {
+					"Hint": "光束出现时以及笼罩各生物时，播放闪光特效。"
+				},
+				"Opacity": {
+					"Hint": "光束的不透明度，0 为不可见，1 为完全不透明。"
+				}
+			},
+			"RimesBindingIce": "雾凇霜缚",
+			"ShadowBlade": "幽影刃",
+			"SpikeGrowth": {
+				"Name": "荆棘丛生",
+				"OpacityHint": "尖刺的不透明度，0 为不可见，1 为完全不透明。",
+				"Opacity": {
+					"Hint": "尖刺的不透明度，0 为不可见，1 为完全不透明。"
+				}
+			},
+			"SpiritualWeapon": "灵体武器",
+			"SprayOfCards": "卡牌喷射",
+			"SprayOfCardsColorHint": "卡牌投射物的颜色。未安装 JB2A Patreon 版时，改为播放蓝色锥形特效。",
+			"VortexWarp": "涡旋翘曲",
+			"WardingBond": "守护之链",
+			"WardingBondTetherHint": "守护之链持续期间，在施法者与受保护生物之间显示持续的连接线。",
+			"WitherAndBloom": "靡叶生华",
+			"ZoneOfTruth": {
+				"Name": "诚实之域"
+			},
+			"AlterSelf": "变身术",
+			"AntilifeShell": "防活物护罩",
+			"AntilifeShellCircleHint": "在屏障下方地面显示符文法阵。",
+			"BigbysHandSummon": "毕格比之手",
+			"AnimateDeadSummon": "活化死尸",
+			"DivineSmite": "至圣斩",
+			"Hex": "脆弱诅咒",
+			"BlindnessDeafness": "目盲术／耳聋术",
+			"BlindnessDeafnessColorHint": "目标身上诅咒爆发特效的颜色。红色以外的颜色需要 JB2A Patreon 版。",
+			"Blink": "闪现术",
+			"SpiritGuardians": "灵体卫士",
+			"SpiritGuardiansColorHint": "守护灵的颜色。“自动”根据施法时选择的伤害类型决定：光耀守护灵为蓝金色，暗蚀守护灵为深紫色。蓝色和金色以外的颜色需要 JB2A Patreon 版。",
+			"Blur": "朦胧术",
+			"Fly": "飞行术",
+			"HuntersMark": "猎人印记",
+			"SleetStorm": "雪雨暴",
+			"Banishment": "放逐术",
+			"CallLightning": "召雷术",
+			"Cloudkill": "死云术",
+			"FarStep": "渺远步",
+			"FarStepBorder": "渺远步：边框",
+			"FireShield": "火焰护盾",
+			"FireShieldVariant": "护盾",
+			"FireShieldWarm": "暖色",
+			"FireShieldChill": "冷色",
+			"IceStorm": "冰风暴",
+			"ThunderStep": "雷霆步",
+			"TidalWave": "潮涌",
+			"WallOfFire": "火墙术",
+			"WallOfFireShimmerHint": "在火墙灼烧的一侧显示飘浮余烬。需要 JB2A Patreon 版。",
+			"CalmEmotions": {
+				"Name": "安定心神",
+				"ColorHint": "区域内安抚脉冲的颜色，以及法术持续期间受影响生物身上光效的颜色。蓝色以外的颜色需要 JB2A Patreon 版。",
+				"Color": {
+					"Hint": "区域内安抚脉冲的颜色，以及法术持续期间受影响生物身上光效的颜色。蓝色以外的颜色需要 JB2A Patreon 版。"
+				}
+			},
+			"SummerWinds": "夏日之风",
+			"DustDevil": "龙卷尘暴",
+			"DustDevilBlueGrey": "龙卷尘暴（蓝灰色）",
+			"DustDevilBlueWhite": "龙卷尘暴（蓝白色）",
+			"DustDevilContact": "龙卷尘暴：接触",
+			"DustDevilDebrisCloud": "龙卷尘暴：碎片云",
+			"Wall": "墙体",
+			"WindWall": "风墙术",
+			"WallOfSand": "沙墙术",
+			"WallOfWater": "水墙术",
+			"WallOfSnow": "雪墙术",
+			"WallOfDeath": "死墙术",
+			"WallOfForce": "力场墙",
+			"WallOfLight": "光墙术",
+			"WallOfStone": "石墙术",
+			"WallOfIce": "冰墙术",
+			"WallOfThorns": "棘墙术",
+			"WallOfGloom": "幽暗之墙",
+			"PrismaticWall": "虹光法墙",
 			"SteelWindStrike": {
 				"Name": "钢风斩",
-				"CameraZoom": "镜头缩放",
+				"CameraZoom": {
+					"Label": "镜头缩放",
+					"Hint": "施法者消失时，将镜头平移并拉近至其身上。"
+				},
 				"CameraZoomHint": "施法者消失时，将镜头平移并拉近至其身上。",
-				"SoundHint": "每次打击时播放。"
+				"SoundHint": "每次打击时播放。",
+				"Sound": {
+					"Hint": "每次打击时播放。"
+				}
 			},
 			"AirDash": "空中冲刺",
 			"BewitchedEffigySummon": "迷魅雕像召唤",
@@ -6087,15 +8518,24 @@
 			"KnockOut": "K.O.",
 			"EntanglingVines": {
 				"Name": "缠绕藤蔓",
-				"ColorHint": "施法特效与缠住目标的藤蔓颜色。绿色以外的颜色需要 JB2A Patreon 版。"
+				"ColorHint": "施法特效与缠住目标的藤蔓颜色。绿色以外的颜色需要 JB2A Patreon 版。",
+				"Color": {
+					"Hint": "施法特效与缠住目标的藤蔓颜色。绿色以外的颜色需要 JB2A Patreon 版。"
+				}
 			},
 			"GlobeOfInvulnerability": {
 				"Name": "法术无效结界",
-				"OpacityHint": "结界的不透明度。"
+				"OpacityHint": "结界的不透明度。",
+				"Opacity": {
+					"Hint": "结界的不透明度。"
+				}
 			},
 			"FireStorm": {
 				"Name": "火焰风暴",
-				"GroundHint": "在每个立方体下方留下焦裂痕迹。"
+				"GroundHint": "在每个立方体下方留下焦裂痕迹。",
+				"Ground": {
+					"Hint": "在每个立方体下方留下焦裂痕迹。"
+				}
 			},
 			"CrownOfStars": "星辰冠冕",
 			"CrownOfStarsCrownColor": "冠冕颜色",
@@ -6115,14 +8555,101 @@
 					"Firearm": "火器"
 				},
 				"WeaponHint": "自动使用基础武器；若该武器没有专属动画，则使用其伤害类型。",
-				"Projectile": "投射物",
+				"Projectile": {
+					"Label": "投射物",
+					"Hint": "自动使用弹药，其次使用基础武器。"
+				},
 				"ProjectileHint": "自动使用弹药，其次使用基础武器。",
 				"TintHint": "为非物理伤害的武器染色。",
 				"ImpactHint": "对受到非物理伤害的目标播放命中特效。",
 				"SoundHint": "每次攻击时播放。",
 				"Generic": "通用挥砍",
 				"Boulder": "巨石",
-				"FlameJet": "火焰喷射"
+				"FlameJet": "火焰喷射",
+				"Sound": {
+					"Hint": "每次攻击时播放。"
+				},
+				"Impact": {
+					"Hint": "对受到非物理伤害的目标播放命中特效。"
+				},
+				"Weapon": {
+					"Hint": "自动使用基础武器；若该武器没有专属动画，则使用其伤害类型。"
+				},
+				"Tint": {
+					"Hint": "为非物理伤害的武器染色。"
+				},
+				"Style": {
+					"Hint": "自动根据武器及其攻击方式选择挥击、投掷或射击。"
+				}
+			},
+			"ScorchingRayType": {
+				"Hint": "“简单”：每次攻击发出一条火焰射线。“复杂”：施法者脚下出现塑能法阵，射线带有火花轨迹。"
+			},
+			"BoomingBladeColor": {
+				"Hint": "法术持续期间，包围目标生物的静电特效颜色。蓝色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"EldritchBlastColor": {
+				"Hint": "每束射线的颜色。“随机”为每束选择随机颜色；“循环”依次使用各颜色。紫色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"WallOfFireShimmer": {
+				"Hint": "在火墙灼烧的一侧显示飘浮余烬。需要 JB2A Patreon 版。"
+			},
+			"CompelledDuelColor": {
+				"Hint": "施法特效、连接线和决斗目标身上锁链的颜色。红色和蓝色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"BlindnessDeafnessColor": {
+				"Hint": "目标身上诅咒爆发特效的颜色。红色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"SpiritGuardiansColor": {
+				"Hint": "守护灵的颜色。“自动”根据施法时选择的伤害类型决定：光耀守护灵为蓝金色，暗蚀守护灵为深紫色。蓝色和金色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"SummonSound": {
+				"Hint": "召唤物出现时播放的音频文件。"
+			},
+			"FlameBladeColor": {
+				"Hint": "刀刃及其火焰的颜色。橙色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"WardingBondTether": {
+				"Hint": "守护之链持续期间，在施法者与受保护生物之间显示持续的连接线。"
+			},
+			"SpellfireFlareColor": {
+				"Hint": "每道能量弹的颜色。“随机”为每道能量弹选择随机颜色。蓝绿色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"CrownOfMadnessColor": {
+				"Hint": "施法特效、诅咒爆发及法术持续期间环绕被魅惑生物头部的冠冕颜色。红色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"EarthTremorShake": {
+				"Hint": "震动被地颤波及的每个生物的 Token。"
+			},
+			"SmiteColor": {
+				"Hint": "命中目标时的神圣爆发特效颜色。蓝色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"BurningHandsStyle": {
+				"Hint": "“精细”：手部火光、烟雾与锥形火焰。“经典”：旧版的旋转塑能符文与锥形火焰。"
+			},
+			"MistyStepColor": {
+				"Hint": "Token 消失和重新出现时的迷雾颜色。蓝色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"CharmPersonColor": {
+				"Hint": "被魅惑生物周围的心形特效，以及魅惑持续期间保留的心形标记颜色。粉色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"GreenFlameBladeColor": {
+				"Hint": "目标身上的火焰及跃向第二个生物的火焰特效颜色。橙色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"SprayOfCardsColor": {
+				"Hint": "卡牌投射物的颜色。未安装 JB2A Patreon 版时，改为播放蓝色锥形特效。"
+			},
+			"BlessColor": {
+				"Hint": "施法者及各目标身上祝福特效的颜色。黄色和紫色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"MagicMissileColor": {
+				"Hint": "每枚飞弹的颜色。“随机”为每枚选择随机颜色；“循环”依次使用各颜色。紫色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"ScorchingRayColor": {
+				"Hint": "每条射线的颜色。橙色以外的颜色需要 JB2A Patreon 版。"
+			},
+			"AntilifeShellCircle": {
+				"Hint": "在屏障下方地面显示符文法阵。"
 			}
 		},
 		"WeaponMasteries": {
@@ -6196,19 +8723,33 @@
 			}
 		}
 	},
-	"dae.CPR.fieldData": {
-		"flags.chris-premades.senses.magicalDarkness": {
-			"description": "角色可以看穿魔法黑暗的距离。仅影响使用 CPR 自动化创建魔法黑暗时的攻击优势/劣势。",
-			"name": "魔法黑暗感知范围"
+	"dae": {
+		"CPR": {
+			"fieldData": {
+				"flags": {
+					"chris-premades": {
+						"senses": {
+							"magicalDarkness": {
+								"description": "角色可以看穿魔法黑暗的距离。仅影响使用 CPR 自动化创建魔法黑暗时的攻击优势/劣势。",
+								"name": "魔法黑暗感知范围"
+							}
+						},
+						"turnImmunity": {
+							"description": "对驱散不死生物免疫。",
+							"name": "驱散免疫"
+						},
+						"turnResistance": {
+							"description": "对驱散不死生物抗性，掷骰具有优势。",
+							"name": "驱散抗性"
+						}
+					}
+				}
+			}
 		},
-		"flags.chris-premades.turnImmunity": {
-			"description": "对驱散不死生物免疫。",
-			"name": "驱散免疫"
-		},
-		"flags.chris-premades.turnResistance": {
-			"description": "对驱散不死生物抗性，掷骰具有优势。",
-			"name": "驱散抗性"
+		"fieldData": {
+			"fieldCategories": {
+				"CPR": "CPR"
+			}
 		}
-	},
-	"dae.fieldData.fieldCategories.CPR": "CPR"
+	}
 }
