@@ -1,4 +1,15 @@
 {
+  "midi-qol.DamageAbsorption": "Damage Absorption",
+  "midi-qol.RollField.all": "All",
+  "midi-qol.RollField.skills": "All Skills",
+  "midi-qol.RollField.tools": "All Tools",
+  "midi-qol.RollField.death": "Death Save",
+  "midi-qol.RollField.concentration": "Concentration",
+  "midi-qol.RollField.init": "Initiative",
+  "midi-qol.RollField.fail.label": "Auto Fail",
+  "midi-qol.RollField.fail.hint": "Midi QOL: a condition; when it is true the roll fails automatically (e.g. 1, or target.statuses.has(\"prone\")).",
+  "midi-qol.RollField.success.label": "Auto Success",
+  "midi-qol.RollField.success.hint": "Midi QOL: a condition; when it is true the roll succeeds automatically.",
   "midi-qol.ResetDefaults.Name": "Reset All Settings",
   "midi-qol.ResetDefaults.Title": "Reset All Settings to Defaults",
   "midi-qol.ResetDefaults.Content": "This will reset ALL midi-qol settings to their default values. This includes ConfigSettings and all game settings. This action cannot be undone. Are you sure you want to continue?",
@@ -7,16 +18,10 @@
   "midi-qol.ResetDefaults.Hint": "Reset all midi-qol settings to their default values",
   "midi-qol.DamageImmunities.Name": "Apply Damage immunities",
   "midi-qol.DamageImmunities.Hint": "When using midi-qol damage buttons or auto applying damage apply target's damage immunity/vulnerabilities/resistances. All damage types are checked.",
-  "midi-qol.WorldKeyMappings.Name": "World vs Client Key Configuration",
-  "midi-qol.WorldKeyMappings.Blurb1": "Key mappings are defined per client. Each player can have different key mappings. To force all clients to have the same key mappings use one of the available modules to enforce common settings.",
-  "midi-qol.WorldKeyMappings.Blurb2": "I have tested 'Force Client Controls' with success",
-  "midi-qol.SpeedAbilityRolls.Name": "Enable Speed Ability (save/check/skill) Rolls",
   "midi-qol.ShowItemDetails.Name": "Show Item details in chat card",
   "midi-qol.ShowItemDetails.Hint": "If set the item details will be displayed in the chat card. You can use the DND5E system setting to auto hide the description",
   "midi-qol.AutoRollAttack.Name": "When item is rolled, automatically roll the attack if there is one",
-  "midi-qol.AutoRollAttack.Hint": "When the attack is rolled the auto fast forward roll settings are used to decide what to do",
   "midi-qol.AutoFastForward.Name": "Auto fast forward rolls",
-  "midi-qol.AutoFastForward.Hint": "When rolling attack or damage always fast forward rolls also applies when clicking on attack/damage buttons",
   "midi-qol.AutoCheckHit.Name": "Auto check if attack hits target",
   "midi-qol.AutoCheckHit.Hint": "Check if an attack roll hits selected targets - damage is rolled if one or more targets is hit and auto roll damage is enabled. If disabled midi-qol will assume the attack hits and continue rolling.",
   "midi-qol.RequiresTargets.Name": "Require targets to be selected",
@@ -28,60 +33,105 @@
     "always": "Always"
   },
   "midi-qol.AutoApplyDamage.Name": "Auto apply damage to target",
-  "midi-qol.AutoApplyDamage.Hint": "Auto apply damage to hit targets (if auto check hits on) or targets user has selected",
-  "midi-qol.DamageCardStyle.Name": "Damage card style",
   "midi-qol.PlayerDamageCard.Name": "Show a player's damage card",
   "midi-qol.PlayerDamageCard.Hint": "A simpler version of the damage card. Only displayed if the GM card is displayed. Card is not shown to the GM",
   "midi-qol.PlayerCardDamageDifferent.Name": "Display the player damage card if the rolled damage does not match the applied damage for some target",
-  "midi-qol.ItemRollButtons.Name": "Add attack/damage buttons to item inventory list",
-  "midi-qol.ItemRollButtons.Hint": "Add Roll Buttons to item description - these buttons support ctrl/alt/shift to skip the dialog",
   "midi-qol.AddChatDamageButtons.Name": "Add damage buttons to chat message",
-  "midi-qol.AddChatDamageButtons.Hint": "Enable the dnd5e damage tray on chat messages.",
-  "midi-qol.AddChatDamageButtonsOptions": {
-    "none": "None",
-    "gm": "Only add buttons for GM",
-    "pc": "Only add buttons for Players",
-    "both": "Add buttons for everyone"
-  },
   "midi-qol.AutoRollDamage.Name": "Auto roll Damage",
-  "midi-qol.AutoRollDamage.Hint": "Automatically roll Damage when an attack roll is made. If auto roll damage is set to attack-hits midi will roll damage if no targets are selected, the attack hits (see auto check hits) or hits are not being checked",
   "midi-qol.AutoCheckSaves.Name": "Auto check Saves",
   "midi-qol.AutoCheckSaves.Hint": "Automatically check saving throws when a saving throw is required. If disabled midi will assume that all targets failed their save.",
-  "midi-qol.DisplaySaveDC.Name": "Display Saving throw DC",
-  "midi-qol.DisplaySaveDC.Hint": "If false hide the DC of the saving throw from the players (Merge card only)",
   "midi-qol.AutoRemoveTargets.Name": "Un-target at end of turn",
   "midi-qol.AutoRemoveTargets.Hint": "At the end of you turn choose which targets to automatically un-target",
   "midi-qol.buttons.roll": "Standard Roll",
   "midi-qol.buttons.attack": "Attack",
   "midi-qol.buttons.damage": "Damage",
-  "midi-qol.buttons.altDamage": "Alt. Damage",
-  "midi-qol.buttons.extraDamage": "Extra Damage",
   "midi-qol.buttons.versatileDamage": "Vers Dmg",
-  "midi-qol.buttons.versatileAttack": "Vers Att",
-  "midi-qol.buttons.info": "Info",
   "midi-qol.buttons.showChatInfo": "Show Chat Information",
   "midi-qol.buttons.itemUse": "Use",
-  "midi-qol.reallyDelete": "Really delete this item",
-  "midi-qol.sure": "Are you sure?",
   "midi-qol.criticals": "critically hits",
   "midi-qol.fumbles": "badly misses",
   "midi-qol.hits": "hits",
-  "midi-qol.hitsEC": " EC hits",
   "midi-qol.misses": "misses",
   "midi-qol.save-success": " succeeds",
   "midi-qol.save-failure": " fails",
   "midi-qol.save-drawn": "drawn",
-  "midi-qol.damage-applied": "Hit Points Updated",
-  "midi-qol.noItemNamed": "Your selected token does not have an item named",
-  "midi-qol.noTokens": "Cannot apply effect - no token targeted",
-  "midi-qol.HideNPCNames.Name": "Hide token names",
-  "midi-qol.HideNPCNames.Hint": "Hide token names in hit/save chat messages",
+  "midi-qol.HideNPCNames.Name": "Hide NPC names",
+  "midi-qol.HideNPCNames.Hint": "The name players see for creatures with no player owner, on chat cards and the damage tray. Blank shows the real name. Hide NPC Names, when active, decides instead.",
   "midi-qol.noTemplateSeen": "Template has not been placed",
   "midi-qol.AutoTarget.Name": "Auto target on template draw",
-  "midi-qol.AutoTarget.Hint": "When placing a template (e.g. spell) auto target tokens inside the template. If 'Center + Levels' is set in ranged targeting Levels Volumetric Templates will be used (if installed)",
-  "midi-qol.undoDamageFrom": "Undo applied damage from ",
-  "midi-qol.noGM": "No GM user connected cannot apply effects/update Hit Points",
+  "midi-qol.AutoTarget.Hint": "When placing a template (e.g. spell) auto target tokens inside the template. If Levels Volumetric Templates is installed, it does the targeting.",
   "midi-qol.noSelection": "No Token/Actor selected",
+  "midi-qol.PlayerWaits.GM.Name": "GM can answer for players",
+  "midi-qol.PlayerWaits.GM.Hint": "The GM sees in the player list who midi is waiting for (a save, check, reaction or roll) and can answer for them. A player who disconnects while midi waits leaves it for the GM to answer. Off: nothing is shown, and a player who disconnects has their save rolled for them and their reaction declined.",
+  "midi-qol.PlayerWaits.ShowPlayers.Name": "Players see who midi is waiting for",
+  "midi-qol.PlayerWaits.ShowPlayers.Hint": "A player always sees a badge on their own row while midi waits for them, and clicking it brings their prompts to the front. With this on, players also see a badge in the player list on each player midi is waiting for, with the kind of prompt (reaction, saving throw, attack roll...) and how long it has waited. They can't answer for each other, and aren't told what the prompt is about.",
+  "midi-qol.PlayerWaits.BringForward": "Click to bring your prompts to the front, or to dismiss a roll you won't make",
+  "midi-qol.PlayerWaits.NothingOpen": "None of your prompts is open: roll from the chat card.",
+  "midi-qol.PlayerWaits.Kind.save": "Saving throw",
+  "midi-qol.PlayerWaits.Kind.check": "Ability check",
+  "midi-qol.PlayerWaits.Kind.defence": "Active defence",
+  "midi-qol.PlayerWaits.Kind.reaction": "Reaction",
+  "midi-qol.PlayerWaits.Kind.bonus": "Roll bonus",
+  "midi-qol.PlayerWaits.Kind.contest": "Contested roll",
+  "midi-qol.PlayerWaits.Kind.attack": "Attack roll",
+  "midi-qol.PlayerWaits.Kind.damage": "Damage roll",
+  "midi-qol.PlayerWaits.Kind.utility": "Roll",
+  "midi-qol.PlayerWaits.Kind.other": "Prompt",
+  "midi-qol.PlayerWaits.Heading": "Waiting on players",
+  "midi-qol.PlayerWaits.Gambit.Name": "List Gambit's Premades prompts in the player list",
+  "midi-qol.PlayerWaits.Gambit.Hint": "Gambit's reaction prompts mirrored to the GM (Gambit's \"Mirror 3rd Party Dialog for GMs\" setting) show on their player's row instead of on the GM's screen; Show prompt in the player's popover brings the prompt up to answer it. Needs GM can answer for players.",
+  "midi-qol.PlayerWaits.SaveLabel": "{what} {type}: {item}",
+  "midi-qol.PlayerWaits.DefenceLabel": "Active Defence: {item}",
+  "midi-qol.PlayerWaits.BonusLabel": "Failed roll bonus: {item}",
+  "midi-qol.PlayerWaits.ContestLabel": "{flavor}",
+  "midi-qol.PlayerWaits.Elapsed": "{seconds}s",
+  "midi-qol.PlayerWaits.Choice.roll": "Roll for them",
+  "midi-qol.PlayerWaits.Choice.gmRoll": "Roll on my screen",
+  "midi-qol.PlayerWaits.Choice.choose": "Choose for them",
+  "midi-qol.PlayerWaits.Choice.none": "No reaction",
+  "midi-qol.PlayerWaits.Choice.skip": "Keep the roll",
+  "midi-qol.PlayerWaits.attackLabel": "Attack roll: {item}",
+  "midi-qol.PlayerWaits.damageLabel": "Damage roll: {item}",
+  "midi-qol.PlayerWaits.utilityLabel": "Roll: {item}",
+  "midi-qol.PlayerWaits.Choice.normal": "Normal",
+  "midi-qol.PlayerWaits.Choice.advantage": "Advantage",
+  "midi-qol.PlayerWaits.Choice.disadvantage": "Disadvantage",
+  "midi-qol.PlayerWaits.Choice.critical": "Critical",
+  "midi-qol.PlayerWaits.Choice.dismiss": "Not rolling",
+  "midi-qol.PlayerWaits.Focus": "Show prompt",
+  "midi-qol.ReactionDialog.Title": "Reaction",
+  "midi-qol.UseOffScene.Title": "Token on another scene",
+  "midi-qol.UseOffScene.Content": "{actor}'s token is on {scene}, which you aren't viewing. Other modules' reactions (such as Gambit's Premades), animations and template placement only work on the scene you're viewing.",
+  "midi-qol.UseOffScene.View": "View the scene",
+  "midi-qol.UseOffScene.Use": "Use it anyway",
+  "midi-qol.ReactionScene.Title": "Reaction on another scene",
+  "midi-qol.ReactionScene.Content": "{token}'s reaction needs {scene}, which you aren't viewing: targeting, placement and animations need the scene.",
+  "midi-qol.ReactionScene.View": "View the scene",
+  "midi-qol.ReactionScene.Run": "Use it anyway",
+  "midi-qol.ReactionScene.Skip": "No reaction",
+  "midi-qol.Import.Import": "Import",
+  "midi-qol.Import.NoFile": "No file was chosen.",
+  "midi-qol.Import.BadFile": "That file could not be read as midi-qol data.",
+  "midi-qol.Import.SettingsTitle": "Import midi-qol settings",
+  "midi-qol.Import.TroubleShooterTitle": "Import Trouble Shooter data",
+  "midi-qol.Import.TroubleShooterHint": "Choose a Trouble Shooter JSON file to import",
+  "midi-qol.Import.TooOld": "This Trouble Shooter data is from a midi-qol version too old to use.",
+  "midi-qol.Import.OverwriteTitle": "Overwrite midi-qol settings from the loaded file",
+  "midi-qol.Import.OverwriteWarning": "This will <strong>permanently</strong> overwrite your midi-qol settings. A copy of your current settings is exported first.",
+  "midi-qol.Import.Overwrite": "Overwrite",
+  "midi-qol.QuickSettings.Apply": "Apply",
+  "midi-qol.QuickSettings.DontApply": "Don't apply",
+  "midi-qol.QuickSettings.NoChanges": "No changes",
+  "midi-qol.TargetConfirmation.Clear": "Clear targets",
+  "midi-qol.ConfirmReroll.Title": "Keep the new roll?",
+  "midi-qol.ConfirmReroll.Original": "Original",
+  "midi-qol.ConfirmReroll.New": "New",
+  "midi-qol.Countdown.Pause": "Pause the timer",
+  "midi-qol.Countdown.Resume": "Resume the timer",
+  "midi-qol.Countdown.Paused": "Paused",
+  "midi-qol.PlayerWaits.Title": "Waiting for {name}",
+  "midi-qol.PlayerWaits.Offline": "(disconnected)",
+  "midi-qol.PlayerWaits.SkipAll": "Answer pending prompts with defaults",
   "midi-qol.showGM.Name": "GM Sees all whispered messages",
   "midi-qol.showGM.Hint": "GM sees all whispered messages sent even if the game settings say the GM won't see them",
   "midi-qol.PreferredGM.Name": "Preferred GM",
@@ -89,7 +139,7 @@
   "midi-qol.ColoredBorders.Name": "Colored Border Messages",
   "midi-qol.ColoredBorders.Hint": "Each chat message has a border in the player characters color",
   "midi-qol.AutoEffects.Name": "Auto apply item effects",
-  "midi-qol.AutoEffects.Hint": "Automatically apply item active effects to targets if they are hit, failed a save or don't get a save. Works better with about-time and/or times-up as well.",
+  "midi-qol.AutoEffects.Hint": "Automatically apply item active effects to targets if they are hit, failed a save or don't get a save.",
   "midi-qol.AutoEffectsOptions": {
     "off": "Don't auto apply effects",
     "applyNoButton": "Apply effects do not show button",
@@ -106,18 +156,20 @@
   "midi-qol.PlayerSaveTimeout.Name": "Timeout before rolling for players",
   "midi-qol.PlayerSaveTimeout.Hint": "How long to wait before taking over the player's save for them in seconds",
   "midi-qol.MagicResistant": "magic-resistant",
+  "midi-qol.MagicVulnerable": "Magic Vulnerable",
+  "midi-qol.ItemMacroText": "ItemMacro",
+  "midi-qol.ActivityMacroText": "ActivityMacro",
   "midi-qol.MagicResistanceFeat": "Magic Resistance",
-  "midi-qol.PreRollChecks.Name": "Experimental: Apply checks before doing speed/macro roll",
-  "midi-qol.PreRollChecks.Hint": "Experimental: Checks before doing an item roll; currently in range and roller has > 0 HP",
   "midi-qol.noTargets": "You must target a token before rolling the attack",
+  "midi-qol.WorkflowRunning": "{name} is still being resolved: roll again when it is waiting.",
   "midi-qol.wrongNumberTargets": "You must target at most {allowedTargets} token(s) before rolling the attack",
+  "midi-qol.CarefulSpellTooMany": "Careful Spell protects at most {max} creature(s): only {names} protected",
   "midi-qol.noSaveTargets": "No targets to save",
   "midi-qol.UseTokenNames.Name": "Chat cards use token name",
   "midi-qol.UseTokenNames.Hint": "Chat card titles and target names use the token name rather than the actor name",
   "midi-qol.CriticalDamage.Name": "Choose critical damage for Players",
   "midi-qol.CriticalDamage.Hint": "DND5e Settings Only - standard dnd5e critical roll, Max Normal Damage - base weapon dice only (no critical dice) but all maximised, Max Critical Dice - critical dice maximised, Max All Dice - item + critical dice maximised, double dice value - result of dice x2, Explode Critical Dice - roll normal critical exploding any critical dice, Only Item Extra Critical - the only bonus damage for critical is from the item extra critical field, Max Base Roll Crit - use maximum base damage then roll critical dice as usual",
   "midi-qol.CriticalDamageGM.Name": "Choose critical damage for GM",
-  "midi-qol.CriticalDamageGM.Hint": "",
   "midi-qol.CriticalDamageChoices": {
     "default": "DND5e Settings Only",
     "maxDamage": "Max Normal Damage",
@@ -143,14 +195,12 @@
   "midi-qol.ConfigTitle": "Midi-QOL Configuration",
   "midi-qol.WorkflowSettings": "Workflow Settings",
   "midi-qol.ActivitySheetTabs": {
-    "modConditions": "Conditions",
+    "modConditions": "Use",
     "workflowSettings": "Workflow",
     "activityManagement": "Activities",
     "overtime": "OverTime",
     "activityMacro": "Macro"
   },
-  "midi-qol.CheckSaveText.Name": "Search item description",
-  "midi-qol.CheckSaveText.Hint": "Search item description for save type - 'half as much damage' and if present spell does 1/2 damage on save. If unchecked assume a save does default save modifier damage",
   "midi-qol.Save": "Save Settings",
   "midi-qol.saving-throws": "Saving Throws",
   "midi-qol.saving-throw": "Saving Throw",
@@ -164,8 +214,6 @@
   "midi-qol.noAttackRoll": "You must roll the attack before rolling the damage",
   "midi-qol.config": "Midi QoL config",
   "midi-qol.Hint": "Configure the various workflow settings for midi-qol. Be warned there are lots of them",
-  "midi-qol.DiceSound.Name": "Attack Roll",
-  "midi-qol.AttackRoll": "Attack Roll",
   "midi-qol.CriticalSoundName": "Critical Hit",
   "midi-qol.FumbleSoundName": "Fumble",
   "midi-qol.AttribADV": "ADV",
@@ -183,34 +231,19 @@
   "midi-qol.FriendlyAutoFail": "Friendly Auto Fail",
   "midi-qol.FriendlyAutoSuccess": "Friendly Auto Success",
   "midi-qol.KeyPress": "Key Press",
-  "midi-qol.ForcedKeyPress": "Forced Key Press",
-  "midi-qol.RollOptions": "Roll Options",
+  "midi-qol.Dnd5eRollMode.Actor": "dnd5e roll mode (actor)",
+  "midi-qol.Dnd5eRollMode.Effect": "{name} (dnd5e roll mode)",
   "midi-qol.WorkflowOptions": "Workflow Options",
   "midi-qol.ActivityUse": "Activity Use",
-  "midi-qol.DiceSounds.Hint": "Sound to play for different sorts of rolls. ONLY applies to the combo card",
-  "midi-qol.CustomSoundsPlaylist.Name": "Sound Playlist",
-  "midi-qol.WeaponUseSound.Name": " Weapon Use",
-  "midi-qol.WeaponUseSoundRanged.Name": " Weapon Use (Ranged)",
-  "midi-qol.SpellUseSound.Name": " Spell Use",
-  "midi-qol.PotionUseSound.Name": "Potion Use",
-  "midi-qol.SpellUseSoundRanged.Name": " Spell Use (Ranged)",
-  "midi-qol.ItemUseSound.Name": "Item Use",
   "midi-qol.AutoFastForwardAbilityRolls.Name": "Fast Forward Ability Rolls",
   "midi-qol.AutoFastForwardAbilityRolls.Hint": "Clicking on an ability to start a check/save or a skill roll will auto fast forward",
   "midi-qol.UseCustomSounds.Name": "Enable midi-qol custom sounds",
   "midi-qol.UseCustomSounds.Hint": "If set will override system sounds. Configure sounds from the 'Configure Midi Custom Sounds' Application",
-  "midi-qol:Debug.Name": "Enable Debug",
-  "midi-qol:Debug.Hint": "'Warnings' gives an overview of activity, 'debug' adds more info and 'all' turns on CONFIG.debug.hooks as well",
   "midi-qol.DebugOptions": {
     "none": "None",
     "warn": "Warnings",
     "debug": "Debug",
     "all": "All"
-  },
-  "midi-qol.speedItemRollsOptions": {
-    "off": "Off",
-    "on": "On",
-    "onCard": "On + Show Item Card"
   },
   "midi-qol.autoCheckHitOptions": {
     "none": "None",
@@ -223,12 +256,6 @@
       "whisper": "Midi-qol automatically checks attack rolls against target AC. Only the GM sees hit/miss results.",
       "gmOnly": "Midi-qol automatically checks attack rolls against target AC. Only the GM sees the attack roll and results."
     }
-  },
-  "midi-qol.clickOptions": {
-    "off": "Off",
-    "attack": "Attack Rolls Only",
-    "damage": "Damage Rolls Only",
-    "all": "Attack and Damage"
   },
   "midi-qol.fastForwardOptions.attack": "Attack Rolls",
   "midi-qol.fastForwardOptions.damage": "Damage Rolls",
@@ -254,6 +281,28 @@
       "wallsBlockIgnoreIncapacitated": "Tokens are targeted if no wall blocks them from the template origin. Incapacitated and dead tokens are excluded.",
       "wallsBlockIgnoreDefeated": "Tokens are targeted if no wall blocks them from the template origin. Dead/defeated tokens are excluded.",
       "walledtemplates": "Delegates targeting to the Walled Templates module, which reshapes the template area around walls. Requires the Walled Templates module."
+    }
+  },
+  "midi-qol.SaveSummaryStyle.Name": "Save summary style",
+  "midi-qol.SaveSummaryStyle.Hint": "With dnd5e's \"Summarize chat cards\" on, a card's saving throws are shown on the card instead of as separate messages. midi: midi's saves section (DC, success/failure, damage) is the summary. dnd5e: dnd5e's per-roll summaries, with midi's section listing only saves rolled through other modules. What players see follows Auto check Saves either way. With \"Summarize chat cards\" off the saves show as separate messages.",
+  "midi-qol.ChatCardSummaries.Name": "Chat card summaries",
+  "midi-qol.ChatCardSummaries.Hint": "Whether a card's saving throws are folded into it (midi's saves section or dnd5e's summaries) or shown as separate messages. Each user's choice follows their dnd5e \"Summarize chat cards\"; Always and Never set it for everyone (each user's own choice comes back when set to Each user's choice).",
+  "midi-qol.saveSummaryStyleOptions": {
+    "midi": "midi saves section",
+    "dnd5e": "dnd5e summaries",
+    "expandedHints": {
+      "midi": "midi's saves section is the card's summary of its saving throws; dnd5e's per-roll summaries are not drawn.",
+      "dnd5e": "dnd5e's per-roll summaries are drawn; midi's saves section lists only saves without one, such as those rolled through other modules."
+    }
+  },
+  "midi-qol.chatCardSummariesOptions": {
+    "client": "Each user's choice",
+    "always": "Always",
+    "never": "Never",
+    "expandedHints": {
+      "client": "Each user's dnd5e \"Summarize chat cards\" decides.",
+      "always": "Saves are folded into their card for everyone; the save messages are hidden in the log.",
+      "never": "Saves show as separate messages for everyone; midi's saves section is not drawn."
     }
   },
   "midi-qol.autoCheckSavesOptions": {
@@ -295,10 +344,6 @@
     "yesCard": "Yes + damage card",
     "yesCardMisses": "Yes + damage card + misses",
     "yesCardNPC": "Yes(NPC) No(PC) + damage card"
-  },
-  "midi-qol.damageCardStyleOptions": {
-    "flexbox": "Flexbox layout",
-    "classic": "Classic (table)"
   },
   "midi-qol.playerDamageCardOptions": {
     "none": "Don't show",
@@ -365,10 +410,6 @@
       "rer": "Players roll saves via Ripper's Epic Rolls interface. Requires the Epic Rolls 5e module."
     }
   },
-  "midi-qol.playerRollSavesOptionsReduced": {
-    "none": "None",
-    "chat": "Chat Message"
-  },
   "midi-qol.AutoRemoveTargetsOptions": {
     "none": "Never",
     "dead": "Un-target dead after roll",
@@ -380,30 +421,6 @@
     "borders": "Borders Only",
     "borderNamesText": "Border + Name Text",
     "borderNamesBackground": "Border + Name Background"
-  },
-  "midi-qol.hideRollDetailsOptions": {
-    "none": "None",
-    "detailsDSN": "Roll Formula but show DSN roll",
-    "details": "Roll Formula",
-    "d20Only": "Show attack D20 + Damage total",
-    "d20DamageDSN": "Show attack D20 + Damage total + Damage DSN",
-    "hitDamage": "Show Hit/Miss + damage total",
-    "hitCriticalDamage": "Show Hit/Miss/Critical/Fumble + damage total",
-    "attackTotalOnly": "Show the attack roll total only",
-    "d20AttackOnly": "Show attack D20 Only",
-    "all": "Entire Roll",
-    "expandedHints": {
-      "none": "Hide nothing — players see all roll details.",
-      "detailsDSN": "Hide the roll formulas but still roll DSN dice so players see the animation.",
-      "details": "Hide the roll formula and don't show DSN dice.",
-      "d20Only": "Show the attack d20 roll and damage total only.",
-      "d20DamageDSN": "Show the attack d20 roll and damage total, and show DSN animation for the damage dice.",
-      "hitDamage": "Show hit/miss plus the damage total.",
-      "hitCriticalDamage": "Show hit/miss/critical/fumble plus the damage total.",
-      "attackTotalOnly": "Show the attack roll total only.",
-      "d20AttackOnly": "Show the d20 attack dice only.",
-      "all": "Hide all roll details from the players."
-    }
   },
   "midi-qol.GMAttackDisplay.Name": "GM Attack Roll Display",
   "midi-qol.GMAttackDisplay.Hint": "What players see for GM attack rolls.",
@@ -438,9 +455,7 @@
     }
   },
   "midi-qol.GMAttackDsn.Name": "Attack Roll DSN",
-  "midi-qol.GMAttackDsn.Hint": "Dice So Nice animation for GM attack rolls as seen by players.",
   "midi-qol.GMDamageDsn.Name": "Damage Roll DSN",
-  "midi-qol.GMDamageDsn.Hint": "Dice So Nice animation for GM damage rolls as seen by players.",
   "midi-qol.gmDsnDisplayOptions": {
     "show": "Show Dice",
     "ghost": "Ghost Dice",
@@ -451,16 +466,17 @@
       "none": "No DSN dice animation shown to players."
     }
   },
-  "midi-qol.RollOtherDamageOptions": {
-    "none": "Off",
-    "always": "Always Roll",
-    "condition": "Other Condition True",
-    "ifSave": "Condition True & Save present"
+  "midi-qol.BlindRollDisplay.Name": "Blind roll display",
+  "midi-qol.BlindRollDisplay.Hint": "How rolls forced blind (by the settings above) appear to players. Hidden keeps the current behaviour (players see nothing); Obscured shows the roll card but replaces the result with ?? for players.",
+  "midi-qol.blindRollDisplayOptions": {
+    "hidden": "Hidden (players see nothing)",
+    "obscured": "Obscured (card shown, result ??)",
+    "expandedHints": {
+      "hidden": "The roll is whispered to the GM only; players see no message at all.",
+      "obscured": "The roll card is shown to players but the result is displayed as ?? (and the 3D dice are kept private). The GM sees the real result. Note: the value is hidden on screen but still present in the message data, so a player inspecting the console could read it."
+    }
   },
-  "midi-qol.potion": "Potion",
   "midi-qol.GMRollHiding": "GM Roll Hiding",
-  "midi-qol.HideRollDetails.Name": "GM Roll details hiding (Legacy)",
-  "midi-qol.HideRollDetails.Hint": "Deprecated — use the granular settings below instead.",
   "midi-qol.DiceRolled": "<div>Rolled</div>",
   "midi-qol.ForceHideRoll.Name": "Really Hide private/blind/self-rolls",
   "midi-qol.ForceHideRoll.Hint": "Display nothing to non-recipients for private/blind/self-rolls. Thanks to felix.mueller.86@web.de",
@@ -501,15 +517,19 @@
     "isSaveFailure": "Target failed a saving throw",
     "preTargetDamageApplication": "Target is about to be damaged by an item",
     "postTargetEffectApplication": "Target has an effect applied by a rolled item",
+    "preTeleport": "Before a Teleport (can cancel or change who moves)",
+    "postTeleport": "After a Teleport",
     "isDamaged": "Target is damaged by an attack",
     "all": "All"
   },
+  "midi-qol.ChatCardUpdates.Name": "Chat card updates",
+  "midi-qol.ChatCardUpdates.Hint": "When a workflow's chat card is updated for everyone. At milestones: when the attack is resolved, when saves are requested and resolved, when the rolls are complete, before a reaction is offered, and whenever the workflow waits or finishes (fewest database writes). At every step: after each workflow step that changes the card.",
+  "midi-qol.ChatCardUpdates.milestones": "At milestones",
+  "midi-qol.ChatCardUpdates.everyStep": "At every step",
   "midi-qol.DragDropTarget.Name": "Drag and Drop Targeting",
   "midi-qol.DragDropTarget.Hint": "Allow dragging an item onto a token to attack it",
   "midi-qol.AutoAttack.Name": "Auto roll attack",
   "midi-qol.AutoDamage.Name": "Auto roll damage",
-  "midi-qol.AutoFastForwardAttack.Name": "Auto fast forward attack",
-  "midi-qol.AutoFastForwardDamage.Name": "Auto fast forward damage",
   "midi-qol.midi-none": "No Damage",
   "midi-qol.noType": "No Type",
   "midi-qol.vitalityDamage": "Vitality",
@@ -517,15 +537,11 @@
   "midi-qol.ItemList": "Choose items which display details on item card",
   "midi-qol.DisplayItems": "Show Details",
   "midi-qol.fastForward": "(fast)",
-  "midi-qol.RollOtherDamage.Name": "Roll Other damage formula for rwak/mwak",
-  "midi-qol.RollOtherSpellDamage.Name": "Roll Other damage formula for spells",
-  "midi-qol.RollOtherDamage.Hint": "<strong>Off</strong> Don't roll Other damage automatically.<br><strong>Condition True & Save Present</strong> If the condition is not blank and evaluates to true OR the item has a save and the activation condition is not false.<br><strong>Condition</strong> roll the Other damage if the other damage condition is empty or evaluates to true",
   "midi-qol.ApplyEffects": "Apply Active Effects",
+  "midi-qol.FollowUp.Unavailable": "{name} has no uses left",
+  "midi-qol.FollowUp.Targets.default": "Hit targets for an attack, else all targets",
   "midi-qol.spell-damage": "Spell Damage",
   "midi-qol.RemoveButtons.Name": "Remove chat card buttons after roll",
-  "midi-qol.ActiveConcentrationSpell.Title": "Active Concentration Spell",
-  "midi-qol.ActiveConcentrationSpell.ContentNamed": "<p>You are already concentrating on <em>@NAME@</em>. End concentration and continue?</p>",
-  "midi-qol.ActiveConcentrationSpell.ContentGeneric": "<p>You are already concentrating. End concentration and continue?</p>",
   "midi-qol.ConcentrationAutomation.Name": "Enable Midi-qol Concentration Automation",
   "midi-qol.ConcentrationAutomation.Hint": "If enabled midi will handle concentration management and you must disable <strong>DnD5e</strong> concentration.<br>If <strong>DnD5e</strong> concentration is not disabled this setting will be force set to unchecked.<br> Using <strong>DnD5e</strong> concentration is recommended and the rest of the settings will work with <strong>Dnd5e</strong> concentration",
   "midi-qol.SingleConcentrationRoll.Name": "Single Concentration Check",
@@ -552,26 +568,14 @@
       "quick": "Quick Settings"
     }
   },
-  "midi-qol.SoundSettings.Tab": "Sounds",
   "midi-qol.Targeting": "Targeting",
   "midi-qol.Special": "Specials",
   "midi-qol.Hits": "Hits",
   "midi-qol.Misses": "Misses",
   "midi-qol.Saves": "Saves",
-  "midi-qol.SavesBase": "If target saves, the item does:",
-  "midi-qol.SavesBonus": "If target saves, Bonus Damage macros do:",
-  "midi-qol.SavesOther": "If target saves, Other Formula does:",
   "midi-qol.Damage": "Damage",
-  "midi-qol.Concentrating": "Concentrating",
-  "midi-qol.concentrationCheckName": "Concentration",
-  "midi-qol.DamageMacro.Name": "Bonus Damage Macros",
-  "midi-qol.concentrationActivationCondition": "Concentration",
-  "midi-qol.DamageMacro.Hint": "Comma separated list of macros to call when calculating damage which will be applied when calculating damage to targets",
-  "midi-qol.AttackMacro.Name": "Attack Bonus Macros",
-  "midi-qol.AttackMacro.Hint": "Comma separated list of macros to call when calculating attack roll which will be applied when checking if the attack hit the targets",
-  "midi-qol.DAEMidiQOL": "DAE/Midi-QOL specific",
   "midi-qol.OptionalRules.Name": "Optional Game Rules",
-  "midi-qol.OptionalRules.Hint": "DND5E Game rules that you may wish to enable. Generally, don't work with better rolls.",
+  "midi-qol.OptionalRules.Hint": "Game rules that you may wish to enable.",
   "midi-qol.InvisAdvantage.Name": "Unseen/Invisible attackers have advantage/disadvantage on attacks",
   "midi-qol.RAW2014Invisible.Hint": "<strong>RAW (2014)</strong> Invisible condition always grants adv/disadv; other senses (blindsight, tremorsense) negate unseen adv/disadv.",
   "midi-qol.RAW2024Invisible.Hint": "<strong>RAW (2024)</strong> Only grants adv/disadv if the other creature cannot <em>see</em> you — blindsight/truesight negate, but tremorsense does not.",
@@ -582,15 +586,32 @@
     "vision": "Use Token Vision"
   },
   "midi-qol.InvisVision.Name": "Force vision when checking",
+  "midi-qol.ConditionRules.Name": "Apply condition rules",
+  "midi-qol.ConditionRules.Hint": "Applies the condition rules dnd5e doesn't, to conditions added after it is turned on, however they are added: attacks by a frightened, poisoned, prone or restrained creature (or one with 2014 exhaustion 3) have disadvantage; attacks against a paralyzed, petrified, restrained, stunned or unconscious creature have advantage, and against a prone one advantage within 5 ft and disadvantage beyond; hits within 5 ft on a paralyzed or unconscious creature are critical; paralyzed, petrified, stunned and unconscious creatures fail Strength and Dexterity saves; frightened creatures have disadvantage on ability checks; silenced creatures can't cast spells with a verbal component; blinded follows these rules only when the can't-see rules are off. Grappled is not included.",
   "midi-qol.InvisVision.Hint": "<strong>Checked</strong> behaves as if all tokens have vision enabled.<br><strong>Unchecked</strong> tokens without vision can see everything",
   "midi-qol.HiddenAdvantage.Name": "Hidden attackers have adv/disadv on attacks",
-  "midi-qol.HiddenAdvantage.Hint": "Hidden attackers have advantage on attacks. Disadvantage if the target is hidden",
+  "midi-qol.HiddenAdvantage.Hint": "How a creature with the Hiding condition (the Hide action) is treated. Per observer: it is Invisible, on the map and in the unseen attacker/target rules, to each creature that doesn't perceive it (itself, its allies, a sightless token unless Force vision when checking is on, see invisibility/truesight/blindsight/tremorsense, and with the house rule option a passive Perception at least the hide's DC do). Perceptive: the Perceptive module decides who spots whom.",
   "midi-qol.HiddenAdvantageOptions": {
     "none": "Do not apply",
-    "effect": "Check 'Hidden' Status",
+    "perObserver": "Hiding is Invisible to whoever doesn't perceive it",
+    "perObserverPassive": "As above, and a passive Perception at least the hide's DC perceives it (house rule)",
     "perceptive": "Perceptive"
   },
   "midi-qol.CantSeeAdvantage.Hint": "<strong>Use Token Vision</strong> Invisible attackers have advantage on targets who can't see them. Disadvantage if they can't see the target",
+  "midi-qol.TargetMustBeSeen.Name": "Targets you can see",
+  "midi-qol.TargetMustBeSeen.Hint": "For activities whose targeting requires targets you can see. Uses Force vision when checking.",
+  "midi-qol.TargetMustBeSeenOptions": {
+    "nothing": "Do not check",
+    "enforce": "Unseen targets can't be targeted",
+    "warn": "Post a warning only",
+    "expandedHints": {
+      "nothing": "Activities requiring targets you can see are not checked.",
+      "enforce": "An activity requiring targets you can see can't be used on a target its token can't see.",
+      "warn": "Using an activity requiring targets you can see on a target its token can't see posts a warning but goes ahead."
+    }
+  },
+  "midi-qol.TargetNotSeen": "{name} needs targets you can see: you can't see {targets}",
+  "midi-qol.TargetingHeader": "Midi Targeting",
   "midi-qol.CheckRange.Name": "Check weapon range when attacking",
   "midi-qol.CheckRangeOptions": {
     "none": "Do not check range",
@@ -598,37 +619,85 @@
     "longdisadv": "target range > long range: disadvantage"
   },
   "midi-qol.NearbyFoe.Name": "Ranged attacks when a foe is closer than this have disadvantage. 0 disables",
+  "midi-qol.TargetTotalCover": "{name}'s target has total cover",
+  "midi-qol.RangeUnmeasurable.noCanvas": "{name}'s range to {target} can't be checked: no scene is being viewed",
+  "midi-qol.RangeUnmeasurable.noPosition": "{name}'s range to {target} can't be checked: {name} has no token on this scene",
+  "midi-qol.RangeUnmeasurable.differentScene": "{target} is on another scene from {name}",
+  "midi-qol.RangeUnmeasurable.notDrawn": "{name}'s range to {target} can't be checked: one of them is not on the level being viewed",
   "midi-qol.WallsBlockRange.Name": "Walls block ranged attacks",
   "midi-qol.WallsBlockRange.Hint": "If a cover module determines total cover, the attack is blocked.",
   "midi-qol.WallsBlockRangeOptionsNew": {
     "none": "No",
     "center": "Center Check",
-    "centerLevels": "Center + Levels",
     "levelsautocover": "Levels Auto Cover",
-    "simbuls-cover-calculator": "Simbul's Cover Calculator",
     "tokencover": "Alternative Token Cover",
     "simplecover5e": "Simple Cover 5e",
     "expandedHints": {
       "none": "Walls do not block ranged attack checks.",
-      "center": "Check line of sight from token center to target center. If a wall blocks the line, the attack is blocked.",
-      "centerLevels": "Center-to-center check using the Levels module to determine wall blocking LOS. Also uses Levels volumetric templates for template targeting. Requires the Levels module.",
+      "center": "Check the line from token center to target center. If a wall that blocks movement crosses it (total cover), the attack is blocked; darkness and walls that only block sight do not block it. Cross-elevation lines are also tested against region surfaces.",
       "levelsautocover": "Use the Levels Auto Cover module to calculate cover. Total cover blocks the attack. Requires the Levels Auto Cover module.",
-      "simbuls-cover-calculator": "Use Simbul's Cover Calculator module to calculate cover. Total cover blocks the attack. Requires the Simbul's Cover Calculator module.",
       "tokencover": "Use the Alternative Token Cover module to calculate cover. Total cover blocks the attack. Requires the Alternative Token Cover module.",
       "simplecover5e": "Use the Simple Cover 5e module to calculate cover. Total cover blocks the attack. Requires the Simple Cover 5e module."
     }
   },
-  "midi-qol.NearbyAllyRanged.Name": "(House Rule) Ranged Attacks at foes near allies have disadvantage",
-  "midi-qol.WallsBlockRangeOptions": {
-    "none": "No",
-    "center": "Center Check",
-    "centerLevels": "Center + Levels"
+  "midi-qol.VisionTestHeight.Name": "Vision test point height",
+  "midi-qol.VisionTestHeight.Hint": "Which elevation to test for token visibility. Affects both Foundry's rendering and midi's vision checks.",
+  "midi-qol.SurfaceOcclusion.Name": "Occlude upper floor surfaces",
+  "midi-qol.SurfaceOcclusion.Hint": "In multi-level scenes, make upper floor surfaces transparent when viewing from a lower floor, even if the token is not directly underneath.",
+  "midi-qol.RulesAlwaysApplied.Name": "Rules always applied",
+  "midi-qol.RulesAlwaysApplied.Hint": "These apply whether or not optional rules are enabled below.",
+  "midi-qol.ShowAttackRollDetails.Name": "Show attack roll details",
+  "midi-qol.ShowAttackRollDetails.Hint": "Icons beside an attack roll's total for the unusual things in it (flanking, a target's granted bonus, an effect's bonus, exhaustion), and a tooltip on the total listing every term of the roll.",
+  "midi-qol.HiddenGroundCue.Name": "Mark lower floors where creatures can't be seen",
+  "midi-qol.HiddenGroundCue.Hint": "In scenes with levels, the floor below is drawn wherever an opening shows it, but a creature standing there is hidden if the floor's edge or a wall blocks the line from your token's eyes. Marks those squares, in the style chosen below.",
+  "midi-qol.HiddenGroundCue.Style.Name": "Hidden ground style",
+  "midi-qol.HiddenGroundCue.Style.Hint": "How squares where creatures can't be seen are marked.",
+  "midi-qol.HiddenGroundCue.Style.tint": "Tint",
+  "midi-qol.HiddenGroundCue.Style.dim": "Dim",
+  "midi-qol.HiddenGroundCue.Style.hatch": "Hatch",
+  "midi-qol.HiddenGroundCue.Style.outline": "Outline",
+  "midi-qol.HiddenGroundCue.Style.hatchOutline": "Hatch and outline",
+  "midi-qol.HiddenGroundCue.Color.Name": "Hidden ground colour",
+  "midi-qol.HiddenGroundCue.Color.Hint": "Colour of the tint, hatch and outline (Dim is always black).",
+  "midi-qol.HiddenGroundCue.Opacity.Name": "Hidden ground opacity",
+  "midi-qol.HiddenGroundCue.Opacity.Hint": "How strongly the squares are marked.",
+  "midi-qol.VisionTestHeightOptions": {
+    "center": "Center",
+    "top": "Top",
+    "expandedHints": {
+      "center": "Test visibility at the token's center height (Foundry default: elevation + depth/2).",
+      "top": "Test visibility at the top of the token (elevation + depth). Affects both the source token's vision origin and target test points. Useful for multi-level scenes where tokens near floor edges should be more visible."
+    }
   },
+  "midi-qol.TemplateOriginHeight.Name": "Template Origin Height",
+  "midi-qol.TemplateOriginHeight.Hint": "The height of the caster that areas starting from the caster (a breath cone, a line, Thunderwave) are measured from, and areas placed at a point when Height of Areas Placed at a Point is Caster's height: a sphere is centred on it, a cylinder, cube or line stands on it. An activity can override this in its Region settings.",
+  "midi-qol.TemplatePlacedOrigin.Name": "Height of Areas Placed at a Point",
+  "midi-qol.TemplatePlacedOrigin.Hint": "Where an area placed at a point within range (Fireball, Moonbeam, Flame Strike, a wall) is measured from: the floor of the level it is placed on, or the caster's height (Template Origin Height). Areas that start from the caster (a breath cone, a line, Thunderwave) always use the caster's height. Every area stays between the floor and ceiling of its level. An activity can override this on its Region Behavior tab.",
+  "midi-qol.TemplatePlacedOriginOptions": {
+    "floor": "Floor of the level",
+    "caster": "Caster's height",
+    "expandedHints": {
+      "floor": "A sphere is centred on the floor, a cylinder or wall stands on it: an area aimed at the ground reaches creatures there whatever height the caster is at.",
+      "caster": "Measured from the caster as Template Origin Height says, for an area aimed at a point level with the caster (flying creatures)."
+    }
+  },
+  "midi-qol.TemplateOriginHeightOptions": {
+    "base": "Caster's base",
+    "top": "Caster's top",
+    "eye": "Caster's eye level",
+    "expandedHints": {
+      "base": "The caster token's elevation.",
+      "top": "The caster token's elevation plus its height.",
+      "eye": "The caster's vision height, as used for its line of sight (Vision Test Height, or the token's vision source height)."
+    }
+  },
+  "midi-qol.NearbyAllyRanged.Name": "(House Rule) Ranged Attacks at foes near allies have disadvantage",
   "midi-qol.CoverCalculation.Name": "Calculate Cover",
-  "midi-qol.CoverCalculation.Hint": "Calculate AC bonus for targets in cover - settings taken from the selected module",
+  "midi-qol.CoverCalculation.Hint": "Calculate AC bonus for targets in cover - settings taken from the selected module. Unless None, a target with total cover (the Total Cover status, or the module's) can't be targeted.",
+  "midi-qol.TargetsTotalCover": "{name}: {targets} has total cover and can't be targeted",
   "midi-qol.CoverCalculationOptions": {
     "none": "None",
-    "simbuls-cover-calculator": "Simbul's Cover Calculator",
+    "dnd5eStatus": "dnd5e cover status only",
     "simplecover5e": "Simple Cover 5e",
     "levelsautocover": "Levels Auto Cover",
     "tokencover": "Alternative Token Cover"
@@ -636,23 +705,19 @@
   "midi-qol.NearbyAllyRanged.Hint": "Ranged Attacks with allies nearby (5 feet) to the target have disadvantage for targets smaller than this (w*h). 0 disables",
   "midi-qol.Incapacitated.Name": "When an Incapacitated actor takes an action, MidiQOL should",
   "midi-qol.IncapacitatedOptions": {
-    "nothing": "Do nothing",
+    "nothing": "Allow it",
     "enforce": "Enforce no actions",
     "warn": "Post a warning only"
   },
-  "midi-qol.RemoveHiddenInvis.Name": "Attacking removes hidden (use CE/CV/CUB/core foundry specialStatus )",
   "midi-qol.CriticalSaves.Name": "(House Rule) Critical/Fumble always succeed/fail for saving throws",
   "midi-qol.MaxDRValue.Name": "(House rule) Enabling this means that only the most effective Damage Reduction will apply. Off means DR accumulates",
-  "midi-qol.DRAllPerDamageDetail.Name": "(House Rule) DRALL (DR.rwak/...) is deducted from BOTH attack damage and Other damage",
-  "midi-qol.DRAllPerDamageDetail.Hint": "Unchecked means DRALL applies just once to the total damage",
   "midi-qol.invisible": "Invisible",
   "midi-qol.hidden": "Hiding",
-  "midi-qol.nevertarget": "Never Target",
-  "midi-qol.DamageCardMultHeader": "Mult",
   "midi-qol.DamageCardUndoHeader": "Undo",
+  "midi-qol.DamageCardViewAsPlayer": "View as player",
+  "midi-qol.DamageCardPlayerView": "Player view",
+  "midi-qol.DamageCardPlayerViewHidden": "Player view (not shown to players)",
   "midi-qol.DamageCardApplyHeader": "Apply",
-  "midi-qol.DamageCardCalc": "Calc",
-  "midi-qol.DamageCardHeal": "Heal",
   "midi-qol.DamageCardAll": "All",
   "midi-qol.StatsTitle": "Roll Statistics",
   "midi-qol.RollStats": "Statistics",
@@ -672,16 +737,9 @@
   "midi-qol.stats.Saves": "Saves",
   "midi-qol.stats.Session": "Session",
   "midi-qol.stats.Lifetime": "Lifetime",
-  "midi-qol.stats.rolls": "rolls",
-  "midi-qol.stats.crits": "crits",
   "midi-qol.stats.fumbles": "fumbles",
-  "midi-qol.stats.hits": "hits",
   "midi-qol.stats.nat20s": "nat 20s",
   "midi-qol.stats.Avg": "Avg",
-  "midi-qol.stats.Applied": "Applied",
-  "midi-qol.stats.total": "total",
-  "midi-qol.stats.pass": "pass",
-  "midi-qol.stats.fail": "fail",
   "midi-qol.stats.ItemBreakdown": "Item Breakdown",
   "midi-qol.stats.Item": "Item",
   "midi-qol.stats.Rolls": "Rolls",
@@ -702,8 +760,6 @@
   "midi-qol.stats.Taken": "Taken",
   "midi-qol.stats.conc": "Conc",
   "midi-qol.stats.death": "Death",
-  "midi-qol.stats.rolled": "Rolled",
-  "midi-qol.stats.applied": "Applied",
   "midi-qol.stats.NoStats": "No statistics recorded yet.",
   "midi-qol.stats.SettingsSection": "Settings",
   "midi-qol.stats.ExportSection": "Export",
@@ -731,20 +787,17 @@
   "midi-qol.UsePlayerPortrait.Name": "Use Actor portrait in chat cards",
   "midi-qol.UsePlayerPortrait.Hint": "For Actors of type character use the actor portrait instead of the token image in midi-qol chat cards",
   "midi-qol.DistanceIncludesHeight.Name": "Include height difference in distance calculations",
+  "midi-qol.MountedUseMountSpace.Name": "Mounted creatures use their mount's space",
+  "midi-qol.MountedUseMountSpace.Hint": "Range and reach of a rider are measured from its mount's space, as are attacks against it. A rider is a token with flags.midi-qol.mount set to its mount's token id, or a Rideable rider (familiars included, grappled tokens not). Riders of a Rideable mount that lets riders move within it use their own space.",
   "midi-qol.DistanceMeasurement.Name": "Distance measurement method",
   "midi-qol.DistanceMeasurement.Hint": "How to measure distance between tokens. 'Default' uses Foundry's core measurement (center-to-center via measurePath). 'Grid Square Centers' uses the closest grid square centers with midi-qol processing. 'Token Perimeters' uses the closest points on token edges (more accurate for large tokens).",
   "midi-qol.DistanceMeasurementOptions.default": "Default (Foundry Core)",
   "midi-qol.DistanceMeasurementOptions.center": "Grid Square Centers",
   "midi-qol.DistanceMeasurementOptions.perimeter": "Token Perimeters",
   "midi-qol.NoSocketLib": "Midi-qol requires socketlib installed and enabled",
-  "midi-qol.chatlogPruneWarning": "Warning",
-  "midi-qol.chatlogPruneDeprecated": "Midi-qol's built-in chat log pruning is deprecated. It will be removed in version 13.1.",
-  "midi-qol.chatlogPruneInstallHint": "Please install and activate the 'chatlog-prune' module. Remember to activate chat log pruning in the module settings.",
-  "midi-qol.chatlogPruneEnableHint": "The 'chatlog-prune' module is installed but chat log pruning is not enabled. Please activate it in the chatlog-prune module settings.",
-  "midi-qol.confirm": "Confirmation Dialog",
+  "midi-qol.ModuleTooOld": "Midi-qol: {title} {version} is older than {required}, the version midi-qol needs, so midi-qol isn't using it. Update {title}.",
   "midi-qol.ExportConfig": "Export midi-qol settings to json file",
   "midi-qol.ImportConfig": "Import midi-qol settings from json file",
-  "midi-qol.flags.midi-qol.bardicInspiration": "Bardic Inspiration",
   "midi-qol.ExportJSon": "Export Roll Stats to Json file",
   "midi-qol.ExportCSV": "Export Roll Stats to CSV file",
   "midi-qol.AutoCEEffectsOptions": {
@@ -755,8 +808,6 @@
   },
   "midi-qol.AutoCEEffects.Name": "Apply Convenient Effects",
   "midi-qol.AutoCEEffects.Hint": "Apply convenient effects which match activity name (if no match, item name) when item used. Requires auto apply active effects enabled as well.",
-  "midi-qol.BonusACCover": "AC Cover",
-  "midi-qol.NoChangelogs": "Midi-qol supports and recommends the ChangeLogs or Module Manager+ modules to show you any changes since you last updated",
   "midi-qol.ActiveDefenceString": "Active Defence",
   "midi-qol.ActiveDefence.Name": "Active Defence",
   "midi-qol.ActiveDefenceModifier.Name": "Active Defence Modifier",
@@ -766,10 +817,6 @@
   "midi-qol.ActiveDefenceDC.Hint": "If set the active defence DC will be shown in the chat card",
   "midi-qol.ActiveDefenceShow.Name": "Default display for active defence rolls",
   "midi-qol.ActiveDefenceShow.Hint": "If set to 'Self Roll' the roll will be hidden from the GM regardless of other settings",
-  "midi-qol.GMHide3dDice.Name": "Hide GM attack/damage/saving throw 3d dice rolls - overrides other settings (merge card only)",
-  "midi-qol.GhostRolls.Name": "For attack/damage rolls display with 'dice so nice ghost rolls' rather than hiding the roll (merge card only)",
-  "midi-qol.convenientEffectsOn": "Apply Convenient Effect",
-  "midi-qol.convenientEffectsOff": "Don't Apply Convenient Effect",
   "midi-qol.ConsumeResource.Name": "Skip consume resource dialog",
   "midi-qol.ConsumeResource.Hint": "If set skip the consume resource dialog (consuming a default resource/spell slot and place templates) unless no spell slot of the correct level is available, or the Advantage + Disadvantage keys are pressed when clicking",
   "midi-qol.ConsumeResourceOptions": {
@@ -792,23 +839,19 @@
   "midi-qol.NonAdamantinePhysical": "Non-Adamantine Physical",
   "midi-qol.NonMagicalPhysical": "Non-Magical Physical",
   "midi-qol.Physical": "Physical Damage",
+  "midi-qol.NonPhysical": "Non-Physical Damage",
   "midi-qol.Magical": "Magical Damage",
   "midi-qol.NonMagical": "Non-Magical Damage",
   "midi-qol.SpellDamage": "Spell Damage",
   "midi-qol.NonSpellDamage": "Non-Spell Damage",
-  "midi-qol.ConditionHeader": "Activation Conditions",
-  "midi-qol.ItemActivationCondition.Name": "Item use allowed if true (Deprecated)",
-  "midi-qol.ReactionActivationCondition.Name": "Reaction will be triggered if true (Deprecated)",
-  "midi-qol.OtherActivationCondition.Name": "Other Formula will be rolled if true (Deprecated)",
   "midi-qol.HPUpdated": "HP Updated",
   "midi-qol.HPNPCUpdated": "NPC HP Updated",
   "midi-qol.HPNotUpdated": "HP Not Updated",
   "midi-qol.reactionDamaged": "Damaged",
   "midi-qol.reactionManual": "Manual",
   "midi-qol.reactionPreAttack": "Pre Attack Roll",
-  "midi-qol.ddbGL.Name": "Enable ddb-game-log support",
-  "midi-qol.ddbGL.Hint": "Accept attack/damage/saving throws from ddb-game-log to trigger midi workflows in foundry",
   "midi-qol.ShowReactionChatMessage.Name": "Show Chat prompt for reactions",
+  "midi-qol.reactionFlavorAttack": "{actorName} is attacked by {itemName} and can use a reaction",
   "midi-qol.reactionFlavorHit": "{actorName} is hit by {itemName} and can use a reaction",
   "midi-qol.reactionFlavorTargeted": "{actorName} is targeted by {itemName} and can use a reaction",
   "midi-qol.reactionFlavorMiss": "{actorName} is missed by {itemName} and can use a reaction",
@@ -821,16 +864,11 @@
   "midi-qol.reactionFlavorSave": "{actorName} must save because of {itemName} and can use a reaction",
   "midi-qol.reactionFlavorSaveFail": "{actorName} failed a save because of {itemName} and can use a reaction",
   "midi-qol.reactionFlavorSaveSuccess": "{actorName} succeeded on a save because of {itemName} and can use a reaction",
-  "midi-qol.reactionFlavorMoved": "isMoved",
+  "midi-qol.reactionFlavorMoved": "{actorName} is moving and can use a reaction",
   "midi-qol.reactionUsed": "Reaction used",
   "midi-qol.bonusActionUsed": "Bonus Action used",
-  "midi-qol.AccelKeysOverride.Name": "Midi-qol speed keys override others",
-  "midi-qol.AccelKeysOverride.Hint": "If set midi will always use the speed key mappings for advantage/disadvantage, instead of deferring to better rolls (for example)",
-  "midi-qol.NoWorkflow": "No workflow for item {itemName}",
   "midi-qol._comment for translators_DeferText": "The text below is searched for by midi in the onUseMacro field in item data. If you change it every item with an onUseMacro will need to be changed to match",
-  "midi-qol.DeferText": "[Defer]",
   "midi-qol._comment for translators_ItemMacroText": "The text below is searched for by midi in the onUseMacro field in item data. If you change it every item with an onUseMacro will need to be changed to match",
-  "midi-qol.ItemMacroText": "ItemMacro",
   "midi-qol.TargetConfirmationConfig.Name": "Target Confirmation",
   "midi-qol.TargetConfirmationConfig.Hint": "When rolling an item confirm targets before completing",
   "midi-qol.TargetConfirmation.Name": "Target Confirmation",
@@ -840,34 +878,21 @@
   "midi-qol.AddDead.Hint1": "Player Controlled",
   "midi-qol.AddDead.Hint2": "GM Controlled",
   "midi-qol.markDefeated": "Mark defeated in combat tracker",
+  "midi-qol.Stanched": "{name}: {effects} stanched",
+  "midi-qol.EnforceDeathSaves.Name": "Enforce death saves",
+  "midi-qol.EnforceDeathSaves.Hint": "A character at 0 hit points that takes damage suffers a death saving throw failure, two from a critical hit, and three (death) if the damage equals or exceeds its hit point maximum. A character dropped to 0 hit points dies if the damage left over equals or exceeds its hit point maximum (massive damage). At three it is marked dead as for a failed death save; undo on the damage card restores the count and status.",
   "midi-qol.AddDeadOptions": {
     "none": "Do Not Update",
     "overlay": "Add effect as overlay",
     "normal": "Add effect as icon"
   },
-  "midi-qol.Wounded": "Wounded",
   "midi-qol.AddWounded.Name": "Add effect when hp falls below %",
   "midi-qol.AddWounded.Hint": "Add Selected status when HP are less than or equal to specified percentage of max. 0 disables",
-  "midi-qol.debugCallTiming.Name": "Log execution timing",
-  "midi-qol.debugCallTiming.Hint": "Provide some log information about how long things take",
   "midi-qol.autoFailFriendly": "Auto Fail Friendly",
-  "midi-qol.FailFriendly": "Friends Fail",
-  "midi-qol.SaveFriendly": "Friends Save",
-  "midi-qol.OffHandWeapon": "Off Hand",
   "midi-qol.RollToggle.Hint": "Toggle fast/auto roll setting for attack/damage/ability Checks while held",
   "midi-qol.RollToggle.Name": "Roll Toggle",
-  "midi-qol.FastForward.Hint": "Fast forward all rolls while held",
-  "midi-qol.FastForward.Name": "Fast Forward",
-  "midi-qol.KeysAdvantage.Hint": "Roll with advantage",
-  "midi-qol.KeysDisadvantage.Hint": " Roll with disadvantage",
-  "midi-qol.KeysCritical.Hint": "Roll critical damage (from chat card only)",
   "midi-qol.KeysVersatile.Hint": "Roll Versatile Damage",
-  "midi-qol.KeysOther.Hint": "Roll Other formula as damage",
-  "midi-qol.FixStickyKeys.Name": "Fix sticky alt/ctrl/shift",
-  "midi-qol.FixStickyKeys.Hint": "If set midi will attempt to resolve alt/ctrl/shift being stuck 'on'",
-  "midi-qol.DisplaySaveAdvantage.Name": "Display if save had Advantage/Disadvantage",
   "midi-qol.QuickSettingsBlurb": "Quick settings let you set a combination of settings at once.<br>When one of the buttons below is pushed the changes are immediately made to your settings<br>A list of changes is displayed once the application is complete<br>Suggestions for improvements welcome",
-  "midi-qol.Reaction.Title": "Reaction Processing",
   "midi-qol.GMDoReactionsOptions": {
     "all": "On",
     "allMI": "On + Magic Items",
@@ -891,8 +916,6 @@
   "midi-qol.GMDoReactions.Name": "Check NPC/GM reactions",
   "midi-qol.ReactionTimeout.Name": "Reaction check timeout",
   "midi-qol.ReactionTimeout.Hint": "How long to wait before assuming no reaction has been taken",
-  "midi-qol.NoOptionalRules.Name": "No optional rules",
-  "midi-qol.NoOptionalRules.Hint": "Disable optional rules for this roll",
   "midi-qol.RecordAOO.Name": "Record Attacks of Opportunity",
   "midi-qol.RecordAOO.Hint": "When an actor makes an attack and it is not their turn in the combat tracker - mark their reaction used",
   "midi-qol.RecordAOOOptions": {
@@ -903,7 +926,6 @@
   "midi-qol.EnforceReactions.Name": "Enforce Reactions",
   "midi-qol.EnforceReactions.Hint": "Prompt when using reaction items if a reaction has already been used this round",
   "midi-qol.EnforceBonusActions.Name": "Enforce Bonus Actions",
-  "midi-qol.EnforceBonusActions.Hint": "Prompt when using bonus action items if a bonus action already used this round",
   "midi-qol.EnforceReactionsOptions": {
     "none": "Do not check",
     "displayOnly": "Display status icon",
@@ -945,9 +967,25 @@
     }
   },
   "midi-qol.Flanked": "Flanked",
+  "midi-qol.ActivityStatuses.Label": "Statuses Applied",
+  "midi-qol.ActivityStatuses.Hint": "Applied to the targets directly, the same status the token HUD toggles, with the activity's effects: if the save fails, or whatever the save; for an attack, only on a hit either way. Tied to concentration like the effects. A creature that already has the status keeps it.",
+  "midi-qol.ActivityStatuses.Add": "Add Status",
+  "midi-qol.ActivityStatuses.Delete": "Remove Status",
+  "midi-qol.ActivityStatuses.Status": "Status",
+  "midi-qol.ActivityStatuses.SpecialDuration": "Also Ends On",
+  "midi-qol.ActivityStatuses.AddDuration": "Add…",
+  "midi-qol.ActivityStatuses.DeleteDuration": "Remove",
+  "midi-qol.ActivityStatuses.OnSave": "Apply",
+  "midi-qol.ActivityStatuses.OnFailedSave": "If the save fails",
+  "midi-qol.ActivityStatuses.WhateverTheSave": "Whatever the save",
+  "midi-qol.InvisibleBrief": "Invisible (until it attacks, casts a spell or deals damage)",
   "midi-qol.Flanking": "Flanking",
+  "midi-qol.AttackTerm.RollBonus": "Roll Bonus",
+  "midi-qol.AttackTerm.Situational": "Situational",
+  "midi-qol.AttackTerm.Bonus": "Bonus",
+  "midi-qol.AttackTerm.Other": "Other",
   "midi-qol.FlankingBonus.Name": "Flanking Bonus Type",
-  "midi-qol.FlankingBonus.Hint": "When flanking is detected, grant advantage (default) or reduce the target's effective AC by a fixed amount.",
+  "midi-qol.FlankingBonus.Hint": "When flanking is detected, grant advantage (default) or add a fixed bonus to the attack roll. Flanking applies to melee attacks against a single target (with Roll a separate attack per target, each roll counts).",
   "midi-qol.SharpShooter": "Sharpshooter",
   "midi-qol.SpellSniper": "Spell Sniper",
   "midi-qol.FlankingRequiresVisibility.Name": "Flanking requires target can sense flanker",
@@ -960,14 +998,13 @@
   "midi-qol.FlankingBonusOptions.3": "+3 to hit",
   "midi-qol.FlankingBonusOptions.4": "+4 to hit",
   "midi-qol.FlankingBonusOptions.5": "+5 to hit",
-  "midi-qol.FlankingLabel": "Flanking",
   "midi-qol.RollAlternate.Name": "Move roll formula to tooltip",
-  "midi-qol.RollAlternate.Hint": "Use alternate roll display on merge card moving the roll formula to the tooltip and optionally add advantage attribution",
+  "midi-qol.RollAlternate.Hint": "Move the roll formula into the roll's expanded breakdown. The advantage attribution options also list the sources of advantage/disadvantage there; they are deprecated, as the info icon on the roll's label shows them.",
   "midi-qol.RollAlternateOptions": {
     "off": "default tooltip",
     "formula": "Formula -> tooltip",
-    "adv": "Advantage Attribution",
-    "formulaadv": "Formula -> tooltip + adv attribution"
+    "adv": "Advantage Attribution (deprecated)",
+    "formulaadv": "Formula -> tooltip + adv attribution (deprecated)"
   },
   "midi-qol.OptionalCritRule.Name": "(House Rule) Critical Roll Margin",
   "midi-qol.OptionalCritRule.Hint": "Attack Rolls this much above AC are critical. -1 disables",
@@ -976,13 +1013,9 @@
   "midi-qol.ActorOnUseMacros": "Actor On Use Macros",
   "midi-qol.MacroPass": "Macro Pass",
   "midi-qol.MacroName": "Macro Name",
-  "midi-qol.DamageRolled": "Rolled",
-  "midi-qol.DamageApplied": "Applied",
+  "midi-qol.MacroNameDefault": "Blank: this item's or activity's macro",
   "midi-qol.DamageDealt": "dealt",
-  "midi-qol.HealingRolled": "Healing Rolled",
-  "midi-qol.HealingApplied": "Healing Applied",
   "midi-qol.Healed": "healed",
-  "midi-qol.FumbleThreshold": "Fumble Threshold",
   "midi-qol.ActionSpecialDurationImmediate.Name": "Expire 1Hit/1Attack/1Action on roll",
   "midi-qol.ActionSpecialDurationImmediate.Hint": "Don't wait for damage roll before expiring attack/hit/action special duration effects",
   "midi-qol.IgnoreSpellReactionRestriction.Name": "Allow any reaction spell to be used",
@@ -998,10 +1031,6 @@
   "midi-qol.AutoUndoTransformations.Name": "Auto undo transformations on effect/concentration expiry/removal",
   "midi-qol.AutoUndoTransformations.Hint": "When transforming a target add an effect/concentration to the caster that tracks the transformations and automatically revert the target to their original form on expiry/concentration removal",
   "midi-qol.AttackPerTarget.Name": "Roll a separate attack per target",
-  "midi-qol.SkillAbilityCheckAdvantage.Name": "Ability Check Advantage gives Skill Advantage",
-  "midi-qol.SkillAbilityCheckAdvantage.Hint": "If an actor has advantage/disadvantage on ability checks, skills based on that ability also have advantage/disadvantage",
-  "midi-qol.ignoreTotalCover": "No Full cover (Deprecated)",
-  "midi-qol.InitPromptTitle": "Initiative Roll",
   "midi-qol.HighlightSuccess.Name": "Color code Hit/Miss/Save Display",
   "midi-qol.HighlightSuccess.Hint": "When displaying hits/misses, hits/saves are in green and misses/failed saves in red",
   "midi-qol.HighLightCriticalAttackOnly.Name": "Only highlight critical/fumble hits",
@@ -1016,6 +1045,33 @@
   "midi-qol.VitalityDeathRequires.VitalityAndHP": "Vitality of 0 AND HP of 0",
   "midi-qol.AutoRerollInitiative.Name": "Auto reroll initiative",
   "midi-qol.AutoRerollInitiative.Hint": "Auto reroll initiative for all combatants at the start of a new round. Warning: can break round/turn effect expiry",
+  "midi-qol.Overlaps.Title": "midi-qol: possible setting conflicts",
+  "midi-qol.Overlaps.Intro": "These settings may conflict.",
+  "midi-qol.Overlaps.OpenTroubleShooter": "Open TroubleShooter",
+  "midi-qol.Overlaps.Dismiss": "Don't remind me",
+  "midi-qol.Overlaps.Dismissed": "midi-qol: these overlaps won't be reported again unless the systems involved change.",
+  "midi-qol.Overlaps.Acknowledged": "dismissed",
+  "midi-qol.Overlaps.wounded.Feature": "Wounded / bloodied marker",
+  "midi-qol.Overlaps.wounded.Advice": "A wounded creature gets a marker from each system. Turn all but one off.",
+  "midi-qol.Overlaps.dead.Feature": "Dead / unconscious marker",
+  "midi-qol.Overlaps.dead.Advice": "Each system marks a creature at 0 HP, and they can disagree (e.g. dead and unconscious). Turn all but one off.",
+  "midi-qol.Overlaps.deadStatusMissing.Feature": "Status for HP = 0 not available",
+  "midi-qol.Overlaps.deadStatusMissing.Advice": "midi's Add effect when HP = 0 is set to use a status that no longer exists (e.g. hidden in Custom D&D 5e's Conditions config), so nothing is added at 0 HP. Show the status again, or choose an available one in midi's Mechanics settings.",
+  "midi-qol.Overlaps.Settings.statusMissing": "dead / unconscious status hidden or removed",
+  "midi-qol.Overlaps.StatusEffects": "Status effects",
+  "midi-qol.Overlaps.initiative.Feature": "Initiative rerolled each round",
+  "midi-qol.Overlaps.initiative.Advice": "Initiative is rolled twice each round. Turn one off; TroubleShooter Auto Fix turns off midi Auto reroll initiative, which can also break round/turn effect expiry.",
+  "midi-qol.Overlaps.averageDamage.Feature": "Average damage",
+  "midi-qol.Overlaps.averageDamage.Advice": "Custom D&D 5e's Average damage replaces the damage roll, so midi applies no damage. Use midi's 'All damage/critical rolls are average results' instead (same choices) and set Custom D&D 5e's to neither. TroubleShooter's Auto Fix does both.",
+  "midi-qol.Overlaps.Settings.customAverageDamage": "Average damage",
+  "midi-qol.Overlaps.damageReplaced.Feature": "Damage rolled outside midi",
+  "midi-qol.Overlaps.damageReplaced.Advice": "Custom D&D 5e Mob and Probabilistic damage replace the attack and damage, so midi applies no damage for those uses. Turn them off to keep midi damage application; TroubleShooter Auto Fix turns both off.",
+  "midi-qol.Overlaps.Settings.customApplyBloodied": "Bloodied: apply status",
+  "midi-qol.Overlaps.Settings.customApplyDead": "Apply Dead / Apply Unconscious",
+  "midi-qol.Overlaps.Settings.monksAutoDefeated": "Auto defeated",
+  "midi-qol.Overlaps.Settings.customRerollInitiative": "Reroll initiative each round / Speed factor initiative",
+  "midi-qol.Overlaps.Settings.midiDamage": "damage application",
+  "midi-qol.Overlaps.Settings.customDamage": "Mob / Probabilistic damage",
   "midi-qol.RollChecksBlind.Name": "Which ability checks are rolled blind",
   "midi-qol.RollSavesBlind.Name": "Which ability saves are rolled blind",
   "midi-qol.RollSkillsBlind.Name": "Which skill checks are rolled blind",
@@ -1023,18 +1079,23 @@
     "Name": "Support undoing item rolls",
     "Hint": "If enabled midi will store undo data for all item/activity rolls. Undo via MidiQOL.undoMostRecentWorkflow()",
     "title": "Undo workflow",
-    "actorName": "Actor name",
-    "itemName": "Item name",
-    "targetName": "Target name",
     "removeFirstWorkflow": "Remove Top/Most Recent Workflow From List (WARNING)",
     "undoFirstWorkflow": "Undo Top/Most Recent Workflow From List",
     "GMOnly": "Only the GM can undo workflows"
   },
-  "midi-qol.cubNotSupported": "Combat Utility Belt will not be migrated to version 11. Midi will remove support for CUB in midi version 11.1.0",
   "midi-qol.ContestedRoll": "Contested Roll",
+  "midi-qol.DamageRollFailed": "{item}: the damage roll failed and the use was stopped ({error})",
+  "midi-qol.UseWeakReferences.Name": "Use Weak References for Workflows",
+  "midi-qol.UseWeakReferences.Hint": "Use WeakReferences to store workflows - should save some memory. A workflow that is dropped is rebuilt from its chat card when needed.",
+  "midi-qol.InvalidMessages.Problem": "{count} chat messages of midi's types fail their data model: Foundry leaves them out of the chat log and Clear Chat Log can't remove them",
+  "midi-qol.InvalidMessages.Fixer": "Delete them (they can't be shown or used)",
+  "midi-qol.InvalidMessages.GMOnly": "Only a GM can delete chat messages",
+  "midi-qol.InvalidMessages.Deleted": "Deleted {count} invalid chat messages",
+  "midi-qol.UseFailed": "{item}: the use failed with an error and was stopped ({error}). The console has the details.",
+  "midi-qol.ContestWaiting": "Waiting for {name} ({roll})",
+  "midi-qol.ContestNoResult": "{flavor}: no result, a roll was not made",
   "midi-qol.versus": "versus",
   "midi-qol.Skipped": "Skipped",
-  "midi-qol.ExportTroubleShooting": "Export Trouble Shooting Data",
   "midi-qol.DependentsExplorer": {
     "Title": "Dependents Explorer",
     "Name": "Dependents Explorer",
@@ -1052,7 +1113,6 @@
     "TypeScene": "Scenes",
     "TypeCombatant": "Combatants",
     "On": "on",
-    "Transfer": "Transfer effect",
     "DeleteParent": "Delete this parent document",
     "DeleteDependent": "Delete this dependent document",
     "ConfirmDelete": "Confirm Delete",
@@ -1108,7 +1168,7 @@
   },
   "midi-qol.GriddedGridless.Name": "Gridless Grid",
   "midi-qol.GridlessFudge.Name": "Fudge factor",
-  "midi-qol.GridlessFudge.Hint": "Subtract the fudge factor from the measured distance when checking range. Specified in grid scale units, i.e. ft/m",
+  "midi-qol.GridlessFudge.Hint": "Subtracted from measured distances when checking range, on every grid type. Edge-to-edge token distances never drop below one grid unit; centre-to-centre and path distances can reach 0. Specified in grid scale units, i.e. ft/m",
   "midi-qol.GriddedGridless.Hint": "If set midi will use the square grid for all distance calculations in gridless scenes",
   "midi-qol.targetConfirmationPosition": "Target Confirmation Position",
   "midi-qol.TargetConfirmationEnabled": "Enable Target Confirmation",
@@ -1125,6 +1185,8 @@
   "midi-qol.TargetConfirmationAllies": "Confirm targets if any target is an ally",
   "midi-qol.OutOfRange": "Out of Range",
   "midi-qol.TemplateOutOfRange": "Template placement is out of range",
+  "midi-qol.SingleDamageCalculation.Name": "Single Damage Calculation",
+  "midi-qol.SingleDamageCalculation.Hint": "Calculate base, other and bonus damage in one pass. Damage modification (dm) and midi damage reduction are budgets shared across all of an activity's damage rather than being applied once per damage category. Disable to restore the per-category behaviour.",
   "midi-qol.SaveDROrder.Name": "Damage Reduction Save Order",
   "midi-qol.SaveDROrder.Hint": "Order in which damage reduction is applied.<br>dm.midi is midi specific damage reduction. <br>dm is dnd5e damage reduction",
   "midi-qol.SaveDROrderOptions": {
@@ -1132,18 +1194,15 @@
     "SaveDRDr": "Saves -> dm.midi/dm.dnd5e -> (dr/dv/di)",
     "SaveDrDR": "Saves -> dm -> (dr/dv/di) -> dm.midi"
   },
-  "midi-qol.WaitingForPreviousWorkflow": "Previous roll of {name} has not completed.",
-  "midi-qol.ResolvePreviousWorkflow": "Choose what to do with the previous roll",
+  "midi-qol.AmmunitionPerTargetOptions": {
+    "default": "One per attack roll",
+    "use": "One per use",
+    "target": "One per target"
+  },
   "midi-qol.ConfirmTargetOptions": {
     "default": "Midi Settings",
     "always": "Always",
     "never": "Never"
-  },
-  "midi-qol.SaveDamageOptions": {
-    "default": "Midi Settings",
-    "fulldam": "Full Damage",
-    "halfdam": "Half Damage",
-    "nodam": "No Damage"
   },
   "midi-qol.MidiSettings": "Midi Settings",
   "midi-qol.ConcentrationIncapacitatedConditionCheck.Name": "Remove concentration when incapacitated status applied",
@@ -1163,7 +1222,6 @@
   "midi-qol.emanationTemplate.counted.other": "Emanation No Template",
   "midi-qol.AddFakeDice.Name": "Add fake dice to GM Dice So Nice rolls",
   "midi-qol.AddFakeDice.Hint": "Adds random extra dice to the DSN animation so players can't count dice to deduce modifiers.",
-  "midi-qol.MidiFieldsTab.Name": "Display Midi item fields in a separate tab",
   "midi-qol.UndoChatColor.Name": "Undo Chat Cards Color",
   "midi-qol.UndoChatColor.Hint": "Delete means remove the chat card on undo. Otherwise, the undone chats are recoloured",
   "midi-qol.WaitForDamageApplication.Name": "Wait for damage application",
@@ -1185,9 +1243,6 @@
   "midi-qol.AutoRemoveInstantaneousTemplate.Name": "Auto remove instantaneous templates",
   "midi-qol.AutoRemoveInstantaneousTemplate.Hint": "Templates placed by an item with duration instantaneous are removed at the end of the item roll",
   "midi-qol.ReplaceDefaultActivities.Name": "Replace dnd5e activities with midi-qol equivalents",
-  "midi-qol.ReplaceDefaultActivities.Hint": "Any existing activities, Attack, Damage, Save, Check, Utility will instead use the midi versions. This is required to automate SRD items, otherwise you will need to hand configure every item for midi automation.",
-  "midi-qol.AutoMergeActivityOther.Name": "Auto merge other activity for Midi Attack Activities (Requires Reload)",
-  "midi-qol.AutoMergeActivityOther.Hint": "If an item only has an attack activity and single Damage, Save, Check or Utility it will be merged with the Attack activity",
   "midi-qol.ConfirmAmmunition.Name": "Confirm Ammunition choice when rolling attack - shows attack roll configuration",
   "midi-qol.ActivityNamePrefix.Name": "Activity Prefix",
   "midi-qol.ActivityNamePrefix.Hint": "Prefix midi-qol activities name with Midi. Change requires reload",
@@ -1207,11 +1262,6 @@
     "notFriendly": "Not Friendly"
   },
   "midi-qol.ConfigDialogOptions": {
-    "default": "Midi Settings",
-    "always": "Always show",
-    "never": "Never show"
-  },
-  "midi-qol.ConsumeDialogOptions": {
     "default": "Midi Settings",
     "always": "Always show",
     "never": "Never show"
@@ -1240,16 +1290,12 @@
     "chat": "Default dnd5e behavior",
     "auto": "Auto trigger self targeted activities"
   },
-  "midi-qol.dummyCards.Name": "Always display attack/damage cards for hidden merge cards",
-  "midi-qol.dummyCards.Hint": "(Experimental) For GM rolls (self, private, blind) display an attack/damage roll card which will trigger a 'gm rollsed some dice' card on the players chats. Only for the case that you want the players to know you rolled something, but not what it was",
+  "midi-qol.dummyCards.Name": "Show players when the GM rolls privately",
+  "midi-qol.dummyCards.Hint": "When the GM rolls with a private, self or blind roll mode, other players see the card as a 'rolled some dice' stand-in instead of nothing, so they know a roll was made but not what it was. \"Really hide private/blind/self rolls\" still hides it.",
   "midi-qol.dnd5eConcentrationTrackingDisabled": "<br><strong><center>DND5E Concentration Tracking Disabled</strong><br></center><br><center>Concentration Tracking is disabled in the dnd5e system settings.</center><center>Enable in DND5E settings to enable midi concentration settings</center><br>",
-  "midi-qol.ItemSheetMidiTab": "Midi QoL",
   "midi-qol.AddOnUseMacro": "Add On-Use Macro",
   "midi-qol.CustomMacro": "Custom Macro",
   "midi-qol.SHARED": {
-    "use-condition": {
-      "header": "Midi Conditions"
-    },
     "ignore": {
       "header": "Ignore Damage Traits"
     },
@@ -1264,7 +1310,7 @@
       },
       "effectConditionText": {
         "label": "Active Effect Condition",
-        "hint": "Condition to apply active effects"
+        "hint": "Checked for each target; its effects, including Always Apply ones, apply only where it is true."
       },
       "otherActivityId": {
         "label": "Use Other Activity",
@@ -1286,6 +1332,10 @@
         "ignoreFullCover": {
           "label": "Ignore Full Cover",
           "hint": "Ignore full cover when applying damage/saves"
+        },
+        "targetMustBeSeen": {
+          "label": "Targets you can see",
+          "hint": "Only targets you can see can be targeted (e.g. \"a creature you can see within range\"). Enforced by the Targets you can see setting."
         },
         "chooseEffects": {
           "label": "Choose Effects",
@@ -1317,7 +1367,7 @@
         },
         "autoTargetAction": {
           "label": "Target on template draw",
-          "hint": "When placing a template (e.g. spell) target tokens inside the template. If 'Center + Levels' is set in ranged targeting Levels Volumetric Templates will be used (if installed)"
+          "hint": "When placing a template (e.g. spell) target tokens inside the template. If Levels Volumetric Templates is installed, it does the targeting."
         },
         "automationOnly": {
           "label": "Automation Only",
@@ -1354,6 +1404,18 @@
         "triggeredActivityConfigure": {
           "label": "Show Configure Dialog",
           "hint": "Show the configuration/consume dialog when the triggered activity runs"
+        },
+        "followUp": {
+          "label": "Follow-up Button",
+          "hint": "When another of this item's activities is used, offer this activity as a button on its card, run at the Follow-up Targets (a critical as a critical)"
+        },
+        "followUpTargets": {
+          "label": "Follow-up Targets",
+          "hint": "Who the follow-up runs at. Not offered when that is no one after a use that had targets (an attack that missed, no failed save)"
+        },
+        "followUpCondition": {
+          "label": "Follow-up Condition",
+          "hint": "Offer the button only when this condition is true (evaluated as the use finishes, with the first of the Follow-up Targets as the target)"
         },
         "otherActivityCompatible": {
           "label": "Other Activity Compatible",
@@ -1405,6 +1467,11 @@
             "label": "Modification",
             "short": "Ignore Modification",
             "hint": "Ignore damage modification when applying damage"
+          },
+          "ddi": {
+            "label": "Downgrade Immunity",
+            "short": "Downgrade Immunity",
+            "hint": "Treat damage immunity as resistance (half damage) rather than ignoring it. Ignoring an immunity leaves the target taking full damage."
           }
         },
         "autoCEEffects": {
@@ -1423,15 +1490,11 @@
       "overTimeProperties": {
         "turnChoice": {
           "label": "Turn Choice",
-          "hint": "Start or end of turn",
-          "start": "Start of Turn",
-          "end": "End of Turn"
+          "hint": "Start or end of turn"
         },
         "rollAs": {
           "label": "Roll As",
-          "hint": "Who rolls the overtime activity",
-          "target": "Effect Token",
-          "source": "Source Token"
+          "hint": "Who rolls the overtime activity"
         },
         "saveRemoves": {
           "label": "Save Removes",
@@ -1493,7 +1556,11 @@
       },
       "attackRollPerTarget": {
         "label": "Attack Roll Per Target",
-        "hint": "Roll a separate attack roll for each target. Creates a chat card for each target."
+        "hint": "Roll a separate attack roll for each target, each with its own chat card. The use places its template and confirms its targets first, then attacks each target in turn."
+      },
+      "ammunitionPerTarget": {
+        "label": "Ammunition",
+        "hint": "Ammunition spent when the attack has several targets: one per attack roll, one for the whole use (e.g. a shotgun), or one for each target (e.g. a volley of arrows)."
       },
       "fumbleThreshold": {
         "label": "Fumble Threshold",
@@ -1517,22 +1584,6 @@
     "Title": {
       "one": "Midi Damage",
       "other": "Midi Damage"
-    },
-    "FIELDS": {
-      "damage": {
-        "label": "Damage",
-        "critical": {
-          "label": "Critical Damage",
-          "allow": {
-            "label": "Allow Critical Damage",
-            "hint": "Allow critical damage to be applied"
-          },
-          "bonus": {
-            "label": "Bonus Critical Damage",
-            "hint": "Bonus critical damage to be applied if critical damage is allowed"
-          }
-        }
-      }
     }
   },
   "midi-qol.ENCHANT": {
@@ -1554,37 +1605,18 @@
     }
   },
   "midi-qol.OVERTIME": {
+    "Trigger": "Runs at the chosen turn point for each creature with an effect whose change is flags.midi-qol.ActivityOverTime = {identifier} (this activity's identifier, or its UUID). Add that change to the effect your item applies.",
     "Title": {
-      "one": "Midi Overtime",
       "other": "Midi Overtime"
-    },
-    "extras": {
-      "header": "Midi Overtime Settings"
     },
     "FIELDS": {
       "turnChoice": {
-        "label": "Turn Choice",
-        "hint": "Start or end of turn",
         "start": "Start of Turn",
         "end": "End of Turn"
       },
-      "saveRemoves": {
-        "label": "Save Removes",
-        "hint": "Save removes effect"
-      },
       "rollAs": {
-        "label": "Roll As",
-        "hint": "Who rolls the overtime activity",
         "target": "Effect Token",
         "source": "Source Token"
-      },
-      "removeConditionBeforeActivity": {
-        "label": "Remove effect before rolling",
-        "hint": "It the Remove Condition is met the effect is removed before the activity is rolled"
-      },
-      "removeConditionText": {
-        "label": "Remove Condition",
-        "hint": "Condition to remove effect"
       }
     }
   },
@@ -1627,12 +1659,57 @@
     },
     "AlreadyTransformed": "{name} already Transformed"
   },
-  "midi-qol.fields": {
-    "use-condition-header": "Midi Activity Allow Use Condition",
-    "attack-extras": "Midi Attack Fields",
-    "effects-conditon": "Midi Effect application condition",
-    "force-dialog": "Force Configuration Dialog",
-    "midi-automation-only": "Only use in midi automation"
+  "midi-qol.TELEPORT": {
+    "Title": {
+      "one": "Midi Teleport",
+      "other": "Midi Teleports"
+    },
+    "FIELDS": {
+      "midiTeleport": {
+        "label": "Midi Teleport",
+        "movers": {
+          "label": "Who Teleports",
+          "hint": "Caster and targets: the caster plans their move and you place each target within 5 ft of the caster's destination. Targets: you place each target within the teleport distance of the caster (use a save activity that triggers this one to move only those that fail). Swap: the caster and the first target, within the teleport distance, trade places."
+        },
+        "plan": {
+          "label": "Teleport",
+          "hint": "From the card's button, or during the use, after its effects and damage (you plan and place then; dismissing it leaves the button)."
+        },
+        "blocked": {
+          "label": "Blocked Destination",
+          "hint": "Refuse: an occupied space, a wall, or (if required) a space the caster can't see is refused and you pick again. Fail: the teleport fails for everyone and the item's damage activity is used on the travellers (Dimension Door)."
+        },
+        "requireSight": {
+          "label": "Destination Must Be Seen",
+          "hint": "The caster must be able to see the destination (Misty Step: \"a space you can see\")."
+        }
+      }
+    },
+    "Movers": {
+      "default": "Controlled Tokens (dnd5e)",
+      "caster": "Caster",
+      "casterAndTargets": "Caster and Targets",
+      "targets": "Targets",
+      "swap": "Swap Caster and Target"
+    },
+    "PlanModes": {
+      "button": "From the Card's Button",
+      "auto": "During the Use"
+    },
+    "BlockedModes": {
+      "refuse": "Refuse",
+      "fail": "Fail"
+    },
+    "Blocked": "{name} can't teleport there: {reason}.",
+    "Occupied": "the space is occupied",
+    "InWall": "the space is inside a wall",
+    "BehindWall": "a wall is in the way",
+    "NotSeen": "the caster can't see it",
+    "OutsideScene": "it is outside the scene",
+    "TooFar": "it is too far",
+    "NoSpace": "No free space for {name} next to the destination; it stays where it is.",
+    "NoGM": "{name} wasn't moved: a GM must be online to move a token you don't own.",
+    "Failed": "The teleport fails: a destination is occupied or blocked."
   },
   "midi-qol.BaseDamageFlavor": "Damage",
   "midi-qol.BaseHealingFlavor": "Healing",
@@ -1643,10 +1720,13 @@
   "midi-qol.NoAmmunition": "There are 0 {name} in your inventory",
   "midi-qol.NoAmmunitionAvailable": "There is no ammunition in your inventory.",
   "midi-qol.NoAmmunitionSelected": "You must select the ammunition to use.",
+  "midi-qol.NotEnoughAmmunition": "The attack needs {needed} {name}; there are {quantity} in your inventory",
   "midi-qol.TwoHandedShieldWarning": "Cannot use two-handed or off-hand attack with a shield equipped",
   "midi-qol.otherActivityConsumptionFailed": "{actorName}: {itemName} ({activityName}) - insufficient resources for other activity",
   "midi-qol.RefundOtherActivityResource": "Refund Other Resource",
   "midi-qol.ConsumeOtherActivityResource": "Consume Other Resource",
+  "midi-qol.ConsumeOtherActivityResourceShort": "Consume Other",
+  "midi-qol.RefundOtherActivityResourceShort": "Refund Other",
   "midi-qol.flagTemplate.advantage.name": "Advantage ({label})",
   "midi-qol.flagTemplate.advantage.description": "Advantage on {label} rolls.",
   "midi-qol.flagTemplate.advantage.attack.name": "Advantage Attack ({label})",
@@ -1899,8 +1979,8 @@
   "midi-qol.flagTemplate.grants.noAdvantage.tool.description": "{label} checks will not have advantage.",
   "midi-qol.flagTemplate.grants.noDisadvantage.tool.name": "Grants No Disadvantage ({label})",
   "midi-qol.flagTemplate.grants.noDisadvantage.tool.description": "{label} checks will not have disadvantage.",
-  "midi-qol.flagTemplate.DR.damageType.name": "Damage Reduction ({label})",
-  "midi-qol.flagTemplate.DR.damageType.description": "{label} Damage Reduction.",
+  "dae.1Miss": "1 Miss: Expires on the next {type} attack by the character that hits no target",
+  "dae.isMissed": "is Missed: Expires if the character is attacked by a weapon/spell attack and missed",
   "dae.MidiQOL.fieldData": {
     "flags.midi-qol.advantage.ability.all": {
       "name": "Advantage All Ability",
@@ -1913,10 +1993,6 @@
     "flags.midi-qol.fail.disadvantage.heavy": {
       "name": "Fail Disadvantage Heavy",
       "description": "Disadvantage on attack rolls because of heavy weapon"
-    },
-    "flags.midi-qol.": {
-      "name": "MIDI-QOL Flags",
-      "description": ""
     },
     "flags.midi-qol.DR.non-adamant": {
       "name": "Damage Reduction (non-adamant) (Deprecated)",
@@ -1938,29 +2014,13 @@
       "name": "Damage Reduction (non-silver) (Deprecated)",
       "description": "Use the system.traits.dm fields (with a negative value) instead."
     },
-    "flags.midi-qol.DR.all": {
-      "name": "Damage Reduction All (Deprecated)",
-      "description": "Use the system.traits.dm fields (with a negative value) instead."
-    },
     "flags.midi-qol.DR.final": {
       "name": "Damage Reduction Final (Deprecated)",
       "description": "Use the system.traits.dm fields (with a negative value) instead."
     },
-    "flags.midi-qol.DR.healing": {
-      "name": "Damage Reduction Healing (Deprecated)",
-      "description": "Use the system.traits.dm fields (with a negative value) instead."
-    },
-    "flags.midi-qol.DR.midi-none": {
-      "name": "Damage Reduction None (Deprecated)",
-      "description": "Use the system.traits.dm fields (with a negative value) instead."
-    },
-    "flags.midi-qol.DR.none": {
-      "name": "No Damage Reduction (Deprecated)",
-      "description": "Use the system.traits.dm fields (with a negative value) instead."
-    },
-    "flags.midi-qol.DR.temphp": {
-      "name": "Damage Reduction Temp HP (Deprecated)",
-      "description": "Use the system.traits.dm fields (with a negative value) instead."
+    "flags.midi-qol.stanch": {
+      "name": "Stanch",
+      "description": "A check ends this effect: dc=15, skill=med, range=5, healing=none|spell|magical|any. Rolled by the creature, or by one within range that targets it."
     },
     "flags.midi-qol.OverTime": {
       "name": "Over Time Effects",
@@ -1977,10 +2037,6 @@
     "flags.midi-qol.carefulSpells": {
       "name": "Careful Spells",
       "description": "Pre-selected targets of save spells automatically succeed."
-    },
-    "flags.midi-qol.concentrationSaveBonus": {
-      "name": "Concentration Save Bonus",
-      "description": ""
     },
     "flags.midi-qol.damage.reroll-kh": {
       "name": "Damage Reroll (Keep Highest)",
@@ -2058,10 +2114,6 @@
       "name": "Fail (Vocal Component)",
       "description": ""
     },
-    "flags.midi-qol.fail.deathSave": {
-      "name": "Fail (Death Save)",
-      "description": "Automatically fail death saving throws."
-    },
     "flags.midi-qol.grants.critical.range": {
       "name": "Grants Critical Hit (Range)",
       "description": "Grants Critical Hit for attacks made within this range"
@@ -2082,38 +2134,6 @@
       "name": "In Motion",
       "description": ""
     },
-    "flags.dnd5e.initiativeAdv": {
-      "name": "Initiative Advantage",
-      "description": "Advantage on initiative rolls."
-    },
-    "flags.dnd5e.initiativeDisadv": {
-      "name": "Initiative Disadvantage",
-      "description": "Disadvantage on initiative rolls."
-    },
-    "flags.midi-qol.magicResistance.check.all": {
-      "name": "Magic Resistance (Checks)",
-      "description": ""
-    },
-    "flags.midi-qol.magicResistance.save.all": {
-      "name": "Magic Resistance (Saves)",
-      "description": ""
-    },
-    "flags.midi-qol.magicResistance.skill.all": {
-      "name": "Magic Resistance (Skills)",
-      "description": ""
-    },
-    "flags.midi-qol.max.ability.save.concentration": {
-      "name": "Max Concentration",
-      "description": "Maximum rollable number on the main d20 for Concentration saving throws."
-    },
-    "flags.midi-qol.max.skill.all": {
-      "name": "Max Skill (All)",
-      "description": "Maximum rollable number on the main d20 for all skill checks."
-    },
-    "flags.midi-qol.min.ability.save.concentration": {
-      "name": "Min Concentration",
-      "description": "Minimum rollable number on the main d20 for Concentration saving throws."
-    },
     "flags.midi-qol.neverTarget": {
       "name": "Never Target",
       "description": ""
@@ -2126,9 +2146,13 @@
       "name": "",
       "description": ""
     },
-    "flags.midi-qol.optional.NAME.ac": {
-      "name": "Optional AC",
-      "description": ""
+    "flags.midi-qol.optional.NAME.acOnAttack": {
+      "name": "Optional AC On Attack",
+      "description": "AC bonus offered when the creature is attacked, before the hit is known."
+    },
+    "flags.midi-qol.optional.NAME.acOnHit": {
+      "name": "Optional AC On Hit",
+      "description": "AC bonus offered when an attack hits the creature; the attack is tested again against the new AC."
     },
     "flags.midi-qol.optional.NAME.activation": {
       "name": "Optional Activation",
@@ -2178,22 +2202,26 @@
       "name": "Success (All Ability Rolls)",
       "description": "All ability checks and saving throws made by this actor automatically succeed."
     },
-    "flags.midi-qol.success.deathSave": {
-      "name": "Success (Death Saves)",
-      "description": "Death saving throws made by this actor automatically succeed."
-    },
     "flags.midi-qol.uncanny-dodge": {
       "name": "Uncanny Dodge",
       "description": ""
+    },
+    "token.flags.midi-qol.visionSourceHeight": {
+      "name": "Vision Source Height %",
+      "description": "Override where this token sees from (0=feet, 50=center, 100=top). Unset uses the midi Vision Test Height setting."
+    },
+    "token.flags.midi-qol.visionTargetHeight": {
+      "name": "Vision Target Height %",
+      "description": "Override where this token is tested for visibility (0=feet, 50=center, 100=top). Unset uses the midi Vision Test Height setting."
     }
   },
   "midi-qol.OverTimeEditor.Title": "OverTime Editor",
   "midi-qol.OverTimeEditor.Tooltip": "Edit OverTime Effect",
-  "midi-qol.ConditionEditor.Title": "Condition Expression",
+  "midi-qol.ConditionEditor.Title": "Midi Condition Editor",
   "midi-qol.ConditionEditor.Key": "Flag Key",
   "midi-qol.ConditionEditor.Save": "Save",
   "midi-qol.ConditionEditor.Cancel": "Cancel",
-  "midi-qol.ConditionEditor.Tooltip": "Edit Condition Expression",
+  "midi-qol.ConditionEditor.Tooltip": "Midi Condition Editor",
   "midi-qol.OverTimeEditor.TimingSection": "Timing",
   "midi-qol.OverTimeEditor.Label": "Label",
   "midi-qol.OverTimeEditor.Turn": "Turn",
@@ -2224,6 +2252,8 @@
   "midi-qol.OverTimeEditor.SaveCount": "Saves Required",
   "midi-qol.OverTimeEditor.FailCountEnabled": "Track Fail Count",
   "midi-qol.OverTimeEditor.FailCount": "Fails Required",
+  "midi-qol.OverTimeEditor.SavesRemaining": "Saves remaining",
+  "midi-qol.OverTimeEditor.FailsRemaining": "Fails remaining",
   "midi-qol.OverTimeEditor.Consecutive": "Consecutive",
   "midi-qol.OverTimeEditor.CountRemove": "Remove Effect",
   "midi-qol.OverTimeEditor.CountPermanent": "Make Permanent",
@@ -2271,5 +2301,132 @@
   "midi-qol.ModuleReview.Installed": "Installed",
   "midi-qol.ModuleReview.NotInstalled": "Not Installed",
   "midi-qol.ModuleReview.NoChanges": "All selected modules are already active.",
-  "midi-qol.ModuleReview.ReloadPrompt": "Module configuration updated. Reloading world."
+  "midi-qol.ModuleReview.ReloadPrompt": "Module configuration updated. Reloading world.",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.label": "Midi Region Activity",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.hint": "Apply activity effects to tokens entering/exiting the region, and trigger activities on turn start/end.",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.sourceItemUuid.label": "Source Item UUID",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.sourceItemUuid.hint": "UUID of the spell or feature item that created this behavior.",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.sourceActorUuid.label": "Source Actor UUID",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.sourceActorUuid.hint": "UUID of the actor that cast the spell or used the feature.",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.rules.label": "Region Rules",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.rules.trigger.label": "Trigger",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.rules.action.label": "Action",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.rules.targetUuid.label": "Target",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.dispositionFilter.label": "Disposition Filter",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.dispositionFilter.hint": "Which tokens to affect: enemies (-1), all (0), or allies (1) relative to the caster.",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.castLevel.label": "Cast Level",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.excludeSource.label": "Exclude Source Token",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.oncePerTurn.label": "Once Per Turn",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.activationEntry.label": "Entry On Activation",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.activationEntry.hint": "Tokens already inside count as entering when the behavior is created or enabled. Off when the casting activity already affected them.",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.moveDistance.label": "Move Each Turn",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.moveDirection.label": "Move Direction",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.moveTiming.label": "Move On",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.wallRestriction.label": "Wall Restriction",
+  "BEHAVIOR.TYPES.midi-qol.regionActivity.FIELDS.wallRestriction.hint": "Set the region's edge restriction type. Walls of the selected type will block the region boundary.",
+  "midi-qol.REGION_BEHAVIOR.header": "Region Behaviour",
+  "midi-qol.REGION_BEHAVIOR.editor.title": "Region Behaviour Editor",
+  "midi-qol.REGION_BEHAVIOR.editor.hint": "Configure region behaviour for this activity's template",
+  "midi-qol.REGION_BEHAVIOR.editor.general": "General Settings",
+  "midi-qol.REGION_BEHAVIOR.editor.rules": "Region Rules",
+  "midi-qol.REGION_BEHAVIOR.editor.trigger": "Trigger",
+  "midi-qol.REGION_BEHAVIOR.editor.action": "Action",
+  "midi-qol.REGION_BEHAVIOR.editor.target": "Target",
+  "midi-qol.REGION_BEHAVIOR.triggers.entry": "Token Enters",
+  "midi-qol.REGION_BEHAVIOR.triggers.exit": "Token Exits",
+  "midi-qol.REGION_BEHAVIOR.triggers.turnStart": "Turn Start",
+  "midi-qol.REGION_BEHAVIOR.triggers.turnEnd": "Turn End",
+  "midi-qol.REGION_BEHAVIOR.actions.useActivity": "Use Activity",
+  "midi-qol.REGION_BEHAVIOR.actions.applyEffect": "Apply Effect",
+  "midi-qol.REGION_BEHAVIOR.actions.removeEffect": "Remove Effect",
+  "midi-qol.REGION_BEHAVIOR.disposition.enemies": "Enemies",
+  "midi-qol.REGION_BEHAVIOR.disposition.all": "All",
+  "midi-qol.REGION_BEHAVIOR.disposition.allies": "Allies",
+  "midi-qol.REGION_BEHAVIOR.config.addRule": "Add Rule",
+  "midi-qol.REGION_BEHAVIOR.config.deleteRule": "Delete Rule",
+  "midi-qol.SHARED.FIELDS.regionBehavior.enabled.label": "Enable Region Behaviour",
+  "midi-qol.SHARED.FIELDS.regionBehavior.enabled.hint": "Attach a midi-qol activity behaviour to the region created by this activity's template.",
+  "midi-qol.SHARED.FIELDS.regionBehavior.dispositionFilter.label": "Disposition Filter",
+  "midi-qol.SHARED.FIELDS.regionBehavior.excludeSource.label": "Exclude Source Token",
+  "midi-qol.SHARED.FIELDS.regionBehavior.oncePerTurn.label": "Once Per Turn",
+  "midi-qol.SHARED.FIELDS.regionBehavior.oncePerTurn.hint": "Each activity triggers at most once per turn per creature (e.g. Spirit Guardians).",
+  "midi-qol.SHARED.FIELDS.regionBehavior.moveDistance.label": "Move Each Turn",
+  "midi-qol.SHARED.FIELDS.regionBehavior.moveDistance.hint": "In combat, the region moves this far (0: never) at the start or end of the caster's turn: away from the caster, or in a direction the caster's owner chooses (e.g. Cloudkill, Incendiary Cloud). Creatures it passes over enter it.",
+  "midi-qol.REGION_BEHAVIOR.moveDirection.away": "Away from caster",
+  "midi-qol.REGION_BEHAVIOR.moveDirection.choose": "Caster chooses",
+  "midi-qol.REGION_BEHAVIOR.moveTiming.start": "Start of caster's turn",
+  "midi-qol.REGION_BEHAVIOR.moveTiming.end": "End of caster's turn",
+  "midi-qol.REGION_BEHAVIOR.move.prompt": "Move {distance}:",
+  "midi-qol.REGION_BEHAVIOR.move.away": "Away",
+  "midi-qol.REGION_BEHAVIOR.move.stay": "Don't move",
+  "midi-qol.REGION_BEHAVIOR.move.noDirection": "{name} is centred on its caster, so has no direction away; not moved.",
+  "midi-qol.SHARED.FIELDS.regionBehavior.wallRestriction.label": "Wall Restriction",
+  "midi-qol.SHARED.FIELDS.regionBehavior.wallRestriction.hint": "Set the region's edge restriction type. Walls of the selected type will block the region boundary.",
+  "midi-qol.REGION_BEHAVIOR.wallRestriction.none": "None",
+  "midi-qol.SHARED.FIELDS.regionBehavior.regionVisibility.label": "Region Visibility",
+  "midi-qol.SHARED.FIELDS.regionBehavior.regionVisibility.hint": "Controls when the region is visible. 'Always' shows the region on all layers; other options restrict visibility to the region layer or by permission.",
+  "midi-qol.SHARED.FIELDS.regionBehavior.attachToken.label": "Attach Region To",
+  "midi-qol.SHARED.FIELDS.regionBehavior.attachToken.hint": "Attach the placed template's region to a token so it follows that token's movement. 'Stationary (default)' leaves the region in place; 'Caster' attaches it to the caster's token; 'Target' picks (or prompts for) one of the activity's targets. Attachment is translation-only; the region will not rotate with the token.",
+  "midi-qol.REGION_BEHAVIOR.attachToken.default": "Stationary (default)",
+  "midi-qol.REGION_BEHAVIOR.attachToken.caster": "Caster",
+  "midi-qol.REGION_BEHAVIOR.attachToken.target": "Target (prompt if multiple)",
+  "midi-qol.REGION_BEHAVIOR.attachToken.pickerTitle": "Choose Attachment Target",
+  "midi-qol.REGION_BEHAVIOR.attachToken.pickerHint": "Select the targeted token the region should follow.",
+  "midi-qol.REGION_BEHAVIOR.attachToken.noTarget": "Region attachment set to 'target' but no target was selected. Region will not follow any token.",
+  "midi-qol.SHARED.FIELDS.regionBehavior.templateOrigin.label": "Template Origin Height",
+  "midi-qol.SHARED.FIELDS.regionBehavior.templateOrigin.hint": "Where this activity's template is measured from: the floor of the level, or a height of the caster. 'Default' follows the Height of Areas Placed at a Point and Template Origin Height settings.",
+  "midi-qol.REGION_BEHAVIOR.templateOrigin.default": "Default (setting)",
+  "midi-qol.REGION_BEHAVIOR.templateOrigin.floor": "Floor of the level",
+  "midi-qol.REGION_BEHAVIOR.templateOrigin.base": "Caster's base",
+  "midi-qol.REGION_BEHAVIOR.templateOrigin.top": "Caster's top",
+  "midi-qol.REGION_BEHAVIOR.templateOrigin.eye": "Caster's eye level",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.label": "Midi Region Light",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.hint": "An ambient light, or a darkness source, at the region center, confined to the region and following it.",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.dim.label": "Dim Light Radius",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.bright.label": "Bright Light Radius",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.color.label": "Light Color",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.alpha.label": "Light Alpha",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.luminosity.label": "Luminosity",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.animationType.label": "Animation Type",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.negative.label": "Darkness",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.negative.hint": "A source of darkness instead of light: the radii are its darkness, and it uses the darkness animations.",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.priority.label": "Priority",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.priority.hint": "Where lights and darkness overlap, the source with the higher priority wins.",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.walls.label": "Constrained by Walls",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.fill.label": "Fill Region",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.fill.hint": "Size the light to reach the whole region (bright throughout, or dim if Bright Light Radius is 0) instead of using the radii above.",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.walls.hint": "Walls block the light (or darkness), as for an ambient light. Off: it passes through walls.",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.animationSpeed.label": "Animation Speed",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.animationIntensity.label": "Animation Intensity",
+  "BEHAVIOR.TYPES.midi-qol.regionLight.FIELDS.lightDocId.label": "Light Document ID",
+  "midi-qol.DefaultOtherActivityOptions": {
+    "auto": "Auto - roll a single matching activity",
+    "none": "None - roll nothing"
+  },
+  "midi-qol.DefaultOtherActivityOptions.expandedHints": {
+    "auto": "An attack with exactly one compatible activity rolls it as its other activity.",
+    "none": "Nothing is rolled unless the activity names an other activity."
+  },
+  "midi-qol.defaultOtherActivity.Name": "Other Activity Default",
+  "midi-qol.defaultOtherActivity.Hint": "What <b>Default</b> means in an activity's Other Activity field. Many dnd5e items pair an attack with a save - poison, say - without linking the two.",
+  "midi-qol.TargetNotEvaluated": "Added to the card after the roll: not checked by midi.",
+  "midi-qol.RegionMagic.Magical": "Magical",
+  "midi-qol.RegionMagic.MagicalHint": "Detect Magic senses this region. Regions made by a spell or a magic item are sensed anyway.",
+  "midi-qol.RegionMagic.School": "Magic School",
+  "midi-qol.RegionMagic.SchoolFromSpell": "The school of the spell that made it",
+  "midi-qol.RulesText.Setting.Name": "Fill in missing rules text",
+  "midi-qol.RulesText.Setting.Hint": "midi-qol's sample items for content outside the SRD have no rules text. When one is added to an actor, copy the text from the world's own content: the official D&D modules (Player's Handbook, Tasha's...), then the dnd5e SRD, then the rules text compendium (below). Turn this off if another module fills it in. The item sheet button and the TroubleShooter's Auto Fix still work.",
+  "midi-qol.RulesText.Compendium.Name": "Rules text compendium",
+  "midi-qol.RulesText.Compendium.Hint": "An item compendium of your own to take missing rules text from when the official modules and the SRD don't have it. Items are matched by type and identifier, then by name. How to set one up: <a href=\"https://github.com/tposney/midi-qol/blob/dnd6/README.md#rules-text-for-sample-items\">Rules text for sample items</a>.",
+  "midi-qol.RulesText.Compendium.None": "None",
+  "midi-qol.RulesText.Fill": "Fill in rules text",
+  "midi-qol.RulesText.From": "Rules text: {book} ({link}).",
+  "midi-qol.RulesText.FromOtherRules": "Rules text: {book} ({link}), the {rules} rules version; this automation follows the rules named in its source.",
+  "midi-qol.RulesText.FromName": "Rules text: {book} ({link}), matched by name.",
+  "midi-qol.RulesText.Filled": "{name}: rules text copied from {book}.",
+  "midi-qol.RulesText.NotFound": "{name}: no rules text found in the official modules, the SRD or the rules text compendium.",
+  "midi-qol.RulesText.Problem": "{count} items have no rules text (midi-qol sample items for content outside the SRD).",
+  "midi-qol.RulesText.Fixer": "Auto Fix copies the text from the official modules, the SRD or the rules text compendium where they have it.",
+  "midi-qol.RulesText.GMOnly": "Only a GM can fill in rules text for the whole world.",
+  "midi-qol.RulesText.FilledAll": "Rules text filled in for {filled} items; {missing} not found (listed in the console)."
 }

@@ -17,14 +17,14 @@
     },
     "FeatureNames": {
       "ArcaneRecovery": "Arcane Recovery",
-	  "ArcaneGrimoire": "Arcane Grimoire",
+      "ArcaneGrimoire": "Arcane Grimoire",
       "NaturalRecovery": "Natural Recovery",
       "NaturalRecoveryActivity": "Recover Spell Slots",
       "SongOfRest": "Song of Rest",
       "ChefFeat": "Chef",
       "ChefTools": "Cook's Utensils",
       "PeriaptItem": "Periapt of Wound Closure",
-	  "Resourceful": "Resourceful",
+      "Resourceful": "Resourceful",
       "WoundClosureBlessing": "Blessing of Wound Closure",
       "DurableFeat": "Durable",
       "BlackBloodFeature": "Black Blood Healing"
@@ -33,8 +33,11 @@
       "Name": "Exhaustion (One D&D)",
       "Description": "With One D&D exhaustion, a creature suffers cumulative -1 penalties per level of exhaustion to all d20 rolls (attack rolls, ability checks, skill checks, and saving throws) and spell DCs. When a creature reaches 10 levels of exhaustion, they die."
     },
+    "DaysWorth": "Day's Worth",
     "PatchedRecovery": "{actorName}'s {recoveryName} has been patched.",
     "PatchedConsumable": "Updated {itemName} with uses.",
+    "MigrationBegun": "Beginning Rest Recovery 5e migrations...",
+    "MigrationComplete": "All Rest Recovery 5e migrations completed!",
     "Fractions": {
       "None": "None",
       "Quarter": "Quarter",
@@ -249,7 +252,7 @@
           "Title": "Magic Recovery",
           "SpellSlotFeature": "Recover Spell Slots with {featureName}",
           "SpellSlotRule": "Recover Spell Slots",
-		  "SpellSlotsLeftPlural": "You have {spellSlotsLeft} levels of spell slots left to recover.",
+          "SpellSlotsLeftPlural": "You have {spellSlotsLeft} levels of spell slots left to recover.",
           "SpellSlotsLeft": "You have {spellSlotsLeft} level of spell slots left to recover.",
           "NoFeatureUse": "You do not have any uses left of your {featureName}, so you cannot regain any spell slots during this short rest.",
           "FullSpells": "You're full on spells, you have no need to regain any spell slots."
@@ -388,7 +391,7 @@
         },
         "EnablePromptRestTimePassing": {
           "Title": "Enable automatic time passage on prompt rest",
-          "Hint": "This enables time passing whenever players and prompted to rest by a GM. This may cause time-based active effects on characters to expire."
+          "Hint": "This enables time passing whenever players are prompted to rest by a GM. This may cause time-based active effects on characters to expire."
         },
         "EnableCalendarIntegration": {
           "Title": "Enable calendar integration",
@@ -502,13 +505,13 @@
           "Title": "Feat uses recovery fraction",
           "Hint": "The fraction of feat uses to recover on a short rest, if the feature has charges with limited uses per short rest."
         },
-		"SpellSlotsShortRecoveryFraction": {
+        "SpellSlotsShortRecoveryFraction": {
           "Title": "Spell slots recovery fraction",
           "Hint": "The fraction of spell slots to recover on a short rest."
         },
         "PactSpellSlotsLongRecoveryFraction": {
-          "Title": "Pact spell slots recovery fraction",
-          "Hint": "The fraction of Warlock pact spell slots to recover on a short rest."
+          "Title": "Short Rest-recovering spell slots recovery fraction",
+          "Hint": "The fraction of short rest-recovering (e.g. Pact) spell slots to recover on a short rest."
         },
         "SongOfRestMultiuse": {
           "Title": "Song of Rest rolls for every hit die spent",
@@ -577,8 +580,8 @@
           "Hint": "Enabling this setting will cause everyone with spell slots to recover them like the wizard \"Arcane Recovery\" feature, where you have you choose which spell slots you recover. This setting can only be enabled when \"Spell slots recovery fraction\" is set to custom. Characters regain a number of spell slots equal to the custom formula's setting."
         },
         "PactSpellSlotsLongRecoveryFraction": {
-          "Title": "Pact spell slots recovery fraction",
-          "Hint": "The fraction of Warlock pact spell slots to recover on a long rest."
+          "Title": "Short Rest-recovering spell slots recovery fraction",
+          "Hint": "The fraction of short rest-recovering (e.g. Pact) spell slots to recover on a long rest."
         },
         "ItemUsesRecoveryFraction": {
           "Title": "Item uses recovery fraction",
@@ -650,7 +653,7 @@
           "Title": "Durable feat name",
           "Hint": "Here you can configure what the Durable feat is called in your game. This can be a localized string."
         },
-		"Resourceful": {
+        "Resourceful": {
           "Title": "Resourceful name",
           "Hint": "Here you can configure what a human's Resourceful feature is called in your game. This can be a localized string."
         },

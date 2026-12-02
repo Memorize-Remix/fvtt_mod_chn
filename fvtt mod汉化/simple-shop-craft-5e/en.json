@@ -1,0 +1,538 @@
+{
+  "SIMPLE_SHOP_CRAFT_5E": {
+    "Material": "Material",
+    "SHOP": {
+      "FIELDS": {
+        "name": { "label": "Shop Name" },
+        "location": { "label": "Location" },
+        "img": { "label": "Image" },
+        "buyModifier": {
+          "label": "Buy Modifier",
+          "hint": "Percentage adjustment applied to item prices in this shop's Buy tab. Negative values lower the price, positive values raise it. Individual items can override this."
+        },
+        "sellModifier": {
+          "label": "Sell Modifier",
+          "hint": "Percentage adjustment applied to item prices in this shop's Sell tab. Negative values lower the price, positive values raise it."
+        },
+        "fixedValueLootTypes": {
+          "label": "Fixed-Value Item Types",
+          "hint": "Loot subtypes never subject to the Buy/Sell modifiers above (e.g. gemstones, art objects always sell at their listed value)."
+        },
+        "goldPool": {
+          "unlimited": { "label": "Unlimited" },
+          "sellDisabled": { "label": "Purchase Only" }
+        },
+        "stockDefaults": {
+          "magicRule": { "label": "Magical Items" }
+        }
+      }
+    },
+    "RECIPE": {
+      "FIELDS": {
+        "name": { "label": "Recipe Name" },
+        "img": { "label": "Image" },
+        "targetItem": {
+          "uuid": {
+            "label": "UUID",
+            "hint": "Alternative to the browser above — paste or drop an item UUID directly, useful for world items in no compendium."
+          }
+        },
+        "targetQuantity": {
+          "label": "Quantity Produced",
+          "hint": "How many units this recipe produces per craft — defaults to the item's own stack size."
+        },
+        "allowFreeformMaterials": {
+          "label": "Allow Freeform Materials",
+          "hint": "Players may substitute any item of sufficient value for the fixed materials below."
+        },
+        "ignoreCraftValue": {
+          "label": "Ignore Crafting Value",
+          "hint": "Ignore the crafting-value threshold — only material presence is required to start crafting."
+        },
+        "unlockedFor": {
+          "label": "Unlocked For",
+          "hint": "Actors who may always start this craft, regardless of Unlock Mode below."
+        },
+        "unlockMode": {
+          "label": "Unlock Mode",
+          "hint": "Who else may start this craft, in addition to the actors listed above."
+        },
+        "materialPrice": {
+          "label": "Material Price",
+          "hint": "Required value of the selected materials. Leave empty to use the rules-based value for the target item."
+        },
+        "toolProficiencies": { "label": "Tool Proficiencies" },
+        "skillProficiencies": {
+          "label": "Skill Proficiencies"
+        },
+        "proficiencyMode": {
+          "label": "Proficiency Mode",
+          "hint": "How the Tool and Skill Proficiencies above combine to determine crafting eligibility."
+        },
+        "allowWorkshopOverride": {
+          "label": "Allow Workshop Override",
+          "hint": "Players can claim access to a proper workshop instead of owning the required tool."
+        },
+        "durationOverride": {
+          "value": {
+            "label": "Duration Override",
+            "hint": "Leave empty to use the rules-based duration for the target item."
+          }
+        }
+      }
+    },
+    "StarterPack": {
+      "Blacksmith": "Blacksmith",
+      "Alchemist": "Alchemist",
+      "Tavern": "Tavern",
+      "GeneralStore": "General Store",
+      "MagicShop": "Magic Shop",
+      "Blackmarket": "Blackmarket"
+    },
+    "ShopManager": {
+      "Title": "Shop & Craft",
+      "Tabs": {
+        "Shops": "Shops",
+        "Recipes": "Craft"
+      },
+      "Shops": {
+        "Active": "Active",
+        "Inactive": "Inactive",
+        "Status": "Status",
+        "Activate": "Activate Shop",
+        "Deactivate": "Deactivate Shop",
+        "StarterPack": "Starter Pack",
+        "Empty": "Empty",
+        "None": "No shops yet.",
+        "Closed": "This shop is currently closed.",
+        "Create": "New Shop",
+        "Delete": "Delete Shop",
+        "Duplicate": "Duplicate Shop",
+        "SearchShops": "Search Shops",
+        "SortBySettlementCap": "Sort by Settlement Cap",
+        "DeleteConfirm": "Delete this shop? This cannot be undone."
+      },
+      "Recipes": {
+        "None": "No recipes yet.",
+        "Create": "New Recipe",
+        "Export": "Export to JSON",
+        "Import": "Import from JSON",
+        "ImportHint": "Select one or more JSON files, each holding a single recipe exported via the context menu.",
+        "ImportCreated": "Imported: {names}.",
+        "ImportUpdated": "Updated: {names}.",
+        "ImportFailed": "Failed: {names}.",
+        "ImportNone": "No recipes were imported.",
+        "Delete": "Delete Recipe",
+        "DeleteConfirm": "Delete this recipe? This cannot be undone.",
+        "Unlocked": "Unlocked",
+        "UnlockedAll": "All",
+        "SearchRecipes": "Search Recipes",
+        "MaterialValue": "Material Value",
+        "SortByMaterialValue": "Sort by Material Value",
+        "Locked": "You haven't unlocked this recipe yet."
+      }
+    },
+    "RecipeEditor": {
+      "TargetItem": "Target Item",
+      "PickTargetItem": "Choose Target Item",
+      "RemoveTargetItem": "Remove Target Item",
+      "SpellScroll": "Spell Scroll",
+      "SpellScrollLevel": "Level",
+      "SpellScrollSource": "Available Spells",
+      "SpellScrollSourcePrepared": "Prepared",
+      "SpellScrollSourceOwned": "Owned",
+      "SpellScrollSourceCompendium": "Any from Compendium",
+      "MaterialsNone": "No materials yet.",
+      "AddMaterial": "Add Material",
+      "AddMaterialCriteria": "Add Material Rule",
+      "MaterialRequired": "Toggle Required",
+      "DropMaterialHint": "Drop an item here, pick one with <i class=\"fas fa-plus\"></i>, or add a material rule with <i class=\"fas fa-filter\"></i>.",
+      "MaterialCriteriaTitle": "Add Material Rule",
+      "MaterialCriteriaType": "Item Type",
+      "MaterialCriteriaChooseType": "Choose a type…",
+      "MaterialCriteriaSubtype": "Subtype",
+      "MaterialCriteriaAny": "Any",
+      "ChangeValue": "Change Value",
+      "MaterialValueHint": "Override this material's crafting value.",
+      "ChangeIdentifier": "Change Identifier",
+      "ChangeIdentifierHint": "Overrides the identifier used to recognize owned items: items of the same type with this identifier count as this material. Leave empty to use the identifier of the material's item.",
+      "IdentifierOverrideInfo": "Identifier overridden: items with the identifier {identifier} count as this material.",
+      "NoIdentifierWarning": "This item still has the default Identifier, so no owned item counts as this material. Change its Identifier or override it with Change Identifier.",
+      "TargetNoIdentifierWarning": "This item still has the default Identifier, so crafted copies never stack onto owned items. Change its Identifier to allow stacking.",
+      "SharedIdentifierWarning": "This item has the same Identifier as {name}, which it was copied from, so both may count as the same item. Change it in the item's Identifier field.",
+      "UnresolvedWarning": "This material could no longer be resolved — remove it or fix its reference.",
+      "RequiredMaterialsValue": "Required Materials Value",
+      "CraftValueIgnored": "Crafting value is ignored for this recipe.",
+      "MaterialCriteriaTypeRequired": "Choose an item type.",
+      "Unlock": "Unlock",
+      "UnlockModeIndividual": "Individual",
+      "UnlockModeAll": "Open to All",
+      "UnlockModeToolProficient": "Tool-Proficient",
+      "ProficiencyModeBoth": "Tool & Skill",
+      "ProficiencyModeEither": "Tool or Skill",
+      "ProficiencyModeAll": "Every Listed Tool & Skill"
+    },
+    "Settings": {
+      "Defaults": {
+        "Name": "Defaults",
+        "Label": "Configure Defaults",
+        "Hint": "Configure default values applied when creating a new shop.",
+        "Groups": {
+          "ShopDefaults": "Shop Defaults"
+        },
+        "BuyModifier": {
+          "Name": "Default Buy Modifier",
+          "Hint": "Set the Buy Modifier a newly created shop starts with. Negative values lower item prices, positive values raise them."
+        },
+        "SellModifier": {
+          "Name": "Default Sell Modifier",
+          "Hint": "Set the Sell Modifier a newly created shop starts with. Negative values lower item prices, positive values raise them."
+        },
+        "GoldPool": {
+          "Name": "Default Gold Pool",
+          "Hint": "Set the starting Gold Pool amount (in gp) a newly created shop begins with."
+        },
+        "StockMagicRule": {
+          "Name": "Default Magic-Item Stock Rule",
+          "Hint": "Set the magic-item stock exemption rule a newly created shop begins with."
+        }
+      },
+      "Homebrew": {
+        "Name": "Homebrew",
+        "Label": "Configure Homebrew",
+        "Hint": "Configure optional house-rule overrides for this module's mechanics.",
+        "Groups": {
+          "Crafting": "Crafting"
+        },
+        "MaxHoursPerWorkday": {
+          "Name": "Max Hours per Workday",
+          "Hint": "Limit the crafting hours a single Progress Craft use may add toward a recipe. A workday is 8 hours per the crafting rules; raise this only as a deliberate house rule."
+        },
+        "CalendarMode": {
+          "Name": "Calendar Mode",
+          "Hint": "Whether shop restock, haggling resets, and crafting progress follow calendar time passage or need manual handling. Default: automatic, active when Calendaria, Ember, or dnd5e's own \"Daily Recovery Mode\" is set to Calendar Recovery.",
+          "Default": "Default (Auto-Detect)",
+          "On": "Always On",
+          "Off": "Always Off"
+        }
+      },
+      "Transactions": {
+        "Name": "Transaction Log",
+        "Hint": "View the completed purchases and sales of all shops.",
+        "Log": {
+          "Name": "Log Transactions",
+          "Hint": "Record every completed purchase and sale in the Transaction Log."
+        },
+        "Limit": {
+          "Name": "Maximum Log Entries",
+          "Hint": "Number of transactions the Transaction Log keeps. The oldest entries are removed first. Higher values use more storage and are synced to all clients with every new entry."
+        }
+      }
+    },
+    "TransactionLog": {
+      "Title": "Transaction Log",
+      "Open": "Open Transaction Log",
+      "Search": "Search",
+      "Empty": "No transactions logged yet.",
+      "Bought": "bought {items}",
+      "Sold": "sold {items}",
+      "Net": "net {amount}",
+      "Clear": "Clear Log",
+      "ClearConfirmShop": "Delete all logged transactions of this shop? This can't be undone.",
+      "ClearConfirmAll": "Delete all logged transactions of all shops? This can't be undone.",
+      "Export": "Export Log",
+      "Import": "Import Log",
+      "ImportHint": "Select a JSON file exported from a Transaction Log. Its transactions are added to this shop's log, and ones the log already contains are skipped.",
+      "ImportDone": "Transactions imported: {count}.",
+      "ImportNone": "No transactions were imported: they are already in the log or exceed its limit.",
+      "ImportFailed": "The file is not a valid Transaction Log export — nothing was imported."
+    },
+    "ShopEditor": {
+      "Title": "Edit Shop",
+      "AddItems": "Add Items",
+      "SearchItems": "Search Items",
+      "AllTypes": "All Types",
+      "SortByName": "Sort by Name",
+      "SortByPrice": "Sort by Price",
+      "GenerateItem": "Generate Item",
+      "GenerateItemType": "Item Type",
+      "GenerateItemMundane": "Mundane",
+      "GenerateItemSubtype": "Subtype",
+      "GenerateItemRoll": "Generate",
+      "GenerateItemNone": "No matching items found.",
+      "GenerateItemResults": "Results",
+      "GenerateItemResultsEmpty": "Generate items to review them before adding them to the shop.",
+      "GenerateItemReroll": "Reroll",
+      "GenerateItemRemove": "Remove",
+      "GenerateItemAdded": "Added {count} items.",
+      "GenerateItemPartial": "Generated {count} of {total} requested items — pool exhausted.",
+      "GenerateItemAny": "Any",
+      "GenerateItemMagic": "Magic",
+      "GenerateItemMagicOnly": "Magical Only",
+      "GenerateItemSpells": "Spells",
+      "GenerateItemScrolls": "Spell Scrolls",
+      "GenerateItemScrollsHint": "Add a Spell Scroll to the pool for each matching spell. Requires the Consumable type, with Scroll among its subtypes.",
+      "GenerateItemEnspelled": "Enspelled Items",
+      "GenerateItemEnspelledHint": "Add Enspelled Weapons, Staffs, and Armor to the pool, each bound to a random spell of the level its rarity gives.",
+      "GenerateItemRitualOnly": "Ritual Only",
+      "GenerateItemCount": "Count",
+      "GenerateItemClass": "Class",
+      "GenerateItemFilters": "Filters",
+      "GenerateItemOptions": "Options",
+      "GenerateItemWeighting": "Weighting",
+      "GenerateItemWeightingCombination": "Combination",
+      "GenerateItemWeightingCombinationHint": "Count each base item of each variant as an entry, so templates with many variants come up more often.",
+      "GenerateItemWeightingVariant": "Variant",
+      "GenerateItemWeightingVariantHint": "Count each variant as an entry, however many base items it fits.",
+      "GenerateItemWeightingTemplate": "Template",
+      "GenerateItemWeightingTemplateHint": "Count each template as an entry, however many variants it has.",
+      "GenerateItemPool": "Pool",
+      "GenerateItemPoolCalculating": "Calculating",
+      "GenerateItemPoolTotal": "{count} entries",
+      "GenerateItemPoolCapped": "{count} more entries exceed the settlement cap.",
+      "GenerateItemPoolOwned": "{count} more entries are already in the shop.",
+      "GenerateItemPoolEmpty": "No items found for this set of filters.",
+      "GenerateItemPoolEmptyCapped": "All matching entries exceed the settlement cap.",
+      "GenerateItemPoolEmptyOwned": "All matching entries are already in the shop.",
+      "GenerateItemPoolEmptyBoth": "All matching entries are already in the shop or exceed the settlement cap.",
+      "FillFromTable": "Fill from Table",
+      "FillFromTableTable": "Roll Table",
+      "FillFromTableCount": "Draws",
+      "FillFromTableCountHint": "How many times to draw from the table — accepts a dice formula, e.g. 1d4.",
+      "FillFromTableExhaustedHint": "A table with replacement disabled can run out, yielding fewer draws than rolled.",
+      "FillFromTableNone": "No items found in that table's results.",
+      "FillFromTableResult": "Added {name}.",
+      "FillFromTableResultMultiple": "Added {count} items.",
+      "FillFromTablePartial": "Added {count} items ({skipped} results weren't usable items).",
+      "Tabs": {
+        "Buy": "Buy",
+        "Sell": "Sell",
+        "Services": "Services",
+        "Players": "Players"
+      },
+      "Location": "Location",
+      "ActingAs": "Acting As",
+      "Player": "Player",
+      "Haggling": "Haggle",
+      "HagglingAttitude": "Attitude",
+      "HagglingCurrent": "Current Discount",
+      "HagglingRoll": "Roll",
+      "HagglingLocked": "Locked",
+      "HagglingSomeLocked": "Skills used in a recent failed attempt are on cooldown for 24 hours.",
+      "HagglingUnlock": "Reset Haggling Lock",
+      "EditPlayers": "Edit Player Discounts",
+      "Players": {
+        "None": "No player-specific discounts yet.",
+        "DropHint": "Drop an actor here to add a player-specific discount"
+      },
+      "ShopName": "Shop Name",
+      "Spotlight": "Show to All Players",
+      "SpotlightNoTargets": "No other players are currently connected.",
+      "SpotlightSuccess": "Shop shown to all connected players.",
+      "NoActiveGM": "No GM is currently online — this action requires a GM to be connected.",
+      "NoActorSelected": "— None —",
+      "LocationPlaceholder": "e.g. Baldur's Gate",
+      "OpeningHours": "Opening Hours",
+      "OpeningHoursFrom": "From",
+      "OpeningHoursTo": "To",
+      "OpeningHoursHour": "H",
+      "OpeningHoursMinute": "Min",
+      "OpeningHoursAlways": "Always Open",
+      "OpeningHoursHint": "Players can't open this shop outside these hours.",
+      "OpeningHoursNoCalendarHint": "Requires Calendar Mode to be active to track time of day.",
+      "ClosedWeekdays": "Closed Weekdays",
+      "ClosedFestivals": "Closed Festivals",
+      "StatusOverride": "Status Override",
+      "StatusOverrideAuto": "Automatic",
+      "StatusOverrideOpen": "Force Open",
+      "StatusOverrideClosed": "Force Closed",
+      "ShopClosedWarning": "This shop is outside its opening hours — players can't access it right now.",
+      "SettlementCap": "Settlement Cap",
+      "SettlementCapValue": "Value",
+      "SettlementCapAppliesToSell": "Applies to Selling",
+      "SettlementCapAppliesToSellHint": "Items can't be sold to this shop for more than the cap.",
+      "NoCap": "No Cap",
+      "Village": "Village",
+      "Town": "Town",
+      "City": "City",
+      "GoldPool": "Shop Money",
+      "VendorSettings": "Vendor Settings",
+      "GoldPoolMaxHint": "Restored to this amount when the shop is restocked.",
+      "SellDisabledHint": "Players can't sell items back to this shop.",
+      "SellTypes": "Accepted Item Types",
+      "SellTypesHint": "Item types, and optionally subtypes, this shop buys from players. Leave empty to buy any item.",
+      "PurchaseOnlyShop": "Purchase Only Shop",
+      "PurchaseOnlyShopHint": "This shop won't buy anything.",
+      "ResetRestock": "Reset Stock & Shop Money",
+      "RestockMode": "Restock",
+      "RestockModeNormal": "Normal Stock",
+      "RestockModeUnlimited": "Unlimited Stock",
+      "RestockModeExclude": "Exclude from Stock",
+      "StockDefaultHint": "Empty means unlimited stock for that type.",
+      "StockMagicRuleGear": "Weapons, Armor, Tools & Containers",
+      "StockMagicRuleAll": "All Types",
+      "StockMagicRuleNone": "None",
+      "StockMagicRuleHint": "Which Magical items skip the default stock below and are excluded from restock instead.",
+      "RestockDays": "Restock Days",
+      "RestockDaysHint": "On the selected weekdays, this shop's stock and gold pool reset to their maximum at the next in-game day change.",
+      "AutoRestockNoCalendarHint": "Requires Calendar Mode to be active to track elapsed days.",
+      "AutoRestockNever": "Never",
+      "PriceTooltip": "Edit Price",
+      "PriceOverrideHint": "Override this item's default price for this shop.",
+      "BundleSize": "Bundle Size",
+      "BundleSizeHint": "How many individual items the listed price buys (e.g. 20 for a bundle of arrows). Leave blank to use the quantity of the compendium item.",
+      "PriceModifier": "Price Modifier",
+      "Discount": "Discount",
+      "DiscountTooltip": "Edit Price Modifier",
+      "DiscountOverrideHint": "Override the shop's price modifier for this item specifically.",
+      "ItemOverride": "Item Override",
+      "FixedValueItem": "Fixed-Value Item",
+      "Stock": "Stock",
+      "StockTooltip": "Edit Stock",
+      "MarkService": "Mark as Service",
+      "UnmarkService": "Unmark as Service",
+      "MarkedAsService": "Moved to the Services tab.",
+      "UnmarkedAsService": "Moved to the Buy tab.",
+      "DuplicateEntryWarning": "This item is listed more than once in this shop — bought copies stack together.",
+      "ConfigureTemplates": "Configure Templates",
+      "PickSpell": "Pick Spell",
+      "EnchantProfile": "Enchantment",
+      "BaseItem": "Base Item",
+      "PickBaseItem": "Pick Base Item",
+      "InvalidBaseItem": "That item can't be enchanted this way.",
+      "Icon": "Icon",
+      "Template": "Template",
+      "Lodging": "Lodging",
+      "LodgingSqualid": "Squalid Room",
+      "LodgingPoor": "Poor Room",
+      "LodgingModest": "Modest Room",
+      "LodgingComfortable": "Comfortable Room",
+      "LodgingWealthy": "Wealthy Room",
+      "LodgingAristocratic": "Aristocratic Room",
+      "AddLodging": "Add Lodging",
+      "EditLodging": "Edit Lodging",
+      "LodgingTier": "Room Quality",
+      "HirelingSkilled": "Skilled Hireling",
+      "HirelingUntrained": "Untrained Hireling",
+      "HirelingType": "Hireling Type",
+      "AddHireling": "Add Hireling",
+      "EditHireling": "Edit Hireling",
+      "Hireling": "Hireling",
+      "OpenLinkedActor": "Open Linked Actor",
+      "AddService": "Add Service",
+      "FromCompendium": "From Compendium",
+      "ByUuid": "By UUID",
+      "MissingUuid": "Enter an item UUID.",
+      "NoIdentifierWarning": "This item still has the default Identifier, so bought copies never stack onto owned items. Change its Identifier to allow stacking.",
+      "SharedIdentifierWarning": "This item has the same Identifier as {name}, which it was copied from, so bought copies may stack with {name}. Change it in the item's Identifier field.",
+      "ServiceIcon": "Icon",
+      "StockMax": "Max Stock",
+      "StockMaxHint": "Empty uses the shop's default for this item type.",
+      "StockCurrent": "Current Stock",
+      "IncreaseQuantity": "Increase Quantity",
+      "DecreaseQuantity": "Decrease Quantity",
+      "NoSellableItems": "Nothing to sell.",
+      "SuppressedStock": "Out of Stock",
+      "SuppressedCap": "Exceeds Settlement Cap",
+      "SuppressedNotFound": "Item not found — check that the compendium or module it comes from is active",
+      "None": "No items yet."
+    },
+    "ShopCart": {
+      "Title": "Shopping Cart",
+      "ViewCart": "View Cart",
+      "Empty": "No items selected yet.",
+      "Total": "Total",
+      "Balance": "Balance",
+      "InsufficientFunds": "Insufficient funds",
+      "NoActiveGM": "No GM is currently online — purchases can only be completed while a GM is connected.",
+      "PurchaseRequested": "Purchase request sent — waiting for GM confirmation."
+    },
+    "PurchaseCard": {
+      "Buyer": "Buyer",
+      "InsufficientStock": "Not enough stock left for one or more items — purchase not completed.",
+      "InsufficientSellQuantity": "The seller no longer has enough of one or more items — sale not completed.",
+      "InsufficientShopGold": "The shop doesn't have enough gold to buy these items — sale not completed.",
+      "SellDisabled": "This shop doesn't buy items back — sale not completed.",
+      "SellTypeNotAccepted": "This shop doesn't buy one or more of these items — sale not completed.",
+      "MissingActor": "The buying character could no longer be found.",
+      "MissingShop": "The shop this purchase belongs to could no longer be found.",
+      "MissingItem": "One of the purchased items could no longer be resolved."
+    },
+    "CraftStart": {
+      "NoActor": "Select a character above to continue.",
+      "Spell": "Spell",
+      "ChooseSpell": "Choose Spell",
+      "RemoveSpell": "Remove Spell",
+      "NoEligibleSpell": "No eligible spell available at this level.",
+      "CraftingMaterials": "Crafting Materials",
+      "MaterialsNone": "No materials required.",
+      "NotProficient": "You are not proficient with this tool.",
+      "ToolMissing": "You don't own this tool.",
+      "SkillMissing": "You lack the required skill proficiency for this recipe.",
+      "WorkshopAccess": "Workshop Access",
+      "MaterialMissing": "Not in your inventory.",
+      "MaterialInsufficient": "Only {owned} of {required} available.",
+      "MaterialRequired": "Required to start crafting",
+      "MaterialValue": "Material Value",
+      "RequiredMissing": "Not all required materials are supplied yet.",
+      "ValueMissing": "The supplied material value doesn't meet the threshold yet.",
+      "DropMaterialHint": "Drop an item here to use it as a material.",
+      "MustOwnMaterial": "You can only use your own items as materials.",
+      "Supplied": "Supplied",
+      "Threshold": "Required",
+      "FillWithGold": "Fill with Gold",
+      "Start": "Start Craft",
+      "Requested": "Craft request sent — waiting for GM confirmation."
+    },
+    "CraftCard": {
+      "Crafter": "Crafter",
+      "MissingActor": "The crafting character could no longer be found.",
+      "MissingMaterial": "One of the contributed materials could no longer be found — craft not started.",
+      "MissingItem": "The crafted item could no longer be resolved — craft not completed."
+    },
+    "Craft": {
+      "InProgressName": "Crafting: {name}",
+      "ProgressActivityName": "Progress Craft",
+      "ProgressActivityFlavor": "The crafting progresses ({progress}/{total}).",
+      "ProgressActivityFlavorBatch": "The crafting progresses ({progress}/{total}), {remaining} left.",
+      "CompleteMessage": "{name} is finished and has been added to {actor}'s inventory.",
+      "NoWorkdayRemaining": "You have no workday hours remaining today for crafting.",
+      "SessionPending": "A crafting session is already in progress for this item.",
+      "ProgressCard": {
+        "HoursWorked": "Worked {hours}."
+      },
+      "ProgressSession": {
+        "Started": "Started crafting — planned {hours}.",
+        "EndProgress": "End Progress"
+      },
+      "ProgressHoursDialog": {
+        "Title": "Progress Craft",
+        "Confirm": "Confirm",
+        "Progress": "Progress",
+        "NoAmountSelected": "Enter at least some progress time.",
+        "HoursHint": "Progress this use contributes toward the craft ({worked} of {daily} worked today)."
+      }
+    },
+    "Shop": "Shop",
+    "CrafterFeat": "Crafter Feat",
+    "Owner": "Owner",
+    "Recipe": "Recipe",
+    "Unknown": "Unknown",
+    "NewRecipePlaceholder": "New Recipe",
+    "RemoveMaterial": "Remove Material",
+    "MaterialRule": "Material Rule",
+    "Tool": "Tool",
+    "Buying": "Buying",
+    "Selling": "Selling",
+    "Accept": "Accept",
+    "Reject": "Reject",
+    "Status": {
+      "Pending": "Pending GM confirmation…",
+      "Accepted": "Accepted",
+      "Rejected": "Rejected"
+    },
+    "GoldFilled": "From Gold",
+    "NoActorSelectedHint": "No character selected — pick one under \"Acting As\" first.",
+    "Custom": "Custom"
+  }
+}

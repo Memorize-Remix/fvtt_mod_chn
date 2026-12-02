@@ -1,7 +1,7 @@
 {
 	"AC5E.AutomateStatuses": {
 		"Name": "D&D 5e 状态规则",
-    "Hint": "为 D&D 5e 状态启用 AC5E 处理，在 D&D 5e 系统内置的优势模式自动化基础上，扩展了更广泛、更精确的规则处理，尤其是对攻击检定。"
+		"Hint": "为 D&D 5e 状态启用 AC5E 处理，在 D&D 5e 系统内置的优势模式自动化基础上，扩展了更广泛、更精确的规则处理，尤其是对攻击检定。"
 	},
 	"AC5E.ShowTooltipsName": "显示 AC5E 提示",
 	"AC5E.ShowTooltipsHint": "在掷骰对话框、聊天消息或两者中显示 AC5E 提示，解释建议结果背后的原因。",
@@ -10,11 +10,11 @@
 	"AC5E.ShowToolTipsChoicesChat": "仅在聊天消息上",
 	"AC5E.ShowToolTipsChoicesNone": "不显示",
 	"AC5E.ShowModuleNameInTooltipsName": "在提示框中显示模组名称",
-	"AC5E.ShowTooltipChatVisibility.Name": "为以下内容显示聊天提示",
-	"AC5E.ShowTooltipChatVisibility.Hint": "选择谁的掷骰会显示 AC5E 聊天提示。GM 始终能看到所有提示。",
-	"AC5E.ShowTooltipChatVisibility.All": "全部",
+	"AC5E.ShowTooltipChatVisibility.Name": "向玩家显示聊天工具提示",
+	"AC5E.ShowTooltipChatVisibility.Hint": "选择哪些玩家的掷骰会显示 AC5E 聊天提示。“无”会向所有玩家隐藏这些提示。GM 不受此过滤器限制，但仍遵循自己的“显示 AC5E 提示”设置。",
+	"AC5E.ShowTooltipChatVisibility.All": "所有玩家",
 	"AC5E.ShowTooltipChatVisibility.None": "无",
-	"AC5E.ShowTooltipChatVisibility.Owned": "拥有",
+	"AC5E.ShowTooltipChatVisibility.Owned": "拥有者",
 	"AC5E.ShowTooltipChatVisibility.Players": "玩家",
 	"AC5E.ExpandedConditionsName": "扩展状态",
 	"AC5E.ExpandedConditionsHint": "为额外状态与战斗状态启用自动化，例如闪避、躲藏、狂暴施法限制以及水下战斗。",
@@ -24,7 +24,7 @@
 	},
 	"AC5E.ActivityUse": {
 		"Name": "物品使用规则",
-		"Hint": "控制 AC5E 在掷骰前是允许、警告还是阻止无效的行动使用。适用于使用阶段的检查，例如失能动作、施法限制以及非攻击性超出范围失败。攻击超出范围失败会在稍后使用所选攻击模式进行攻击检定配置时处理。",
+		"Hint": "控制 AC5E 在掷骰前是允许、警告还是阻止无效的行动使用。适用于使用阶段的检查，例如失能动作、施法限制以及非攻击性超出射程失败。攻击超出射程失败会在稍后使用所选攻击模式进行攻击检定配置时处理。",
 		"Choices": {
 			"Off": "允许",
 			"Enforce": "按情况阻止/失败",
@@ -51,12 +51,12 @@
 	},
 	"AC5E.AutoRangeChecks": {
 		"Name": "射程规则",
-		"Hint": "启用自动化的近战与远程射程规则，包括近战触及、超出范围失败、临近敌人劣势以及长距离劣势。近战对角线触及将所有相邻方格视为处于触及范围内，覆盖对角线网格距离规则。超出范围失败在验证射程时应用：非攻击行动在使用时，攻击行动在使用所选攻击模式进行攻击检定配置时。",
+		"Hint": "启用自动化的近战与远程射程规则，包括近战触及、超出射程失败、附近敌人劣势以及远程劣势。近战对角线触及将所有相邻方格视为处于触及范围内，覆盖对角线网格距离规则。超出射程失败在验证射程时应用：非攻击行动在使用时，攻击行动在使用所选攻击模式进行攻击检定配置时。",
 		"MeleeDiagonals": "近战对角线触及",
-		"MeleeOutOfRange": "近战超出范围",
-		"RangedNearbyFoes": "远程临近敌人",
-		"RangedLongDisadvantage": "远程长距离劣势",
-		"RangedOutOfRange": "远程超出范围"
+		"MeleeOutOfRange": "近战超出射程",
+		"RangedNearbyFoes": "远程附近敌人",
+		"RangedLongDisadvantage": "远程劣势",
+		"RangedOutOfRange": "远程超出射程"
 	},
 	"AC5E.AutoExhaustionName": "力竭规则",
 	"AC5E.AutoExhaustionHint": "使用旧版 D&D 5e 规则时启用 AC5E 的力竭处理。",
@@ -67,7 +67,7 @@
 		"Hint": "控制在未选择目标或选择多个目标时 AC5E 如何处理攻击检定。",
 		"Choices": {
 			"Source": "忽略目标状态与标志",
-			"Enforce": "沉默取消掷骰",
+			"Enforce": "静默取消掷骰",
 			"Warn": "警告提示并取消掷骰"
 		},
 		"MultipleTargetsAttack": {
@@ -84,7 +84,7 @@
 	"AC5E.TokenlessActorWarning": {
 		"Hint": "为当前场景中没有 Token 的角色掷骰时显示警告。",
 		"Name": "显示无 Token 角色警告",
-		"Text": "AC5E 警告：正在掷骰的角色在场景中没有 Token。结果可能不准确。"
+		"Text": "AC5E 警告：进行此次掷骰的角色在场景中没有 Token。基于角色的规则仍会生效，但距离、可见性、掩护和光环检测需要场景中的 Token。"
 	},
 	"AC5E.Statuses": {
 		"UnderwaterCombat": "水下战斗"
@@ -99,12 +99,12 @@
 	"AC5E.Rage": "狂暴",
 	"AC5E.Raging": "狂暴中",
 	"AC5E.SubtleSpell": "精妙法术",
-	"AC5E.OutOfRange": "超出范围",
+	"AC5E.OutOfRange": "超出射程",
 	"AC5E.Item": "物品",
 	"AC5E.Feats": {
 		"CrossbowExpert": "强弩专家",
 		"Sharpshooter": "神射手",
-		"SpellSniper": "法术射手"
+		"SpellSniper": "法术狙击手"
 	},
 	"AC5E.Equipment": "装备",
 	"AC5E.NearbyFoe": "附近敌人",
@@ -127,20 +127,20 @@
 		}
 	},
 	"AC5E.AdvantageKeypress": "优势按键",
-	"AC5E.CriticalKeypress": "大成功按键",
+	"AC5E.CriticalKeypress": "重击按键",
 	"AC5E.DisadvantageKeypress": "劣势按键",
 	"AC5E.NoCriticalKeypress": "普通按键",
 	"AC5E.OverrideAdvantage": "覆盖优势按键",
-	"AC5E.OverrideCritical": "覆盖大成功按键",
+	"AC5E.OverrideCritical": "覆盖重击按键",
 	"AC5E.OverrideDisadvantage": "覆盖劣势按键",
 	"AC5E.OverrideNoCritical": "覆盖普通按键",
 	"AC5E.ForcedAdvantage": "系统强制优势",
 	"AC5E.ForcedDisadvantage": "系统强制劣势",
 	"AC5E.NoAdvantage": "不会具有优势",
-	"AC5E.NoCritical": "不会大成功",
+	"AC5E.NoCritical": "不会重击",
 	"AC5E.NoDisadvantage": "不会承受劣势",
 	"AC5E.TargetGrantsNoAdvantage": "与该目标对抗的生物不会具有优势",
-	"AC5E.TargetGrantsNoCritical": "与该目标对抗的生物不会大成功",
+	"AC5E.TargetGrantsNoCritical": "与该目标对抗的生物不会重击",
 	"AC5E.TargetGrantsNoDisadvantage": "与该目标对抗的生物不会承受劣势",
 	"AC5E.CannotSeeTarget": "无法看见目标",
 	"AC5E.TargetCannotSeeAttacker": "目标无法看见攻击者",
@@ -149,7 +149,7 @@
 	"AC5E.Success": "成功",
 	"AC5E.AbbreviationAdvantage": "优势",
 	"AC5E.AbbreviationDisadvantage": "劣势",
-	"AC5E.AbbreviationCritical": "大成功",
+	"AC5E.AbbreviationCritical": "重击",
 	"AC5E.Grants": "与该目标对抗",
 	"AC5E.Attacker": "攻击者",
 	"AC5E.Flags": "标志",
@@ -157,12 +157,12 @@
 	"AC5E.FlagsInitiativeDisadv": "先攻系统劣势",
 	"AC5E.TargetGrantsAdvantageAbbreviated": "与该目标对抗的生物具有优势",
 	"AC5E.TargetGrantsDisadvantageAbbreviated": "与该目标对抗的生物承受劣势",
-	"AC5E.TargetGrantsCriticalAbbreviated": "与该目标对抗的生物必定大成功",
+	"AC5E.TargetGrantsCriticalAbbreviated": "与该目标对抗的生物必定重击",
 	"AC5E.TargetGrantsFail": "与该目标对抗的生物进行的检定失败",
 	"AC5E.TargetGrantsFumble": "与该目标对抗的生物进行的检定大失败",
 	"AC5E.TargetGrantsSuccess": "与该目标对抗的生物进行的检定成功",
 	"AC5E.TargetGrantsBonus": "与该目标对抗的生物获得加值",
-	"AC5E.TargetGrantsModifier": "与该目标对抗的生物掷骰公式修饰符调整",
+	"AC5E.TargetGrantsModifier": "与该目标对抗的生物掷骰公式调整值",
 	"AC5E.TargetGrantsExtraDice": "与该目标对抗的生物获得额外骰子",
 	"AC5E.NoChanges": "无变化",
 	"AC5E.SystemMode": "系统模式",
@@ -192,8 +192,8 @@
 	"AC5E.OptinDescription.AppliesRollModifierWithValue": "应用掷骰调整值（{value}）",
 	"AC5E.OptinDescription.SetsMinimumDiceRoll": "将掷骰最小结果设为 {value}",
 	"AC5E.OptinDescription.SetsMaximumDiceRoll": "将掷骰最大结果设为 {value}",
-	"AC5E.OptinDescription.AppliesDiceRollModifier": "应用掷骰修饰",
-	"AC5E.OptinDescription.AppliesDiceRollModifierWithValue": "应用掷骰修饰（{value}）",
+	"AC5E.OptinDescription.AppliesDiceRollModifier": "应用掷骰调整值",
+	"AC5E.OptinDescription.AppliesDiceRollModifierWithValue": "应用掷骰调整值（{value}）",
 	"AC5E.OptinDescription.SetsCriticalThreshold": "将重击阈值设为{value}",
 	"AC5E.OptinDescription.ModifiesCriticalThreshold": "调整重击阈值",
 	"AC5E.OptinDescription.SetsFumbleThreshold": "将大失败阈值设为{value}",
@@ -204,7 +204,7 @@
 	"AC5E.OptinDescription.UpgradesDamageDiceWithValue": "增大伤害骰（{value}）",
 	"AC5E.OptinDescription.DowngradesDamageDice": "减小伤害骰",
 	"AC5E.OptinDescription.DowngradesDamageDiceWithValue": "减小伤害骰（{value}）",
-	"AC5E.OptinDescription.ModifiesAttackRange": "调整攻击距离行为",
+	"AC5E.OptinDescription.ModifiesAttackRange": "调整攻击射程行为",
 	"AC5E.OptinDescription.FinalStandDropsTo": "最终站立（降至{value}）",
 	"AC5E.Chance.Triggered": "已触发",
 	"AC5E.Chance.TriggeredWithRoll": "已触发（掷出{roll}）",
@@ -231,7 +231,7 @@
 		},
 		"flags.automated-condition-5e.spellSniper": {
 			"name": "法术射手",
-			"description": "2024 规则下，在敌人5尺范围内施放射程至少10尺的远程法术时不会承受劣势，并额外增加60尺射程"
+			"description": "2024 规则下，在敌人 5 尺范围内施放射程至少 10 尺的远程法术时不会承受劣势，并使射程增加 60 尺。"
 		},
 		"flags.automated-conditions-5e.attack.criticalThreshold": {
 			"name": "调整重击阈值",
@@ -259,88 +259,88 @@
 		},
 		"flags.automated-conditions-5e.damage.extraDice": {
 			"name": "增加或减少掷骰的骰子数量",
-			"description": "使用 bonus=4 增加4个骰子数量"
+			"description": "使用 bonus=4 增加 4 个伤害骰。"
 		},
 		"flags.automated-conditions-5e.grants.damage.extraDice": {
 			"name": "为攻击者的伤害增加或减少掷骰的骰子数量",
-			"description": "使用 bonus=-1 减少1个骰子数量"
+			"description": "使用 bonus=-1 减少 1 个伤害骰。"
 		},
 		"flags.automated-conditions-5e.aura.damage.extraDice": {
 			"name": "光环：增加或减少范围内生物掷骰的骰子数量",
-			"description": "使用 bonus=2; radius=10 在10距离单位半径内生物掷骰的骰子数量增加 2"
+			"description": "使用 bonus=2; radius=10 使半径 10 个单位内的生物增加 2 个伤害骰。"
 		},
 		"flags.automated-conditions-5e.damage.typeOverride": {
 			"name": "覆盖基础伤害掷骰的伤害类型集合",
-			"description": "使用 set=fire 强制一种类型，或使用 set=fire,lightning,thunder 提供多种类型。addTo=... 仅匹配基础伤害部分的目标。"
+			"description": "使用 override=fire 强制一种类型或 override=fire,lightning,thunder 提供多种类型。 set=... 仍受支持以实现向后兼容性。 addTo=base、addTo=bonus、addTo=all、addTo=types(fire,cold)、addTo=!types(poison,acid) 或组合子句（例如 addTo=base;!types(force)）控制受影响的伤害部分。"
 		},
 		"flags.automated-conditions-5e.grants.damage.typeOverride": {
 			"name": "为对手的基础伤害掷骰授予伤害类型覆盖",
-			"description": "使用 set=fire 强制一种类型，或使用 set=fire,lightning,thunder 提供多种类型。addTo=... 仅匹配基础伤害部分的目标。"
+			"description": "使用 override=fire 强制一种类型或 override=fire,lightning,thunder 提供多种类型。 set=... 仍受支持以实现向后兼容性。 addTo=base、addTo=bonus、addTo=all、addTo=types(fire,cold)、addTo=!types(poison,acid) 或组合子句（例如 addTo=base;!types(force)）控制受影响的伤害部分。"
 		},
 		"flags.automated-conditions-5e.aura.damage.typeOverride": {
 			"name": "光环：在半径内覆盖基础伤害掷骰的伤害类型集合",
-			"description": "使用 radius=10;set=fire 或 radius=10;set=fire,lightning,thunder。addTo=... 仅匹配基础伤害部分的目标。"
+			"description": "使用 radius=10;override=fire 或 radius=10;override=fire,lightning,thunder。 set=... 仍受支持以实现向后兼容性。 addTo=base、addTo=bonus、addTo=all、addTo=types(fire,cold)、addTo=!types(poison,acid) 或组合子句（例如 addTo=base;!types(force)）控制受影响的伤害部分。"
 		},
 		"flags.automated-conditions-5e.modifyAC": {
 			"name": "调整角色的AC",
-			"description": "使用 bonus=5 增加5点AC或 set=15 设置为15。可以使用掷骰数据、骰子公式和评估条件"
+			"description": "使用 bonus=5 增加 5 点 AC，或 set=15 将其设为 15。可使用掷骰数据、骰子公式和条件表达式。"
 		},
 		"flags.automated-conditions-5e.grant.modifyAC": {
 			"name": "调整与该目标对抗生物的AC",
-			"description": "使用 bonus=-5 减少5点AC或 set=15 设置为15。可以使用掷骰数据、骰子公式和评估条件"
+			"description": "使用 bonus=-5 减少 5 点 AC，或 set=15 将其设为 15。可使用掷骰数据、骰子公式和条件表达式。"
 		},
 		"flags.automated-conditions-5e.aura.modifyAC": {
 			"name": "光环：调整范围内生物的AC",
-			"description": "使用 radius=10;bonus=1d4; 或 radius=15;set=15。前者将给予AC加值，后者将设置为提供的值"
+			"description": "使用 radius=10;bonus=1d4; 或 radius=15;set=15。前者提供 AC 加值，后者将 AC 设为指定值。"
 		},
 		"flags.automated-conditions-5e.ACTIONTYPE": {
 			"advantage": {
 				"name": "掷骰获得优势",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。"
 			},
 			"bonus": {
 				"name": "掷骰获得加值",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool. 例如bonus=1d4 + 5 - rollingActor.abilities.dex.mod;"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。示例：bonus=1d4 + 5 - rollingActor.abilities.dex.mod;"
 			},
 			"critical": {
-				"name": "掷骰强制大成功(N20或重击伤害)",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool"
+				"name": "掷骰强制重击（N20 或重击伤害）",
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。"
 			},
 			"disadvantage": {
 				"name": "掷骰承受劣势",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。"
 			},
 			"modifier": {
-				"name": "D20检定的最小和最大修饰符，伤害掷骰的最大和任意修饰符",
-				"description": "将ACTIONTYPE替换为以下之一：attack/check/concentration/damage/death/initiative/save/skill/tool。例如：modifier=(rollingActor.attributes.hp.pct < 50 ? max8 : min12)。关于修饰符，你可以参考FVTT中文教程-FVTT 基础教程-掷骰公式-特殊运算符"
+				"name": "D20 检定的最小和最大调整值，伤害掷骰的最大和任意调整值",
+				"description": "将 ACTIONTYPE 替换为以下之一：d20/attack/check/concentration/damage/death/initiative/save/skill/tool。示例：modifier=(rollingActor.attributes.hp.pct < 50 ? max8 : min12)"
 			},
 			"modifyDC": {
 				"name": "调整你行动的豁免DC。也适用于你进行的专注豁免和死亡豁免",
-				"description": "将ACTIONTYPE替换为以下之一：save/conc/death（支持check/skill/tool但通常它们没有设置DC）。使用 bonus=5 增加5点DC或 set=15 设置为提供的值。可以使用掷骰数据、骰子公式和评估条件"
+				"description": "将 ACTIONTYPE 替换为以下之一：save/conc/death。也支持 check/skill/tool/d20，但它们通常没有设置 DC。使用 bonus=5 使 DC 增加 5，或 set=15 将其设为 15。也可使用掷骰数据、骰子公式和条件表达式。"
 			},
 			"noAdvantage": {
 				"name": "不会具有优势",
-				"description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。"
 			},
 			"noCritical": {
-				"name": "不会大成功",
-				"description": "将ACTIONTYPE替换为以下之一：all/attack/damage"
+				"name": "不会重击",
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/damage。"
 			},
 			"noDisadvantage": {
 				"name": "不会承受劣势",
-				"description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。"
 			},
 			"fail": {
 				"name": "掷骰强制失败",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/death/save/skill/tool。"
 			},
 			"fumble": {
 				"name": "掷骰强制大失败",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/initiative/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/death/initiative/save/skill/tool。"
 			},
 			"success": {
 				"name": "掷骰强制成功",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/save/skill/tool。"
 			},
 			"abilityOverride": {
 				"name": "覆盖用于掷骰的属性",
@@ -350,51 +350,51 @@
 		"flags.automated-conditions-5e.grants.ACTIONTYPE": {
 			"advantage": {
 				"name": "与该目标对抗的生物掷骰具有优势",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。"
 			},
 			"bonus": {
 				"name": "与该目标对抗的生物掷骰获得加值",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool. 以 bonus= 开头，后跟分号;作为分隔符，例如bonus=1d4 + 5 - opponentActor.abilities.dex.mod;"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。以 bonus= 开头，使用 ; 分隔。示例：bonus=1d4 + 5 - opponentActor.abilities.dex.mod;"
 			},
 			"critical": {
-				"name": "与该目标对抗的生物掷骰强制大成功(N20或重击伤害)",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool"
+				"name": "与该目标对抗的生物掷骰强制重击（N20 或重击伤害）",
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。"
 			},
 			"disadvantage": {
 				"name": "与该目标对抗的生物掷骰承受劣势",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。"
 			},
 			"modifier": {
-				"name": "与该目标对抗的生物掷骰公式修饰符调整，D20检定的最小和最大修饰符，伤害掷骰的最大和任意修饰符",
-				"description": "将ACTIONTYPE替换为以下之一：attack/check/concentration/damage/death/initiative/save/skill/tool。例如：modifier=min10。关于修饰符，你可以参考FVTT中文教程-FVTT 基础教程-掷骰公式-特殊运算符"
+				"name": "与该目标对抗的生物掷骰公式调整值，D20 检定的最小和最大调整值，伤害掷骰的最大和任意调整值",
+				"description": "将 ACTIONTYPE 替换为以下之一：d20/attack/check/concentration/damage/death/initiative/save/skill/tool。示例：modifier=min10"
 			},
 			"modifyDC": {
 				"name": "调整该目标对抗的生物行动的豁免DC。也适用于该目标对抗的生物进行的专注豁免和死亡豁免",
-				"description": "将ACTIONTYPE替换为以下之一：save/conc/death（支持check/skill/tool但通常它们没有设置DC）。使用 bonus=5 增加5点DC或 set=15 设置为提供的值。可以使用掷骰数据、骰子公式和评估条件"
+				"description": "将 ACTIONTYPE 替换为以下之一：save/conc/death。也支持 check/skill/tool/d20，但它们通常没有设置 DC。使用 bonus=5 使 DC 增加 5，或 set=15 将其设为 15。也可使用掷骰数据、骰子公式和条件表达式。"
 			},
 			"noAdvantage": {
 				"name": "与该目标对抗的生物不会具有优势",
-				"description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。"
 			},
 			"noCritical": {
-				"name": "与该目标对抗的生物不会大成功",
-				"description": "将ACTIONTYPE替换为以下之一：all/attack/damage"
+				"name": "与该目标对抗的生物不会重击",
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/damage。"
 			},
 			"noDisadvantage": {
 				"name": "与该目标对抗的生物不会承受劣势",
-				"description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。"
 			},
 			"fail": {
 				"name": "与该目标对抗的生物掷骰强制失败",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/death/save/skill/tool。"
 			},
 			"fumble": {
 				"name": "与该目标对抗的生物掷骰强制大失败",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/initiative/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/death/initiative/save/skill/tool。"
 			},
 			"success": {
 				"name": "与该目标对抗的生物掷骰强制成功",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/save/skill/tool"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/death/save/skill/tool。"
 			},
 			"abilityOverride": {
 				"name": "覆盖与该目标对抗生物用于掷骰的属性",
@@ -404,57 +404,65 @@
 		"flags.automated-conditions-5e.aura.ACTIONTYPE": {
 			"advantage": {
 				"name": "光环：掷骰具有优势",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。对于豁免检定(ACTIONTYPE)的效果值示例：radius=15;includeSelf;allies;str;cha; 表示15英尺半径内包括自身在内的所有盟友在力量豁免或魅力豁免时具有优势"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。以豁免类 ACTIONTYPE 为例，效果值设为 radius=15;includeSelf;allies;str;cha; 时，可让半径 15 英尺内的所有友方（包括自身）进行力量或魅力豁免时具有优势。"
 			},
 			"bonus": {
 				"name": "光环：掷骰获得加值",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。对于先攻(ACTIONTYPE)的效果值示例：radius=20;bonus=-auraActor.abilities.cha.mod;opponentActor.statuses.surprised 20英尺内所有处于措手不及状态的单位其先攻检定将减去来源角色的魅力调整值"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。以先攻 ACTIONTYPE 为例，将效果值设为 radius=20;bonus=-auraActor.abilities.cha.mod;opponentActor.statuses.surprised，会使 20 英尺内所有处于突袭状态的目标在掷骰时减去来源角色的魅力调整值。"
 			},
 			"critical": {
-				"name": "光环：掷骰强制大成功(N20或重击伤害)",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。效果值示例：radius=Number;allies或enemies或留空表示所有;其他条件"
+				"name": "光环：掷骰强制重击（N20 或重击伤害）",
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。效果值格式：radius=Number; 后接 allies 或 enemies，省略表示全部目标；然后填写其他条件。"
 			},
 			"disadvantage": {
 				"name": "光环：掷骰承受劣势",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。效果值示例：radius=Number;allies或enemies或留空表示所有;其他条件"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。效果值格式：radius=Number; 后接 allies 或 enemies，省略表示全部目标；然后填写其他条件。"
 			},
 			"modifier": {
-				"name": "光环：D20检定的最小和最大修饰符，伤害掷骰的最大和任意修饰符",
-				"description": "将ACTIONTYPE替换为以下之一：attack/check/concentration/damage/death/initiative/save/skill/tool。例如：modifier=min10; radius=(rollingActor.details.level < 10 ? 15 : 30); modifier=min10。关于修饰符，你可以参考FVTT中文教程-FVTT 基础教程-掷骰公式-特殊运算符"
+				"name": "光环：D20 检定的最小和最大调整值，伤害掷骰的最大和任意调整值",
+				"description": "将 ACTIONTYPE 替换为以下之一：d20/attack/check/concentration/damage/death/initiative/save/skill/tool。示例：modifier=min10; radius=(rollingActor.details.level < 10 ? 15 : 30); modifier=min10"
 			},
 			"modifyDC": {
 				"name": "光环：调整行动的豁免DC。也适用于进行的专注豁免和死亡豁免",
-				"description": "将ACTIONTYPE替换为以下类型之一：save/conc/death（支持 check/skill/tool，但它们通常没有设定DC）。按常规使用 bonus/set 和 radius 参数"
+				"description": "将 ACTIONTYPE 替换为以下之一：save/conc/death。也支持 check/skill/tool/d20，但它们通常没有设置 DC。使用 bonus=5 使 DC 增加 5，或 set=15 将其设为 15。也可使用掷骰数据、骰子公式和条件表达式。"
 			},
 			"noAdvantage": {
 				"name": "光环：不会具有优势",
-				"description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。按常规使用radius参数"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。按通常方式设置 radius。"
 			},
 			"noCritical": {
-				"name": "光环：不会大成功",
-				"description": "将ACTIONTYPE替换为以下之一：all/attack/damage。按常规使用radius参数"
+				"name": "光环：不会重击",
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/damage。按通常方式设置 radius。"
 			},
 			"noDisadvantage": {
 				"name": "光环：不会承受劣势",
-				"description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。按常规使用radius参数"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/damage/death/initiative/save/skill/tool。按通常方式设置 radius。"
 			},
 			"fail": {
 				"name": "光环：掷骰强制失败",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/save/skill/tool。效果值示例：radius=Number;allies或enemies或留空表示所有;其他条件"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/death/save/skill/tool。效果值格式：radius=Number; 后接 allies 或 enemies，省略表示全部目标；然后填写其他条件。"
 			},
 			"fumble": {
 				"name": "光环：掷骰强制大失败",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/initiative/save/skill/tool。效果值示例：radius=Number;allies或enemies或留空表示所有;其他条件"
+				"description": "以具有此效果的角色为中心的光环。将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/death/initiative/save/skill/tool。效果值格式：radius=Number; 后接 allies 或 enemies，省略表示全部目标；然后填写其他条件。"
 			},
 			"success": {
 				"name": "光环：掷骰强制成功",
-				"description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration//death/save/skill/tool。效果值示例：radius=Number;allies或enemies或留空表示所有;其他条件"
+				"description": "将 ACTIONTYPE 替换为以下之一：all/d20/attack/check/concentration/death/save/skill/tool。效果值格式：radius=Number; 后接 allies 或 enemies，省略表示全部目标；然后填写其他条件。"
 			},
 			"abilityOverride": {
 				"name": "光环：覆盖用于掷骰的属性",
 				"description": "仅限攻击。使用常规半径参数，并加上 override=cha 或 abilityOverride=cha。"
 			}
-		}
+		},
+		"flags.automated-conditions-5e.abilityOverride.name": "覆盖豁免/检定 DC 所用属性",
+		"flags.automated-conditions-5e.abilityOverride.description": "覆盖此行动计算豁免/检定 DC 所用的属性。使用 override=cha。示例：override=(item.type==='spell' ? spellcastingAbility : wis)。仍支持 abilityOverride=... 和 set=...。",
+		"flags.automated-conditions-5e.grants.abilityOverride.name": "授予豁免/检定 DC 属性覆盖",
+		"flags.automated-conditions-5e.grants.abilityOverride.description": "通过授予效果覆盖受影响角色计算豁免/检定 DC 所用的属性。使用 override=cha。示例：override=(opponentActor?.details?.type?.value==='fiend' ? cha : wis)。仍支持 abilityOverride=... 和 set=...。",
+		"flags.automated-conditions-5e.aura.abilityOverride.name": "覆盖豁免/检定 DC 属性的光环",
+		"flags.automated-conditions-5e.aura.abilityOverride.description": "覆盖受光环影响的 Token 计算豁免/检定 DC 所用的属性。照常设置 radius，并添加 override=cha。示例：radius=30;allies;includeSelf;override=wis。仍支持 abilityOverride=... 和 set=...。",
+		"flags.automated-conditions-5e.allowEffectApplication.name": "允许效果应用",
+		"flags.automated-conditions-5e.allowEffectApplication.description": "在效果创建时进行评估。如果此表达式解析为 false，AC5E 会阻止效果应用。如果出现评估错误，应用程序将继续执行默认系统行为。"
 	},
 	"AC5E.Info": "信息",
 	"AC5E.OptinDescription.AppliesNonRollEffect": "对 {roll} 施加非掷骰效果",
@@ -469,5 +477,229 @@
 	"AC5E.advantageBehaviorDisadvantageFormula": {
 		"Name": "劣势减值公式",
 		"Hint": "当存在临时劣势且覆盖启用时应用。例如：-3d6kh1 或 -2。"
+	},
+	"AC5E.ActiveEffect.ChangeTypes.AC5E": "AC5E",
+	"AC5E.AdditionalAutomations.Migration.None": "无",
+	"AC5E.WavesCover.none": "无",
+	"AC5E.EffectValueEditor.Label.AttributeKey": "属性键",
+	"AC5E.EffectValueEditor.Label.Update": "更新",
+	"AC5E.EffectValueEditor.Label.Bonus": "加值",
+	"AC5E.EffectValueEditor.Label.Override": "覆盖",
+	"AC5E.EffectValueEditor.Label.Modify": "修改",
+	"AC5E.EffectValueEditor.Label.Threshold": "阈值",
+	"AC5E.EffectValueEditor.Label.RangeBonus": "射程加成",
+	"AC5E.EffectValueEditor.Label.LongRange": "远程距离",
+	"AC5E.EffectValueEditor.Label.Allies": "盟友",
+	"AC5E.EffectValueEditor.Label.Enemies": "敌人",
+	"AC5E.EffectValueEditor.Label.Recover": "回收",
+	"AC5E.EffectValueEditor.Label.Partial": "部分",
+	"AC5E.EffectValueEditor.Label.All": "全部",
+	"AC5E.EffectValueEditor.Label.BaseDamage": "基础伤害",
+	"AC5E.EffectValueEditor.Label.ConsumptionType": "消耗类型",
+	"AC5E.EffectValueEditor.Button.Apply": "应用",
+	"AC5E.EffectValueEditor.Button.ApplyClose": "应用并关闭",
+	"AC5E.EffectValueEditor.Assist.Root": "根目录",
+	"AC5E.EffectValueEditor.Assist.DamageTypes": "伤害类型",
+	"AC5E.EffectValueEditor.Assist.HealingTypes": "治疗行动的类型",
+	"AC5E.Optin.UpdateSummary.ExhaustionLevel": "等级",
+	"AC5E.RegistryImport.InvalidSnapshot": "AC5E：此文件不是此注册表支持的 JSON 导出。",
+	"AC5E.RegistryImport.InvalidEntry": "AC5E：条目 {index} 无效或重复键或 ID。没有导入任何条目。",
+	"AC5E.RegistryImport.NoActiveGM": "AC5E：需要活跃 GM 才能导入对持久条目的更改。",
+	"AC5E.RegistryImport.SaveFailed": "AC5E：无法保存导入的条目。之前的注册表状态已恢复。",
+	"AC5E.RegistryExport.Skipped": "AC5E：在 JSON 导出期间跳过 {count} 条目，因为它们包含回调或 JSON 无法保留的其他值。请参阅下面跳过的条目。",
+	"AC5E.StatusEffectsOverrides.ConditionError": "AC5E：{status}/{hook}/{type} 的状态覆盖“{name}”（id：{id}）已被跳过。状态：{condition}。错误：{error}。使用具有相同 ID 的 ac5e.statusEffectsOverrides.register 更正其状态，或使用 ac5e.statusEffectsOverrides.remove({removeId}) 删除它。禁止访问游戏/画布标识符；请改用沙箱字段。允许使用包含这些单词的引用名称。",
+	"AC5E.Ui.Name": "禁用 AC5E 用户界面",
+	"AC5E.Ui.Hint": "禁用主动效果值编辑器的 AC5E 魔杖按钮。",
+	"AC5E.LinksMenu.Name": "模块支持",
+	"AC5E.LinksMenu.Label": "友情链接",
+	"AC5E.LinksMenu.Hint": "打开 AC5E 文档、问题跟踪器和支持链接。",
+	"AC5E.LinksMenu.GitHubMessage": "GitHub 链接",
+	"AC5E.LinksMenu.DiscordMessage": "进入书房",
+	"AC5E.LinksMenu.SupportMessage": "向你的小熊扔一枚硬币",
+	"AC5E.LinksMenu.Title": "资源与支持",
+	"AC5E.ActiveEffect.ChangeTypes.AutomatedConditions5e": "自动化条件 5e",
+	"AC5E.HeavyWeapon": "重型武器",
+	"AC5E.AdditionalAutomations.Name": "附加自动规则",
+	"AC5E.AdditionalAutomations.Hint": "选择 AC5E 自动化的附加规则：闪避、隐藏、愤怒法术限制、水下战斗和重型武器属性。",
+	"AC5E.AdditionalAutomations.Migration.Notification": "AC5E：您的其他自动化设置已迁移。详情请参阅私聊消息。",
+	"AC5E.AdditionalAutomations.Migration.Message": "<h3>自动化条件 5e：已迁移设置</h3><p>您保存的扩展条件和重型武器设置已移至附加自动化规则多重选择。扩展条件可实现闪避、隐藏、狂暴法术限制、水下战斗；仅当之前的设置打开时，才会启用重载。</p><p><strong>启用的规则：</strong> {selected}</p><p>您现在可以在配置设置 → 自动条件 5e → 其他自动条件下独立选择每个规则规则.</p>",
+	"AC5E.WavesCover.SettingName": "自动化 WAVES 封面",
+	"AC5E.WavesCover.SettingHint": "使用 WAVES 建议可调整的攻击掷骰和敏捷检定的掩护奖励。",
+	"AC5E.WavesCover.Label": "波浪封面",
+	"AC5E.WavesCover.half": "一半（+2）",
+	"AC5E.WavesCover.threeQuarters": "四分之三 (+5)",
+	"AC5E.WavesCover.total": "总计",
+	"AC5E.AbilityOverride": "能力覆盖",
+	"AC5E.TargetCharmedByYou": "目标被你迷住了",
+	"AC5E.TargetCharmedByYouDescription": "在此支票上给予优势。如果这不是与 Charmed 目标的社交互动，请取消选中。",
+	"AC5E.TargetIsYourCharmer": "目标是你的魅力。阻止使用？",
+	"AC5E.TargetGrantsAbilityOverride": "授予能力覆盖",
+	"AC5E.OptinDescription.DCLabel.Save": "豁免 DC",
+	"AC5E.OptinDescription.DCLabel.Check": "检定 DC",
+	"AC5E.OptinDescription.SetsTargetSpecificDC": "将 {dcLabel} 设置为 {value}",
+	"AC5E.OptinDescription.ModifiesTargetSpecificDCBy": "将 {dcLabel} 修改为 {value}",
+	"AC5E.OptinDescription.ModifiesTargetSpecificDC": "修改{dcLabel}",
+	"AC5E.OptinDescription.OverridesDamageType": "覆盖伤害类型",
+	"AC5E.OptinDescription.OverridesDamageTypeWithValue": "覆盖伤害类型 ({value})",
+	"AC5E.OptinDescription.OverridesDcAbility": "覆盖豁免/检定 DC 所用属性（{value}）",
+	"AC5E.OptinDescription.OverridesDcAbilityGeneric": "覆盖豁免/检定 DC 所用属性",
+	"AC5E.Keybinding.AllowEffectApplicationBypassModifier.Name": "效果应用覆盖修改器",
+	"AC5E.Keybinding.AllowEffectApplicationBypassModifier.Hint": "仅限GM。按住此按钮并单击“应用效果”以忽略allowEffectApplication 检查。",
+	"AC5E.OptinSpellSlot.EditorHint": "使用法术[slot,pact]、法术[slot]或带有 optin 的法术[pact]。该角色的可用池显示在下拉列表中。消耗始终为 1 个法术位。启用缩放以使用 Min 和 Max 限制法术位环阶；这些限制也适用于契约法术位。",
+	"AC5E.OptinSpellSlot.Unavailable": "AC5E：{actor} 在其选定环阶不再具有可用的选定 {slot} 法术位。跳过法术位消耗。",
+	"AC5E.OptinSpellSlot.Choice": "消耗法术位",
+	"AC5E.OptinSpellSlot.Spell": "法术位 {level} ({available} 可用)",
+	"AC5E.OptinSpellSlot.Pact": "契约法术位环阶 {level}（{available} 可用）",
+	"AC5E.OptinSpellSlot.Cost": "（占用 1 个法术位）",
+	"AC5E.OptinSpellSlot.Hint": "使用所选池中的一个法术位。optinScale 和 bonusScale 使用其环阶。仅提供配置范围内可用的法术位。",
+	"AC5E.EffectValueEditor.WindowTitle": "AC5E效果值编辑器",
+	"AC5E.EffectValueEditor.ChangeHeader": "{effect}（变更索引：{index}）",
+	"AC5E.EffectValueEditor.Label.Effect": "效果",
+	"AC5E.EffectValueEditor.Label.ToggleBehavior": "切换行为",
+	"AC5E.EffectValueEditor.Label.Cadence": "触发频率",
+	"AC5E.EffectValueEditor.Label.Name": "名称",
+	"AC5E.EffectValueEditor.Label.Description": "描述",
+	"AC5E.EffectValueEditor.Label.UsesCount": "使用次数",
+	"AC5E.EffectValueEditor.Label.Condition": "条件",
+	"AC5E.EffectValueEditor.Label.Modifier": "调整值",
+	"AC5E.EffectValueEditor.Label.AddTo": "添加到",
+	"AC5E.EffectValueEditor.Label.Set": "设定",
+	"AC5E.EffectValueEditor.Label.Radius": "半径",
+	"AC5E.EffectValueEditor.Label.Chance": "概率",
+	"AC5E.EffectValueEditor.Label.EnforceMode": "强制模式",
+	"AC5E.EffectValueEditor.Label.Optin": "可选",
+	"AC5E.EffectValueEditor.Label.OptinId": "可选 ID",
+	"AC5E.EffectValueEditor.Label.OptinPreselected": "预选可选",
+	"AC5E.EffectValueEditor.Label.ItemLimited": "物品限定",
+	"AC5E.EffectValueEditor.Label.CriticalStatic": "固定重击",
+	"AC5E.EffectValueEditor.Label.Cancel": "取消掷骰",
+	"AC5E.EffectValueEditor.Label.ShortRange": "短射程",
+	"AC5E.EffectValueEditor.Label.Reach": "触及",
+	"AC5E.EffectValueEditor.Label.RangeAuraBehavior": "射程/光环行为",
+	"AC5E.EffectValueEditor.Label.RangeBehavior": "射程行为",
+	"AC5E.EffectValueEditor.Label.AuraBehavior": "光环行为",
+	"AC5E.EffectValueEditor.Label.IncludeSelf": "包含自身",
+	"AC5E.EffectValueEditor.Label.SingleAura": "单一光环",
+	"AC5E.EffectValueEditor.Label.WallsBlock": "墙壁阻挡",
+	"AC5E.EffectValueEditor.Label.LongDisadvantage": "远程劣势",
+	"AC5E.EffectValueEditor.Label.NoLongDisadvantage": "无远程劣势",
+	"AC5E.EffectValueEditor.Label.NearbyFoeDisadvantage": "附近敌人劣势",
+	"AC5E.EffectValueEditor.Label.NoNearbyFoeDisadvantage": "无附近敌人劣势",
+	"AC5E.EffectValueEditor.Label.OutOfRangeFail": "超出射程失败",
+	"AC5E.EffectValueEditor.Label.NoOutOfRangeFail": "超出射程不失败",
+	"AC5E.EffectValueEditor.Label.Scaling": "缩放",
+	"AC5E.EffectValueEditor.Label.Min": "最小",
+	"AC5E.EffectValueEditor.Label.Max": "最大",
+	"AC5E.EffectValueEditor.Label.Step": "步长",
+	"AC5E.EffectValueEditor.Label.Spellcasting": "施法",
+	"AC5E.EffectValueEditor.Label.BonusDamage": "额外伤害",
+	"AC5E.EffectValueEditor.Label.SelectedOptin": "已选可选",
+	"AC5E.EffectValueEditor.Label.IncludeTypes": "包含类型",
+	"AC5E.EffectValueEditor.Label.ExcludeTypes": "排除类型",
+	"AC5E.EffectValueEditor.Label.UpdateTarget": "更新目标",
+	"AC5E.EffectValueEditor.Label.Amount": "数量",
+	"AC5E.EffectValueEditor.Cadence.Once": "一次",
+	"AC5E.EffectValueEditor.Cadence.OncePerTurn": "每回合一次",
+	"AC5E.EffectValueEditor.Cadence.OncePerRound": "每轮一次",
+	"AC5E.EffectValueEditor.Cadence.OncePerCombat": "每场战斗一次",
+	"AC5E.EffectValueEditor.Button.Reset": "重置",
+	"AC5E.EffectValueEditor.Button.Expand": "展开 {label}",
+	"AC5E.EffectValueEditor.Button.Roots": "根源",
+	"AC5E.EffectValueEditor.Button.Back": "返回",
+	"AC5E.EffectValueEditor.Title.Edit": "编辑{label}",
+	"AC5E.EffectValueEditor.Assist.Values": "值",
+	"AC5E.EffectValueEditor.Assist.Operators": "运算符",
+	"AC5E.EffectValueEditor.Assist.UsesCountQuickTargets": "使用次数快捷目标（拥有此效果的角色）",
+	"AC5E.EffectValueEditor.Assist.UpdateQuickTargets": "更新快捷目标",
+	"AC5E.EffectValueEditor.Assist.AddTypeChoices": "添加到现有类型选择",
+	"AC5E.EffectValueEditor.Assist.AddTypeChoicesHint": "将选定的类型添加到每个受影响部分的现有下拉选项中，而不是替换它们。不增加额外伤害。在覆盖值中存储 + 前缀。",
+	"AC5E.EffectValueEditor.Assist.AbilityOverrideEntries": "属性覆盖条目",
+	"AC5E.EffectValueEditor.Assist.WhichDamageParts": "伤害分项",
+	"AC5E.EffectValueEditor.Assist.SelectedOptin": "已选可选",
+	"AC5E.EffectValueEditor.Assist.TypeFilters": "类型筛选",
+	"AC5E.EffectValueEditor.Assist.ActorEntries": "角色条目",
+	"AC5E.EffectValueEditor.Assist.ItemActivityEntries": "物品/行动条目",
+	"AC5E.EffectValueEditor.Assist.RollAwareEntries": "感知掷骰的条目",
+	"AC5E.EffectValueEditor.Assist.Functions": "AC5E 功能",
+	"AC5E.EffectValueEditor.Assist.Ternary": "三元表达式",
+	"AC5E.EffectValueEditor.Assist.PathFields": "路径字段：{path}",
+	"AC5E.EffectValueEditor.Assist.Idle": "键入或选择支持的根/路径以浏览可用条目。",
+	"AC5E.EffectValueEditor.Assist.NoPaths": "没有可用的路径",
+	"AC5E.EffectValueEditor.Assist.NoEntries": "没有条目",
+	"AC5E.EffectValueEditor.Placeholder.AddToExamples": "示例：base | bonus | types(fire,cold) | base,!types(acid)",
+	"AC5E.EffectValueEditor.Placeholder.UsesCountAmount": "1 或 =5",
+	"AC5E.EffectValueEditor.Placeholder.UpdateAmount": "1、-1 或 =5",
+	"AC5E.EffectValueEditor.Hint.AttributeKey": "有关 AC5E 键名和示例，请参阅 <a href=\"https://github.com/thatlonelybugbear/automated-conditions-5e/wiki\"> wiki</a>。",
+	"AC5E.EffectValueEditor.Hint.OptinPreselected": "对话框打开时默认启用此可选条目。",
+	"AC5E.EffectValueEditor.Hint.ShowCadence": "显示触发频率控制（一次、每回合、每轮或每场战斗一次）。",
+	"AC5E.EffectValueEditor.Hint.ShowName": "包括此条目的自定义显示名称。",
+	"AC5E.EffectValueEditor.Hint.ShowDescription": "包括显示/工具提示文本的简短描述。",
+	"AC5E.EffectValueEditor.Hint.ShowUsesCount": "为此条目启用使用次数配置。",
+	"AC5E.EffectValueEditor.Hint.ShowUpdate": "启用此条目的角色更新配置。",
+	"AC5E.EffectValueEditor.Hint.SetMode": "将加值字段视为绝对设定值，而不是额外加值。",
+	"AC5E.EffectValueEditor.Hint.EnableUsesCountScaling": "为 usesCount 消耗值启用最小值、最大值和步长的缩放输入。启用缩放后，可在公式或条件中使用 scaleValue 引用计算出的缩放值。",
+	"AC5E.EffectValueEditor.Hint.UsesCountAmount": "正值消耗。负值恢复。使用 =value 设置绝对值。",
+	"AC5E.EffectValueEditor.Hint.UpdateAmount": "正值会增加。负值相减。使用 =value 设置绝对值。",
+	"AC5E.EffectValueEditor.Hint.UpdateAmountStatus": "正值或 =1 应用该状态。零、负值或 =0 将其移除。",
+	"AC5E.EffectValueEditor.Hint.UpdateAmountConcentration": "正值或 =1 应用通用专注状态。零、负值或 =0 将其移除。",
+	"AC5E.EffectValueEditor.Hint.UpdateAmountInspiration": "正值或 =1 授予灵感。零、负值或 =0 将其移除。",
+	"AC5E.EffectValueEditor.Hint.UpdateAmountExhaustion": "正值增加力竭等级。负值移除等级。使用 =0 清除力竭。",
+	"AC5E.EffectValueEditor.Hint.ToggleOptin": "将此条目显示为可选，让用户可为每次掷骰启用。",
+	"AC5E.EffectValueEditor.Hint.ToggleCancel": "当此条目适用时，在掷骰评估前取消该掷骰。取消需要先选中该条目；已选的更新与 usesCount 消耗仍会生效。",
+	"AC5E.EffectValueEditor.Hint.ToggleItemLimited": "仅当原始物品/行动与限定来源上下文匹配时才适用。",
+	"AC5E.EffectValueEditor.Hint.ToggleCriticalStatic": "按原样应用此伤害加值或额外骰子，而不遵循正常的重击规则。",
+	"AC5E.EffectValueEditor.Hint.ToggleAllies": "光环适用于友方 Token。",
+	"AC5E.EffectValueEditor.Hint.ToggleEnemies": "光环适用于敌方 Token。",
+	"AC5E.EffectValueEditor.Hint.ToggleIncludeSelf": "光环也适用于来源角色。",
+	"AC5E.EffectValueEditor.Hint.ToggleSingleAura": "同一时间只允许一个生效的光环源。",
+	"AC5E.EffectValueEditor.Hint.ToggleWallsBlock": "墙壁可以阻挡光环的传播/路径。",
+	"AC5E.EffectValueEditor.Hint.ToggleRecover": "反向使用：消耗并恢复配置的数量。",
+	"AC5E.EffectValueEditor.Hint.UsesCountSet": "使用 =amount 语法将目标设置为绝对数量。",
+	"AC5E.EffectValueEditor.Hint.TogglePartialConsume": "允许消耗当前可用数量，而不是在不足时阻止。",
+	"AC5E.EffectValueEditor.Hint.ToggleRangeLongDisadvantage": "强制开启远程劣势。",
+	"AC5E.EffectValueEditor.Hint.ToggleRangeNoLongDisadvantage": "强制关闭远程劣势。",
+	"AC5E.EffectValueEditor.Hint.ToggleRangeNearbyFoeDisadvantage": "强制附近敌人处于劣势。",
+	"AC5E.EffectValueEditor.Hint.ToggleRangeNoNearbyFoeDisadvantage": "取消附近敌人劣势。",
+	"AC5E.EffectValueEditor.Hint.ToggleRangeOutOfRangeFail": "强制超出射程的使用失败。",
+	"AC5E.EffectValueEditor.Hint.ToggleRangeNoOutOfRangeFail": "强制超出射程的使用不会失败。",
+	"AC5E.EffectValueEditor.Hint.RangeShort": "使用 +value、-value 或裸值来设置/修改短射程。",
+	"AC5E.EffectValueEditor.Hint.RangeLong": "使用 +value、-value 或裸值来设置/修改长射程。",
+	"AC5E.EffectValueEditor.Hint.RangeReach": "使用 +value、-value 或裸值来设置/修改触及距离。",
+	"AC5E.EffectValueEditor.Hint.RangeBonus": "使用 +value、-value 或裸值修改每个匹配的射程值。",
+	"AC5E.Optin.UpdateSummary.Updates": "更新 {target}",
+	"AC5E.Optin.UpdateSummary.UpdatesCompact": "更新 {target}",
+	"AC5E.Optin.UpdateSummary.Sets": "将 {target} 设置为 {value}",
+	"AC5E.Optin.UpdateSummary.AppliesTo": "对 {target} 应用 {value}",
+	"AC5E.Optin.UpdateSummary.RemovesFrom": "从 {target} 移除 {value}",
+	"AC5E.Optin.UpdateSummary.AppliesWithUnit": "对 {target} 应用 {value} {unit}",
+	"AC5E.Optin.UpdateSummary.RemovesWithUnit": "从 {target} 移除 {value} {unit}",
+	"AC5E.Optin.UpdateSummary.Exhaustion": "力竭",
+	"AC5E.Optin.UpdateSummary.ExhaustionLevels": "等级",
+	"AC5E.FlagPicker.Title": "AC5e 标志选择器",
+	"AC5E.FlagPicker.Search": "输入或选择标志",
+	"AC5E.FlagPicker.scope": "来源 / 赋予 / 光环",
+	"AC5E.FlagPicker.action": "动作类型",
+	"AC5E.FlagPicker.mode": "模式",
+	"AC5E.FlagPicker.Generic": "通用标志",
+	"AC5E.FlagPicker.NoAction": "无动作类型",
+	"AC5E.FlagPicker.Unavailable": "当前选择下不可用。点击已选的按钮即可清除。",
+	"AC5E.FlagPicker.Continue": "继续前往编辑器",
+	"AC5E.FlagPicker.Change": "更改标志",
+	"AC5E.FlagPicker.SettingName": "AC5e 标志选择",
+	"AC5E.FlagPicker.SettingHint": "为此世界中的所有用户选择标志的选取方式。默认为 AC5e 选择器（输入与按钮）；旧版属性键自动补全仍然可用。更改此设置后需要重新加载。",
+	"AC5E.FlagPicker.Legacy": "属性键自动补全（旧版）",
+	"AC5E.HitDie": "生命骰",
+	"AC5E.OptinDescription.Roll.HitDie": "生命骰掷骰",
+	"AC5E.EffectValueEditor.Label.EnforceModeDefault": "不覆盖",
+	"AC5E.EffectValueEditor.Label.EnforceModeNormal": "普通",
+	"AC5E.EffectValueEditor.Label.EnforceModeAdvantage": "优势",
+	"AC5E.EffectValueEditor.Label.EnforceModeDisadvantage": "劣势",
+	"AC5E.EffectValueEditor.Assist.RollModifiers": "掷骰调整值",
+	"AC5E": {
+		"EffectValueEditor": {
+			"Assist": {
+				"HideUnavailable": "隐藏不可用项"
+			}
+		}
 	}
 }
