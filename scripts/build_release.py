@@ -14,7 +14,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO_URL = "https://github.com/observer1236/fvtt_mod_chn"
+REPO_URL = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'Memorize-Remix/fvtt_mod_chn')}"
 MANIFEST_URL = f"{REPO_URL}/releases/latest/download/module.json"
 DOWNLOAD_URL = f"{REPO_URL}/releases/latest/download/mod_chn.zip"
 
