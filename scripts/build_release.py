@@ -20,7 +20,7 @@ DOWNLOAD_URL = f"{REPO_URL}/releases/latest/download/mod_chn.zip"
 
 
 def _version_from_tag(tag: str) -> str:
-    return tag[1:] if tag.startswith("v") else tag
+    return tag[1:] if tag[:1].lower() == "v" else tag
 
 
 def update_manifest(tag: str, version: str) -> None:
